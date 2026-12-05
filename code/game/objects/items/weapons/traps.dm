@@ -524,6 +524,7 @@
 		unbuckle()
 		return
 
+	capturing_mob.captured = TRUE
 	captured = WEAKREF(capturing_mob)
 
 	playsound(src, 'sound/weapons/beartrap_shut.ogg', 100, 1)
@@ -560,7 +561,7 @@
 	escapee.last_special = world.time + 1 SECOND
 
 	to_chat(escapee, SPAN_WARNING("You begin to shake and bump the lock of \the [src]. (this will take about [time_to_escape / 600] minutes)."))
-	visible_message(SPAN_DANGER("\The [src] begins to shake violently! Something is attempting to escape it!"))
+	visible_message(SPAN_DANGER("\The [src] begins to shake violently! Something is attempting to escape it!"), visible_message_flags = LOCAL_MESSAGE)
 
 	if (!do_after(escapee, time_to_escape, src, extra_checks = CALLBACK(src, PROC_REF(breakout_callback), escapee)))
 		breakout = FALSE
@@ -568,7 +569,7 @@
 
 	breakout = FALSE
 	to_chat(escapee, SPAN_WARNING("You successfully break out!"))
-	visible_message(SPAN_DANGER("\The [escapee] successfully breaks out of \the [src]!"))
+	visible_message(SPAN_DANGER("\The [escapee] successfully breaks out of \the [src]!"), visible_message_flags = LOCAL_MESSAGE)
 	playsound(loc, 'sound/effects/grillehit.ogg', 100, 1)
 
 	release()
@@ -674,11 +675,11 @@
 	if(captured_mob)
 		captured_mob.bullet_act(arglist(args))
 
-/obj/item/trap/animal/proc/release(var/mob/user, var/turf/target)
+/obj/item/trap/animal/proc/release(var/mob/user, var/turf/target, var/transferring = FALSE)
 	if(!target)
 		target = src.loc
-	if(user)
-		visible_message(SPAN_NOTICE("[user] opens \the [src]."))
+	if(user && !transferring)
+		visible_message(SPAN_NOTICE("[user] opens \the [src]."), visible_message_flags = LOCAL_MESSAGE)
 
 	var/mob/captured_mob = captured ? captured.resolve() : null
 	if (!captured_mob)
@@ -690,10 +691,12 @@
 		var/mob/living/living_mob = captured_mob
 		msg = SPAN_WARNING("[living_mob] runs out of \the [src].")
 
+	captured_mob.captured = FALSE
 	unbuckle()
 	captured = null
-	visible_message(msg)
-	shake_animation()
+	if(!transferring)
+		visible_message(msg, visible_message_flags = LOCAL_MESSAGE)
+		shake_animation()
 	update_icon()
 	layer = initial(layer)
 
@@ -778,6 +781,17 @@
 	. = ..()
 	if(.)
 		sync_captured_mob()
+
+/obj/item/trap/animal/post_buckle(atom/movable/MA)
+	if(MA == buckled || !isliving(MA))
+		return
+
+	var/mob/living/released_mob = MA
+	released_mob.captured = FALSE
+	if(captured?.resolve() == released_mob)
+		captured = null
+	layer = initial(layer)
+	update_icon()
 
 /obj/item/trap/animal/attack_hand(mob/user)
 	if(user.loc == src || captured)

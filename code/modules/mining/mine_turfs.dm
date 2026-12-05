@@ -460,7 +460,7 @@ GLOBAL_LIST_INIT(mineral_can_smooth_with, list(
 	ChangeTurf(mined_turf)
 
 	if(rand(1,500) == 1)
-		visible_message(SPAN_NOTICE("An old dusty crate was buried within!"))
+		visible_message(SPAN_NOTICE("An old dusty crate was buried within!"), visible_message_flags = LOCAL_MESSAGE)
 		new /obj/structure/closet/crate/secure/loot(src)
 
 /turf/simulated/mineral/ChangeTurf(path, tell_universe, force_lighting_update, ignore_override, mapload)
@@ -502,7 +502,7 @@ GLOBAL_LIST_INIT(mineral_can_smooth_with, list(
 		var/obj/effect/suspension_field/S = locate() in src
 		if(!S || S.field_type != get_responsive_reagent(F.find_type))
 			if(X)
-				visible_message(SPAN_DANGER("[pick("[display_name] crumbles away into dust","[display_name] breaks apart")]."))
+				visible_message(SPAN_DANGER("[pick("[display_name] crumbles away into dust","[display_name] breaks apart")]."), visible_message_flags = LOCAL_MESSAGE)
 				qdel(X)
 
 	finds.Remove(F)
@@ -729,6 +729,14 @@ GLOBAL_LIST_INIT(mineral_can_smooth_with, list(
 /turf/simulated/mineral/adhomai
 	mined_turf = /turf/simulated/floor/exoplanet/mineral/adhomai
 
+/turf/unsimulated/mineral/adhomai
+	color = "#97A7AA"
+
+/turf/unsimulated/mineral/cave/adhomai
+	icon = 'icons/turf/smooth/cave.dmi'
+	icon_state = "preview_wall_unsimulated"
+	color = "#97A7AA"
+
 /turf/simulated/mineral/crystal
 	color = "#6fb1b5"
 	mined_turf = /turf/simulated/floor/exoplanet/basalt/crystal
@@ -768,8 +776,10 @@ GLOBAL_LIST_INIT(mineral_can_smooth_with, list(
 
 GLOBAL_LIST_INIT(asteroid_floor_smooth, list(
 	/turf/simulated/floor/exoplanet/asteroid/ash,
+	/turf/simulated/wall,
+	/turf/unsimulated/wall,
 	/turf/simulated/mineral,
-	/turf/simulated/wall
+	/turf/unsimulated/mineral
 ))
 
 // Copypaste parent for performance.

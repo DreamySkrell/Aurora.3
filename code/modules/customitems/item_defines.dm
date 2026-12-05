@@ -38,6 +38,8 @@ All custom items with worn sprites must follow the contained sprite system: http
 	slot_flags = SLOT_MASK | SLOT_TIE
 
 
+ABSTRACT_TYPE(/obj/item/clothing/under/fluff)
+
 /obj/item/clothing/under/fluff/ana_uniform //Retired Uniform - Ana Roh'hi'tin - suethecake
 	name = "retired uniform"
 	desc = "A silken blouse paired with dark-colored slacks. It has the words \"Chief Investigator\" embroidered into the shoulder bar."
@@ -46,6 +48,10 @@ All custom items with worn sprites must follow the contained sprite system: http
 	icon_state = "ana_uniform"
 	item_state = "ana_uniform"
 	contained_sprite = TRUE
+
+ABSTRACT_TYPE(/obj/item/clothing/suit/storage/toggle/forensics)
+
+ABSTRACT_TYPE(/obj/item/clothing/suit/storage/toggle/forensics/fluff)
 
 /obj/item/clothing/suit/storage/toggle/forensics/fluff/ana_jacket //CSI Jacket - Ana Roh'hi'tin - suethecake
 	name = "CSI jacket"
@@ -81,6 +87,8 @@ All custom items with worn sprites must follow the contained sprite system: http
 	icon_override = 'icons/obj/custom_items/brianne_items.dmi'
 	icon_state = "brianne_teapot"
 
+
+ABSTRACT_TYPE(/obj/item/clothing/mask/fluff)
 
 /obj/item/clothing/mask/fluff/corvo_cigarette //Vaporizer Pen - Nathan Corvo - jkjudgex
 	name = "vaporizer pen"
@@ -191,6 +199,8 @@ All custom items with worn sprites must follow the contained sprite system: http
 	icon_state = "resolve_antennae"
 	item_state = "resolve_antennae"
 	contained_sprite = TRUE
+
+ABSTRACT_TYPE(/obj/item/clothing/shoes/fluff)
 
 /obj/item/clothing/shoes/fluff/resolve_shoes //Treads - Decisive Resolve - itanimulli
 	name = "treads"
@@ -340,6 +350,8 @@ All custom items with worn sprites must follow the contained sprite system: http
 	item_state = "likho_labcoat"
 
 
+ABSTRACT_TYPE(/obj/item/clothing/head/fluff)
+
 /obj/item/clothing/head/fluff/djikstra_hood //Stellar Hood - Msizi Djikstra - happyfox
 	name = "stellar hood"
 	desc = "A more encompassing version of the Starveil, made from a resilient xeno-silk, intended to protect not just the eyes but also the soul of the wearer."
@@ -350,6 +362,8 @@ All custom items with worn sprites must follow the contained sprite system: http
 	contained_sprite = TRUE
 	flags_inv = HIDEEARS|BLOCKHAIR|BLOCKHEADHAIR|HIDEEARS|HIDEMASK|HIDEEARS|HIDEEYES
 	body_parts_covered = HEAD
+
+ABSTRACT_TYPE(/obj/item/clothing/suit/fluff)
 
 /obj/item/clothing/suit/fluff/djikstra_robe //Stellar Robe - Msizi Djikstra - happyfox
 	name = "stellar robe"
@@ -392,6 +406,8 @@ All custom items with worn sprites must follow the contained sprite system: http
 	can_hold = list(/obj/item/clothing/accessory/armband/fluff/ioraks_armband)
 	starts_with = list(/obj/item/clothing/accessory/armband/fluff/ioraks_armband = 4, /obj/item/clothing/accessory/armband/fluff/ioraks_armband/alt = 4)
 	storage_slots = 8
+
+ABSTRACT_TYPE(/obj/item/clothing/accessory/armband/fluff)
 
 /obj/item/clothing/accessory/armband/fluff/ioraks_armband
 	name = "azszau armband"
@@ -599,6 +615,8 @@ All custom items with worn sprites must follow the contained sprite system: http
 	contained_sprite = TRUE
 
 
+ABSTRACT_TYPE(/obj/item/clothing/suit/storage/toggle/fluff)
+
 /obj/item/clothing/suit/storage/toggle/fluff/sezrak_coat //Red Domelkoan Coat - Sezrak Han'san - captaingecko
 	name = "red Domelkoan Coat"
 	desc = "A warm coat made in Domelkos. This red coat is stuffed with yupmi fur and made out of reinforced cloth-like synthetic materials, both to keep the wearer warm in the cold winters of \
@@ -673,7 +691,7 @@ All custom items with worn sprites must follow the contained sprite system: http
 		if(isnull(selected_paper))
 			return
 
-		user.visible_message(SPAN_WARNING("<b>[user]</b> rips \the [selected_paper] out of \the [src]."), SPAN_NOTICE("You rip \the [selected_paper] out of \the [src]."), range = 5)
+		user.visible_message(SPAN_WARNING("<b>[user]</b> rips \the [selected_paper] out of \the [src]."), SPAN_NOTICE("You rip \the [selected_paper] out of \the [src]."), vision_distance = 5)
 		if(selected_paper.can_change_icon_state)
 			selected_paper.icon = icon
 			selected_paper.base_state = "torn"
@@ -687,7 +705,7 @@ All custom items with worn sprites must follow the contained sprite system: http
 /obj/item/journal/fluff/mrakiizar_book/CtrlClick(mob/user)
 	if(open && Adjacent(user))
 		open_state = next_in_list(icon_state, open_states)
-		user.visible_message("<b>[user]</b> flips a page in \the [src].", SPAN_NOTICE("You flip a page in \the [src]."), range = 3)
+		user.visible_message("<b>[user]</b> flips a page in \the [src].", SPAN_NOTICE("You flip a page in \the [src]."), vision_distance = 3)
 		playsound(loc, 'sound/items/pickup/paper.ogg', 50, FALSE)
 		update_icon()
 		return
@@ -721,6 +739,8 @@ All custom items with worn sprites must follow the contained sprite system: http
 	icon_state = "quoro_hat"
 	item_state = "quoro_hat"
 	contained_sprite = TRUE
+
+ABSTRACT_TYPE(/obj/item/clothing/suit/storage/fluff)
 
 /obj/item/clothing/suit/storage/fluff/quoro_suit //Skrellian Fancy Robes - Quoro Wurri'Til - witchbells
 	name = "skrellian fancy robes"
@@ -1444,3 +1464,92 @@ All custom items with worn sprites must follow the contained sprite system: http
 	item_state = "zzzhao_painting"
 	sign_state = "zzzhao_painting"
 	w_class = WEIGHT_CLASS_NORMAL
+
+/obj/item/clothing/accessory/poncho/tajarancloak/fluff/sophonisa_cape // Sophonia Cape - Dido Sophonia - Fyni
+	name = "sophonisa cape"
+	desc = " This shoulder cap is the dark navy blue of the ancient Carian patrician family, Sophonisa. Two thin flowing strands of fabric hang off the back, one in Carian purple, the other in white showing the golden handed icon of the Sophonisa. Around the neck and hood is a white furred band."
+	desc_extended = "The Sophonisa family, represented by a sinister golden hand set in a purple moon on a field of silver, is an ancient Carian patrician house which predates the Dominian viceroyalty of the planet and is known for a long line of bankers who credit accurate readings of the \
+	stars for their success. Even today, they hold a non-voting seat on the Adirim, where they support House Kaneko - and have long been rumoured to hold some discontent to House Caladius due to financial conflicts."
+	icon = 'icons/obj/custom_items/dido_cape.dmi'
+	icon_override = 'icons/obj/custom_items/dido_cape.dmi'
+	icon_state = "sophonisa_cape"
+	item_state = "sophonisa_cape"
+
+	var/hoodtype = /obj/item/clothing/head/winterhood/fluff/sophonisa_hood
+
+/obj/item/clothing/accessory/poncho/tajarancloak/fluff/sophonisa_cape/Initialize()
+	. = ..()
+	new hoodtype(src)
+
+/obj/item/clothing/head/winterhood/fluff/sophonisa_hood
+	name = "furred hood"
+	desc = "A furred hood attached to a cloak."
+	icon = 'icons/obj/custom_items/dido_cape.dmi'
+	icon_override = 'icons/obj/custom_items/dido_cape.dmi'
+	icon_state = "sophonisa_cape_hood"
+	contained_sprite = TRUE
+	flags_inv = HIDEEARS | BLOCKHAIR | HIDEEARS
+
+/obj/item/clothing/accessory/poncho/tajarancloak/fluff/sophonisa_cape/update_icon(var/hooded = FALSE)
+	var/obj/item/clothing/accessory/poncho/tajarancloak/fluff/sophonisa_cape/S = get_accessory(/obj/item/clothing/accessory/poncho/tajarancloak/fluff/sophonisa_cape)
+	SEND_SIGNAL(S, COMSIG_ITEM_STATE_CHECK, args)
+	. = ..()
+	S.item_state = "[S.icon_state][hooded ? "_up" : ""]"
+	S.accessory_mob_overlay = null
+	SEND_SIGNAL(S, COMSIG_ITEM_ICON_UPDATE)
+	if(usr)
+		usr.update_inv_w_uniform()
+		usr.update_inv_wear_suit()
+
+/obj/item/clothing/accessory/poncho/tajarancloak/fluff/sophonisa_cape/verb/change_hood()
+	set name = "Toggle Hood"
+	set category = "Object"
+	set src in usr
+
+	if(use_check_and_message(usr))
+		return
+
+	var/obj/item/clothing/accessory/poncho/tajarancloak/fluff/sophonisa_cape/S = get_accessory(/obj/item/clothing/accessory/poncho/tajarancloak/fluff/sophonisa_cape)
+	if(!S)
+		return
+
+	SEND_SIGNAL(S, COMSIG_ITEM_UPDATE_STATE, S)
+	S.update_icon()
+
+/obj/item/clothing/accessory/poncho/tajarancloak/fluff/sophonisa_cape/on_attached(obj/item/clothing/S, mob/user as mob)
+	..()
+	has_suit.verbs += /obj/item/clothing/accessory/poncho/tajarancloak/fluff/sophonisa_cape/verb/change_hood
+
+/obj/item/clothing/accessory/poncho/tajarancloak/fluff/sophonisa_cape/on_removed(mob/user as mob)
+	if(has_suit)
+		has_suit.verbs -= /obj/item/clothing/accessory/poncho/tajarancloak/fluff/sophonisa_cape/verb/change_hood
+	..()
+
+/obj/item/organ/external/arm/right/fluff/yasir_autakh // Prosthetic Aut'akh Right Arm - Yasir Kra'jun
+	robotize_type = PROSTHETIC_AUTAKH
+	skin_color = FALSE
+	override_robotize_force_icon = 'icons/mob/human_races/unathi/r_autakh.dmi'
+	override_robotize_painted = FALSE
+	robotize_children = FALSE
+
+/obj/item/organ/external/arm/right/fluff/yasir_autakh/Initialize(mapload)
+	. = ..()
+	LAZYADD(children, new /obj/item/organ/external/hand/right/fluff/yasir_autakh(src))
+
+/obj/item/organ/external/hand/right/fluff/yasir_autakh // Prosthetic Aut'akh Right Hand - Yasir Kra'jun
+	robotize_type = PROSTHETIC_AUTAKH
+	skin_color = FALSE
+	override_robotize_force_icon = 'icons/mob/human_races/unathi/r_autakh.dmi'
+	override_robotize_painted = FALSE
+	robotize_children = FALSE
+
+
+/obj/item/clothing/suit/storage/toggle/labcoat/fluff/edgar_labcoat // Lowell Arcology Labcoat - Edgar Dawnguard - OstianFox
+	name = "\improper Lowell Arcology labcoat"
+	desc = "A simple labcoat with orange hem, this article shows the old Martian Union flag on the back in a field of phoronic purple, \
+	with an orange and red shoulder patch of the Lowell Red Coalition on the red shoulder, a set of chains around the Red Planet. \
+	On the left shoulder along the hem it reads in Martian Freespeak 'Lowell Arcology'."
+	icon = 'icons/obj/custom_items/edgar_labcoat.dmi'
+	icon_override = 'icons/obj/custom_items/edgar_labcoat.dmi'
+	icon_state = "edgar_labcoat"
+	item_state = "edgar_labcoat"

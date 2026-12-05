@@ -50,8 +50,6 @@
 
 	var/broadcast_status_next_process = FALSE
 
-	var/datum/looping_sound/ventilation_humming/ventilation_humming
-
 /obj/structure/machinery/atmospherics/unary/vent_pump/mechanics_hints(mob/user, distance, is_adjacent)
 	. += ..()
 	. += "This pumps the contents of the attached pipe out into the atmosphere, if needed."
@@ -120,7 +118,6 @@
 		assign_uid()
 		id_tag = num2text(uid)
 	setup_radio()
-	ventilation_humming = new(src)
 
 /obj/structure/machinery/atmospherics/unary/vent_pump/proc/setup_radio()
 	//some vents work his own special way
@@ -171,6 +168,8 @@
 		update_use_power(POWER_USE_OFF)
 
 	var/vent_icon = ""
+	var/list/light_overlays = list()
+	ClearOverlays()
 
 	if(welded)
 		vent_icon += "weld"
@@ -178,8 +177,12 @@
 		vent_icon += "off"
 	else
 		vent_icon += "[use_power ? "[pump_direction ? "out" : "in"]" : "off"]"
+		var/light_state = use_power ? (pump_direction ? "light_out" : "light_in") : "light_standby"
+		light_overlays += mutable_appearance(icon, light_state)
+		light_overlays += emissive_appearance(icon, "light-emissive")
 
 	icon_state = vent_icon
+	AddOverlays(light_overlays)
 
 	update_underlays()
 
@@ -222,12 +225,7 @@
 
 	if (!node)
 		update_use_power(POWER_USE_OFF)
-	if(can_pump())
-		if(ventilation_humming && !ventilation_humming.loop_started)
-			ventilation_humming.start()
-	else
-		if(ventilation_humming && ventilation_humming.loop_started)
-			ventilation_humming.stop()
+	if(!can_pump())
 		return 0
 
 	if(!loc) return FALSE

@@ -31,8 +31,6 @@
 
 	var/broadcast_status_next_process = FALSE
 
-	var/datum/looping_sound/ventilation_humming/ventilation_humming
-
 /obj/structure/machinery/atmospherics/unary/vent_scrubber/mechanics_hints(mob/user, distance, is_adjacent)
 	. += ..()
 	. += "This filters the atmosphere of harmful gas. Filtered gas goes to the pipes connected to it, typically a scrubber pipe."
@@ -62,7 +60,6 @@
 		LAZYADD(T.blueprints, I)
 
 	. = ..()
-	ventilation_humming = new(src)
 	air_contents.volume = ATMOS_DEFAULT_VOLUME_FILTER
 
 	initial_loc = get_area(loc)
@@ -111,16 +108,19 @@
 	if(!istype(T))
 		return
 
-	if (welded)
-		icon_state = "weld"
-		return
+	var/scrubber_icon = "off"
+	var/list/light_overlays = list()
+	ClearOverlays()
 
-	if (!powered() || !use_power)
-		icon_state = "off"
-	else if (scrubbing)
-		icon_state = "on"
-	else
-		icon_state = "in"
+	if(welded)
+		scrubber_icon = "weld"
+	else if(powered())
+		var/light_state = !use_power ? "standby" : (scrubbing ? "on" : "in")
+		light_overlays += mutable_appearance(icon, light_state)
+		light_overlays += emissive_appearance(icon, "emissive-[light_state]")
+
+	icon_state = scrubber_icon
+	AddOverlays(light_overlays)
 
 /obj/structure/machinery/atmospherics/unary/vent_scrubber/update_underlays()
 	if(..())
@@ -198,12 +198,7 @@
 		broadcast_status_next_process = FALSE
 
 	if((!use_power || (stat & (NOPOWER|BROKEN)) || !loc) || welded)
-		if(ventilation_humming && ventilation_humming.loop_started)
-			ventilation_humming.stop()
 		return 0
-	else
-		if(ventilation_humming && !ventilation_humming.loop_started)
-			ventilation_humming.start()
 
 	var/datum/gas_mixture/environment = loc.return_air()
 

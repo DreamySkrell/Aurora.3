@@ -89,8 +89,14 @@
 
 	/* START ACCESS VARS */
 	/// Required access.
+	/// All of these accesses are required at the same time.
+	/// Can be either numeric access ids or `/datum/access/...` paths or a mix of both.
+	/// Can be a single item.
 	var/list/req_access
+	/// Required access.
 	/// Only require one of these accesses.
+	/// Can be either numeric access ids or `/datum/access/...` paths or a mix of both.
+	/// Can be a single item.
 	var/list/req_one_access
 	/* END ACCESS VARS */
 
@@ -106,6 +112,10 @@
 	var/persistent_objects_author_ckey = null
 	// Expiration time used when saving/updating a persistent type, this can be changed depending on the use case by assigning a new value
 	var/persistent_objects_expiration_time_days = PERSISTENT_DEFAULT_EXPIRATION_DAYS
+	// Database timestamp when the tracked object was created
+	var/persistent_objects_created_at = null
+	// Database timestamp when the tracked object will expire
+	var/persistent_objects_expires_at = null
 	/* END PERSISTENCE VARS */
 
 	/// for easy reference of talking atoms
@@ -119,10 +129,12 @@
 
 /obj/Initialize(mapload, ...)
 	. = ..()
+
 	if(maxhealth)
 		if(!health)
 			// Allows you to set dynamic health states on initialize.
 			health = maxhealth
+
 	if(islist(armor))
 		for(var/type in armor)
 			if(armor[type])
@@ -130,6 +142,15 @@
 				break
 	else if(should_use_health)
 		AddComponent(/datum/component/armor, GLOB.default_object_armor, TRUE)
+
+	if(req_access)
+		if(!islist(req_access))
+			req_access = list(req_access)
+		req_access = resolve_access_list(req_access)
+	if(req_one_access)
+		if(!islist(req_one_access))
+			req_one_access = list(req_one_access)
+		req_one_access = resolve_access_list(req_one_access)
 
 /obj/Destroy()
 	if(persistent_objects_track_active) // Prevent hard deletion of references in the persistence register by removing it preemptively
@@ -258,7 +279,10 @@
 	return
 
 /mob/proc/unset_machine()
+	var/was_viewing_machine_remote_view = is_viewing_camera() || is_viewing_overmap()
 	src.machine = null
+	if(was_viewing_machine_remote_view)
+		reset_view(null)
 
 /mob/proc/set_machine(var/obj/O)
 	if(src.machine)
@@ -279,7 +303,7 @@
 /obj/proc/hides_under_flooring()
 	return level == 1
 
-/obj/proc/hear_talk(mob/M as mob, text, verb, datum/language/speaking)
+/obj/proc/hear_talk(atom/movable/M, text, verb, datum/language/speaking, datum/say_message/say_message = null)
 	if(talking_atom)
 		talking_atom.catchMessage(text, M)
 
@@ -288,7 +312,7 @@
 
 /obj/proc/tesla_act(var/power, var/melt = FALSE)
 	if(melt)
-		visible_message(SPAN_DANGER("\The [src] melts down until ashes are left!"))
+		visible_message(SPAN_DANGER("\The [src] melts down until ashes are left!"), visible_message_flags = LOCAL_MESSAGE)
 		new /obj/effect/decal/cleanable/ash(loc)
 		qdel(src)
 		return
@@ -301,7 +325,7 @@
 	being_shocked = 0
 
 
-/obj/show_message(msg, type, alt, alt_type)//Message, type of message (1 or 2), alternative message, alt message type (1 or 2)
+/obj/show_message(msg, type, alt, alt_type, avoid_highlighting = FALSE)
 	return
 
 //To be called from things that spill objects on the floor.
@@ -391,17 +415,6 @@
 /obj/proc/clean()
 	clean_blood()
 	color = initial(color)
-
-/obj/proc/output_spoken_message(var/message, var/message_verb = "transmits", var/display_overhead = TRUE, var/overhead_time = 2 SECONDS)
-	audible_message("\The <b>[src.name]</b> [message_verb], \"[message]\"")
-	if(display_overhead)
-		var/list/hearers = get_hearers_in_view(7, src)
-		var/list/clients_in_hearers = list()
-		for(var/mob/mob in hearers)
-			if(mob.client)
-				clients_in_hearers += mob.client
-		if(length(clients_in_hearers))
-			langchat_speech(message, hearers)
 
 /// Override this to customize the effects an activated signaler has.
 /obj/proc/do_signaler()
