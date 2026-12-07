@@ -152,5 +152,39 @@
 	name = "Marker Turf, Black"
 	color = "#181818"
 
+ABSTRACT_TYPE(/turf/unsimulated/marker/dept)
+
+/turf/unsimulated/marker/dept/command
+	name = "Marker Turf, Command"
+	color = "#3e4855"
+
+/turf/unsimulated/marker/dept/medical
+	name = "Marker Turf, Medical"
+	color = "#6a97b0"
+
+/turf/unsimulated/marker/dept/security
+	name = "Marker Turf, Security"
+	color = "#aa5f61"
+
+/turf/unsimulated/marker/dept/service
+	name = "Marker Turf, Service"
+	color = "#8daf6a"
+
+/turf/unsimulated/marker/dept/operations
+	name = "Marker Turf, Operations"
+	color = "#917448"
+
+/turf/unsimulated/marker/dept/engineering
+	name = "Marker Turf, Engineering"
+	color = "#b19664"
+
+/turf/unsimulated/marker/dept/research
+	name = "Marker Turf, Research"
+	color = "#8a7387"
+
+/turf/unsimulated/marker/dept/atmospherics
+	name = "Marker Turf, Atmospherics"
+	color = "#708997"
+
 /turf/unsimulated/floor/shuttle_ceiling
 	icon_state = "reinforced"
