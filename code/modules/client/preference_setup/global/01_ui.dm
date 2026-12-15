@@ -16,6 +16,8 @@
 	S["tgui_say_light_mode"]	>> pref.tgui_say_light_mode
 	S["ui_scale"]				>> pref.ui_scale
 	S["cursor_theme"]			>> pref.cursor_theme
+	S["storage_in_sidebar"]	>> pref.storage_in_sidebar
+	S["sidebar_storage_pins"]	>> pref.sidebar_storage_pins
 
 /datum/category_item/player_setup_item/player_global/ui/save_preferences(var/savefile/S)
 	S["UI_style"]				<< pref.UI_style
@@ -31,6 +33,8 @@
 	S["tgui_say_light_mode"]	<< pref.tgui_say_light_mode
 	S["ui_scale"]				<< pref.ui_scale
 	S["cursor_theme"]			<< pref.cursor_theme
+	S["storage_in_sidebar"]	<< pref.storage_in_sidebar
+	S["sidebar_storage_pins"]	<< pref.sidebar_storage_pins
 
 /datum/category_item/player_setup_item/player_global/ui/gather_load_query()
 	return list(
@@ -49,6 +53,8 @@
 				"tgui_say_light_mode",
 				"ui_scale",
 				"cursor_theme",
+				"storage_in_sidebar",
+				"sidebar_storage_pins",
 			),
 			"args" = list("ckey")
 		)
@@ -73,6 +79,8 @@
 			"tgui_say_light_mode",
 			"ui_scale",
 			"cursor_theme",
+			"storage_in_sidebar",
+			"sidebar_storage_pins",
 			"ckey" = 1
 		)
 	)
@@ -92,7 +100,9 @@
 		"tgui_inputs_swapped" = pref.tgui_inputs_swapped,
 		"tgui_say_light_mode" = pref.tgui_say_light_mode,
 		"ui_scale" = pref.ui_scale,
-		"cursor_theme" = pref.cursor_theme
+		"cursor_theme" = pref.cursor_theme,
+		"storage_in_sidebar" = pref.storage_in_sidebar,
+		"sidebar_storage_pins" = list2params(pref.sidebar_storage_pins)
 	)
 
 /datum/category_item/player_setup_item/player_global/ui/sanitize_preferences()
@@ -107,6 +117,15 @@
 	pref.tgui_inputs_swapped = sanitize_bool(pref.tgui_inputs_swapped, FALSE)
 	pref.tgui_say_light_mode = sanitize_bool(pref.tgui_say_light_mode, FALSE)
 	pref.ooccolor = sanitize_hexcolor(pref.ooccolor, initial(pref.ooccolor))
+	pref.storage_in_sidebar = sanitize_bool(pref.storage_in_sidebar, TRUE)
+	if(istext(pref.sidebar_storage_pins))
+		pref.sidebar_storage_pins = params2list(pref.sidebar_storage_pins)
+	var/list/pins = list()
+	if(islist(pref.sidebar_storage_pins))
+		for(var/label in pref.sidebar_storage_pins)
+			if(istext(label) && length(label) <= 32 && length(pins) < 16)
+				pins |= label
+	pref.sidebar_storage_pins = pins
 
 /datum/category_item/player_setup_item/player_global/ui/ui_data(mob/user)
 	var/list/fields = list(
@@ -121,6 +140,7 @@
 		list("label" = "Swapped Input Buttons", "value" = pref.tgui_inputs_swapped ? "On" : "Off", "action" = "tgui_inputs_swapped"),
 		list("label" = "TGUI Say Light Mode", "value" = pref.tgui_say_light_mode ? "On" : "Off", "action" = "tgui_say_light_mode"),
 		list("label" = "UI Scaling", "value" = pref.ui_scale ? "On" : "Off", "action" = "ui_scale"),
+		list("label" = "Containers Open In", "value" = pref.storage_in_sidebar ? "Sidebar" : "Windows", "action" = "storage_in_sidebar"),
 		list("label" = "FPS", "value" = pref.clientfps, "action" = "select_fps", "actions" = list(list("label" = "Reset", "action" = "reset", "value" = "fps", "icon" = "rotate")))
 	)
 	if(can_select_ooc_color(user))
@@ -189,6 +209,12 @@
 	else if(href_list["ui_scale"])
 		pref.ui_scale = !pref.ui_scale
 		user.client.tgui_say?.load()
+		return TOPIC_REFRESH
+
+	else if(href_list["storage_in_sidebar"])
+		pref.storage_in_sidebar = !pref.storage_in_sidebar
+		var/mob/body = pref.client?.mob
+		body?.hud_used?.toolbar?.set_tree_storage(pref.storage_in_sidebar)
 		return TOPIC_REFRESH
 
 	else if(href_list["select_ooc_color"])

@@ -227,6 +227,13 @@
 /obj/item/storage/proc/show_to(mob/user)
 	if(!user?.client || !storage_ui_accessible(user))
 		return
+	var/datum/human_toolbar/sidebar = user.get_storage_sidebar()
+	if(sidebar)
+		if(src in sidebar.popped_storage)
+			sidebar.focus_storage_window(src, user)
+		else
+			sidebar.open_storage_node(src, user)
+		return
 	if(!is_open_for(user))
 		for(var/obj/item/item in contents)
 			if(item.on_found(user))
@@ -236,9 +243,14 @@
 /obj/item/storage/proc/hide_from(mob/user)
 	var/datum/tgui/ui = SStgui.get_open_ui(user, src)
 	ui?.close()
+	var/datum/human_toolbar/sidebar = user?.get_storage_sidebar()
+	sidebar?.close_storage_node(src)
 
 /obj/item/storage/proc/is_open_for(mob/user)
-	return !!SStgui.get_open_ui(user, src)
+	if(SStgui.get_open_ui(user, src))
+		return TRUE
+	var/datum/human_toolbar/sidebar = user?.get_storage_sidebar()
+	return !!sidebar?.is_storage_expanded(src)
 
 /obj/item/storage/proc/open(mob/user)
 	if(use_sound)
@@ -251,9 +263,11 @@
 	hide_from(user)
 
 /obj/item/storage/proc/close_all()
+	SEND_SIGNAL(src, COMSIG_STORAGE_CLOSED_ALL)
 	return SStgui.close_uis(src)
 
 /obj/item/storage/proc/update_storage_ui()
+	SEND_SIGNAL(src, COMSIG_STORAGE_CONTENTS_CHANGED)
 	if(length(open_uis))
 		SStgui.update_uis(src)
 
@@ -283,6 +297,11 @@
 	ui = new(user, src, "ItemStorage", capitalize(name))
 	if(!ui.open())
 		qdel(ui)
+
+/obj/item/storage/ui_close(mob/user)
+	. = ..()
+	var/datum/human_toolbar/sidebar = user?.get_storage_sidebar()
+	sidebar?.storage_window_closed(src)
 
 /obj/item/storage/ui_static_data(mob/user)
 	var/offset = 0
@@ -330,11 +349,34 @@
 /obj/item/storage/proc/item_exceeds_size_limit(obj/item/item)
 	return !isnull(max_w_class) && item.w_class > max_w_class
 
-/obj/item/storage/ui_data(mob/user)
+/// Group keys ordered by item name, so the order doesn't change as items go in and out.
+/obj/item/storage/proc/storage_ui_keys_by_name(list/groups)
+	var/list/key_of = list()
+	for(var/group_key in groups)
+		var/list/group = groups[group_key]
+		key_of[group[1]] = group_key
+	var/list/firsts = list()
+	for(var/obj/item/item as anything in key_of)
+		firsts += item
+	sortTim(firsts, GLOBAL_PROC_REF(cmp_name_asc))
+	. = list()
+	for(var/obj/item/item as anything in firsts)
+		. += key_of[item]
+
+/obj/item/storage/proc/storage_ui_used()
+	. = 0
+	for(var/obj/item/item in contents)
+		. += storage_ui_item_usage(item)
+
+/**
+ * The grouped item entries shown by ItemStorage and the sidebar tree, and the space they use.
+ * With a sprite table each entry's sprite is a key into it (see sidebar_sprite_key()); without one, an inline data URI.
+ */
+/obj/item/storage/proc/storage_ui_entries(list/sprites, by_name = FALSE)
 	var/list/groups = storage_ui_groups()
 	var/list/items = list()
 	var/used = 0
-	for(var/group_key in groups)
+	for(var/group_key in (by_name ? storage_ui_keys_by_name(groups) : groups))
 		var/list/group = groups[group_key]
 		var/obj/item/item = group[1]
 		var/group_usage = 0
@@ -344,19 +386,24 @@
 		items += list(list(
 			"ref" = REF(item),
 			"name" = item.name,
-			"sprite" = icon2base64html(item, sourceonly = TRUE),
+			"sprite" = sprites ? sidebar_sprite_key(item, sprites) : icon2base64html(item, sourceonly = TRUE),
 			"count" = length(group),
 			"detail" = storage_ui_item_detail(item),
 			"usage" = group_usage,
 			"container" = istype(item, /obj/item/storage)
 		))
+	return list("items" = items, "used" = used)
+
+/obj/item/storage/ui_data(mob/user)
+	var/list/entries = storage_ui_entries()
 	var/obj/item/held = user.get_active_hand()
 	var/too_large = held && held != src && item_exceeds_size_limit(held)
 	return list(
-		"items" = items,
-		"capacity" = storage_ui_capacity(used),
+		"items" = entries["items"],
+		"capacity" = storage_ui_capacity(entries["used"]),
 		"usageUnit" = storage_ui_usage_unit(),
 		"held" = held != src ? held?.name : null,
+		"poppedOut" = !!(src in user.get_storage_sidebar()?.popped_storage),
 		"storeWarning" = too_large ? "Too large for \the [src]" : null,
 		"heldRef" = held ? REF(held) : null
 	)
@@ -364,6 +411,10 @@
 /obj/item/storage/ui_act(action, list/params, datum/tgui/ui, datum/ui_state/state)
 	if(..() || usr != ui.user || ui_status(usr, state) != UI_INTERACTIVE)
 		return
+	var/datum/human_toolbar/sidebar = usr.get_storage_sidebar()
+	if(action == "popIn")
+		sidebar?.pop_in_storage(src, usr)
+		return TRUE
 	var/obj/item/held = usr.get_active_hand()
 	if(params["heldRef"] != (held ? REF(held) : null))
 		return TRUE
@@ -374,6 +425,10 @@
 		if("item")
 			var/obj/item/item = locate(params["item"]) in contents
 			if(!istype(item) || item.loc != src)
+				return TRUE
+			// Opening a container from a popped-out window pops it out too, rather than into the sidebar tree.
+			if(sidebar && params["middle"] && istype(item, /obj/item/storage))
+				sidebar.pop_out_storage(item, usr)
 				return TRUE
 			var/list/modifiers = list()
 			var/button = params["middle"] ? "middle" : (params["right"] ? "right" : "left")

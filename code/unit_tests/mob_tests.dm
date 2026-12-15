@@ -907,6 +907,81 @@
 	TEST_ASSERT(H.get_active_hand() == pen && H.back == bag, "Closing the toolbar changed inventory.")
 	return TEST_PASS("Toolbar preserves inventory without native slots.")
 
+/datum/unit_test/human_toolbar_storage_tree
+	name = "MOB: Sidebar storage tree nests, pins and prunes containers"
+	groups = list("mob")
+
+/datum/unit_test/human_toolbar_storage_tree/start_test()
+	var/mob/living/carbon/human/H = new(locate(1, 1, 1))
+	H.hud_used = new(H)
+	H.hud_used.adding = list()
+	H.hud_used.hotkeybuttons = list()
+	var/datum/human_toolbar/toolbar = new(H.hud_used)
+	H.hud_used.toolbar = toolbar
+	toolbar.tree_storage = TRUE
+	. = check_tree(H, toolbar)
+	qdel(H)
+
+/datum/unit_test/human_toolbar_storage_tree/proc/check_tree(mob/living/carbon/human/H, datum/human_toolbar/toolbar)
+	var/obj/item/storage/backpack/bag = new(H)
+	TEST_ASSERT(H.equip_to_slot_if_possible(bag, slot_back_str), "Could not equip the test backpack.")
+	var/obj/item/storage/box/box = new(bag)
+	var/obj/item/pen/pen = new(box)
+	var/obj/item/storage/box/elsewhere = new(locate(5, 5, 1))
+
+	var/list/roots = H.sidebar_carried_storage()
+	TEST_ASSERT(roots[bag], "The worn backpack is not a root of the tree.")
+	var/list/tree = toolbar.storage_tree_data(H, roots)
+	var/list/node = tree["carried"][1]
+	TEST_ASSERT(node["ref"] == REF(bag) && !node["open"] && isnull(node["items"]), "A closed container sent its contents.")
+
+	TEST_ASSERT(toolbar.open_storage_node(bag, H) && toolbar.open_storage_node(box, H), "Could not expand carried containers.")
+	tree = toolbar.storage_tree_data(H, roots)
+	node = tree["carried"][1]
+	TEST_ASSERT(node["open"] && length(node["items"]) == 1, "The expanded backpack did not list the box.")
+	TEST_ASSERT(length(node["children"]) == 1 && node["children"][1]["items"][1]["ref"] == REF(pen), "The expanded box did not nest under the backpack.")
+	TEST_ASSERT(tree["sprites"][node["sprite"]], "A node's sprite key is missing from the sprite table.")
+	TEST_ASSERT(toolbar.locate_storage(REF(box)) == box && !toolbar.locate_storage(REF(elsewhere)), "Actions must only reach containers in the tree.")
+
+	toolbar.close_storage_node(bag)
+	tree = toolbar.storage_tree_data(H, roots)
+	TEST_ASSERT(!length(tree["carried"][1]["children"]) && !length(tree["nearby"]), "A box inside a collapsed backpack was still drawn.")
+
+	TEST_ASSERT(toolbar.toggle_storage_pin(bag, H), "Could not pin a carried container.")
+	TEST_ASSERT(!toolbar.toggle_storage_pin(elsewhere, H), "Pinned a container the owner does not carry.")
+	tree = toolbar.storage_tree_data(H, roots)
+	TEST_ASSERT(length(tree["pinned"]) == 1 && !length(tree["carried"]) && tree["pinned"][1]["open"], "A pinned container must move to the pinned strip, expanded.")
+	var/list/hotkey = toolbar.pinned_hotkey_target(H, 1)
+	TEST_ASSERT(hotkey && hotkey[1] == bag && hotkey[2] == box && !toolbar.pinned_hotkey_target(H, 2), "Pinned hotkeys must number the pinned strip's cells.")
+	TEST_ASSERT(tree["pinned"][1]["items"][1]["ref"] == REF(box), "The pinned strip and its hotkeys disagree on order.")
+
+	toolbar.set_tree_storage(FALSE)
+	TEST_ASSERT(!length(toolbar.open_storage) && !length(toolbar.pinned_storage) && !length(toolbar.watched_storage), "Switching to windows left the tree open.")
+	TEST_ASSERT(isnull(toolbar.storage_update(H, force = TRUE)) && !H.get_storage_sidebar(), "The tree is still sent with windows selected.")
+	toolbar.set_tree_storage(TRUE)
+	toolbar.open_storage_node(bag, H)
+
+	TEST_ASSERT(toolbar.pop_out_storage(bag, H) && (bag in toolbar.popped_storage) && !(bag in toolbar.open_storage), "Could not pop a container out.")
+	tree = toolbar.storage_tree_data(H, roots)
+	node = tree["carried"][1]
+	TEST_ASSERT(node["popped"] && !node["open"] && isnull(node["items"]), "A popped-out container still drew its contents in the tree.")
+	TEST_ASSERT(toolbar.pop_in_storage(bag, H) && (bag in toolbar.open_storage) && !(bag in toolbar.popped_storage), "Popping in did not expand the container in the tree.")
+
+	var/list/update = toolbar.storage_update(H, force = TRUE)
+	TEST_ASSERT(update["storageTree"] && update["storageSprites"], "A forced update must send the tree and sprites.")
+	TEST_ASSERT(isnull(toolbar.storage_update(H)), "An unchanged tree was sent again.")
+
+	H.drop_from_inventory(bag, locate(5, 5, 1))
+	roots = H.sidebar_carried_storage()
+	tree = toolbar.storage_tree_data(H, roots)
+	TEST_ASSERT(!length(tree["pinned"]) && !(box in toolbar.open_storage), "Containers out of reach stayed in the tree.")
+
+	qdel(box)
+	TEST_ASSERT(!(box in toolbar.watched_storage) && !(box in toolbar.open_storage), "A deleted container is still referenced.")
+	qdel(bag)
+	qdel(elsewhere)
+	return TEST_PASS("The storage tree follows the containers the owner can reach.")
+
 /datum/unit_test/sidebar_without_buttons
 	name = "MOB: Sidebar state and actions work without native buttons"
 	groups = list("mob")

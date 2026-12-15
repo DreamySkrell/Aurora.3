@@ -23,6 +23,10 @@ GLOBAL_LIST_EMPTY_TYPED(preferences_datums, /datum/preferences)
 	var/list/be_special_role = list()		//Special role selection
 	var/UI_style = "Midnight"
 	var/cursor_theme = "byond"
+	/// Containers open in the sidebar storage tree (TRUE) or in ItemStorage windows (FALSE).
+	var/storage_in_sidebar = TRUE
+	/// Worn slots (as the sidebar labels them, e.g. "Belt") whose containers start pinned.
+	var/list/sidebar_storage_pins = list()
 	var/toggles = TOGGLES_DEFAULT
 	var/sfx_toggles = ASFX_DEFAULT
 	var/UI_style_color = "#ffffff"

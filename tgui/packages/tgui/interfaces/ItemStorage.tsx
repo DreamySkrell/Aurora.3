@@ -26,6 +26,8 @@ type StorageData = {
   storeWarning?: string | null;
   itemAction?: string;
   initialOffset?: number;
+  /** Popped out of the sidebar storage tree; offers a button to put it back. */
+  poppedOut?: BooleanLike;
 };
 
 const compactModeKey = 'item-storage-compact';
@@ -96,16 +98,29 @@ export function ItemStorage() {
       height={330}
       initialOffset={data.initialOffset}
       buttons={
-        <button
-          type="button"
-          className="ItemStorage__compactToggle"
-          aria-label="Compact mode"
-          aria-pressed={!!compact}
-          title={compact ? 'Switch to grid' : 'Switch to compact list'}
-          onClick={toggleCompact}
-        >
-          <Icon name="list" />
-        </button>
+        <>
+          {!!data.poppedOut && (
+            <button
+              type="button"
+              className="ItemStorage__compactToggle"
+              aria-label="Put back in the sidebar"
+              title="Pop in: back into the sidebar"
+              onClick={() => act('popIn')}
+            >
+              <Icon name="down-left-and-up-right-to-center" />
+            </button>
+          )}
+          <button
+            type="button"
+            className="ItemStorage__compactToggle"
+            aria-label="Compact mode"
+            aria-pressed={!!compact}
+            title={compact ? 'Switch to grid' : 'Switch to compact list'}
+            onClick={toggleCompact}
+          >
+            <Icon name="list" />
+          </button>
+        </>
       }
     >
       <Window.Content

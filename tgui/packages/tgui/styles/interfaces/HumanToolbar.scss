@@ -1323,3 +1323,183 @@
     input { width: 100%; min-width: 0; background: transparent; color: inherit; font: inherit; outline: 0; border: 0; }
   }
 }
+
+// Storage tree: containers open in place in the sidebar (see INVENTORY_SIDEBAR_PLAN.md).
+.HumanToolbar {
+  &__storage--tree {
+    padding-top: 8px;
+    li + li { border-top: 0; }
+  }
+  &__storage--tree + &__storage {
+    margin-top: 0;
+    padding-top: 6px;
+  }
+  &__storageScroll {
+    max-height: 45vh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+  }
+  &__storageGroup + &__storageGroup { margin-top: 6px; }
+  &__storageGroupTitle {
+    margin: 0 0 2px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--sidebar-muted);
+  }
+  &__storageBranch {
+    padding-inline-start: calc(var(--storage-depth, 0) * 10px);
+  }
+  &__storageChildren &__storageBranch {
+    // A guide line for each nesting level.
+    background: linear-gradient(var(--sidebar-rule), var(--sidebar-rule)) no-repeat
+      calc(var(--storage-depth) * 10px - 6px) 0 / 1px 100%;
+  }
+  &__storageRow {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    min-width: 0;
+  }
+  button#{&}__storageToggle {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 5px;
+    min-width: 0;
+    min-height: 28px;
+    padding: 1px 3px;
+    text-align: left;
+    &:disabled { cursor: default; opacity: 0.7; }
+  }
+  &__storageChevron {
+    flex: none;
+    width: 5px;
+    height: 5px;
+    margin-inline: 2px;
+    border-inline-end: 1px solid currentColor;
+    border-block-end: 1px solid currentColor;
+    transform: rotate(-45deg);
+    [aria-expanded='true'] > & { transform: rotate(45deg); }
+  }
+  &__storageLabel {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    small { color: var(--sidebar-muted); font-size: 11px; }
+  }
+  &__storageCapacity, &__storageLock {
+    flex: none;
+    color: var(--sidebar-muted);
+    font-size: 11px;
+  }
+  button#{&}__storageAction {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    color: var(--sidebar-muted);
+    &[aria-pressed='true'] { color: var(--sidebar-indicator); box-shadow: none; }
+  }
+  &__storageGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 34px);
+    gap: 3px;
+    margin: 0;
+    padding: 2px 0 6px 16px;
+    list-style: none;
+  }
+  &__storageChildren, &__storageTree {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  button#{&}__storageCell {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    background: var(--sidebar-control);
+    border: 1px solid var(--sidebar-rule);
+    border-radius: 2px;
+    img { width: 32px; height: 32px; }
+    &:hover { background: var(--tab-background-hover); border-color: var(--sidebar-indicator); }
+    &[aria-expanded='true'] { border-color: var(--sidebar-indicator); }
+  }
+  &__storageCount {
+    position: absolute;
+    right: 1px;
+    bottom: 0;
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--sidebar-amber);
+    text-shadow: 0 0 2px var(--sidebar-control), 0 0 2px var(--sidebar-control);
+    pointer-events: none;
+  }
+  &__storageNested {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--sidebar-muted);
+    [aria-expanded='true'] > & { background: var(--sidebar-indicator); }
+  }
+  &__storageEmpty {
+    grid-column: 1 / -1;
+    color: var(--sidebar-muted);
+    font-size: 11px;
+  }
+  &__storageRow, &__storageGrid {
+    &[data-over='true'] { outline: 2px solid var(--tab-color-selected); outline-offset: -2px; }
+  }
+  &__storageInfo {
+    display: flex;
+    flex-direction: column;
+    min-height: 32px;
+    margin-top: 4px;
+    padding-top: 4px;
+    border-top: 1px solid var(--sidebar-rule);
+    strong, small {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    small { color: var(--sidebar-muted); font-size: 11px; }
+  }
+}
+
+.HumanToolbar__storageHotkey {
+  position: absolute;
+  top: 0;
+  left: 2px;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--sidebar-indicator);
+  text-shadow: 0 0 2px var(--sidebar-control), 0 0 2px var(--sidebar-control);
+  pointer-events: none;
+}
+
+.HumanToolbar__storagePopped {
+  flex: none;
+  padding: 0 3px;
+  border: 1px solid var(--sidebar-rule);
+  border-radius: 2px;
+  color: var(--sidebar-muted);
+  font-size: 10px;
+}
+// Three row actions must fit beside the name in a 235px sidebar.
+.HumanToolbar button.HumanToolbar__storageAction {
+  width: 20px;
+  height: 22px;
+}

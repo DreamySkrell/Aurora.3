@@ -23,6 +23,7 @@ import {
 } from './HumanToolbar/SidebarBackgrounds';
 import { getActiveStatuses, StatusChips, statusBounds, type ToolbarStatus } from './HumanToolbarStatus';
 import type { Pocket } from './EquipmentMenu';
+import { StorageTree, type StorageTreeData, storageTreeRefs } from './HumanToolbar/StorageTree';
 
 type Control = {
   name: string;
@@ -81,6 +82,9 @@ type Data = {
   cockpit?: CockpitData | null;
 
   storage: StorageShortcut[];
+  /** Present when containers open in the sidebar instead of windows. */
+  storageTree?: StorageTreeData;
+  storageSprites?: Record<string, string>;
   pockets: Pocket[];
   gunActions: { key: string; label: string; sprite: string; gunRef: string }[];
   buttons: Record<string, Control>;
@@ -501,6 +505,12 @@ export function HumanToolbar() {
   const openAbove = upHint?.state === 'uphint1';
   const eyeAction = data.eyesClosed ? 'Open Eyes' : 'Close Eyes';
   const dragged = useRef<{ key: string; itemRef: string } | null>(null);
+  const activeHeld = (data.hands || [])
+    .map((key) => buttons[key])
+    .find((control) => control?.state === 'hand_active');
+  // Containers drawn in the tree need no shortcut; holsters and the chassis hatch keep theirs.
+  const treeRefs = storageTreeRefs(data.storageTree);
+  const shortcuts = (data.storage || []).filter(({ ref }) => !treeRefs.has(ref));
   const [dragOver, setDragOver] = useState('');
   useEffect(() => {
     act('mounted');
@@ -1095,13 +1105,26 @@ export function HumanToolbar() {
             )}
             <div className="HumanToolbar__idle">{sidebarBackground('idle')}</div>
           </div>
-          {!!(data.storage?.length || data.pockets?.length) && (
+          {data.storageTree && (
+            <CollapsibleSection
+              className="HumanToolbar__storage HumanToolbar__storage--tree"
+              title="Storage"
+            >
+              <StorageTree
+                tree={data.storageTree}
+                sprites={data.storageSprites || {}}
+                heldRef={activeHeld?.itemRef || null}
+                heldName={activeHeld?.item || null}
+              />
+            </CollapsibleSection>
+          )}
+          {!!(shortcuts.length || data.pockets?.length) && (
             <CollapsibleSection
               className="HumanToolbar__storage"
-              title="Quick Storage"
+              title={data.storageTree ? 'Pockets' : 'Quick Storage'}
             >
               <ul>
-                {data.storage?.map(({ ref, name, slot, sprite }) => (
+                {shortcuts.map(({ ref, name, slot, sprite }) => (
                   <li key={ref}>
                     <Button
                       {...{

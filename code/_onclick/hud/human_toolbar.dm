@@ -17,6 +17,7 @@
 		return
 	if(!toolbar)
 		toolbar = new(src)
+	toolbar.set_tree_storage(mymob.client.prefs?.storage_in_sidebar)
 	var/mob/living/carbon/human/H = mymob
 	H.update_up_hint()
 	toolbar.ui_interact(mymob)
@@ -103,7 +104,8 @@
 
 /datum/human_toolbar/Destroy()
 	if(hud.mymob)
-		UnregisterSignal(hud.mymob, list(COMSIG_INTENT_CHANGE, COMSIG_MOB_STAMINA_CHANGED, COMSIG_MOB_ACTIVE_HAND_CHANGED, COMSIG_HUMAN_HEALTH_UPDATED, COMSIG_HUMAN_UP_HINT_CHANGED, COMSIG_HUMAN_SUSTENANCE_HUD_CHANGED, COMSIG_HUMAN_HUD_STATUS_CHANGED))
+		UnregisterSignal(hud.mymob, list(COMSIG_INTENT_CHANGE, COMSIG_MOB_STAMINA_CHANGED, COMSIG_MOB_ACTIVE_HAND_CHANGED, COMSIG_HUMAN_HEALTH_UPDATED, COMSIG_HUMAN_UP_HINT_CHANGED, COMSIG_HUMAN_SUSTENANCE_HUD_CHANGED, COMSIG_HUMAN_HUD_STATUS_CHANGED, COMSIG_MOVABLE_MOVED))
+	clear_storage_tree()
 	SStgui.close_uis(src)
 	set_active(FALSE)
 	hud = null
@@ -158,15 +160,25 @@
 		if(mounted && !listening_for_updates)
 			RegisterSignals(user, list(COMSIG_MOB_STAMINA_CHANGED, COMSIG_MOB_ACTIVE_HAND_CHANGED, COMSIG_HUMAN_UP_HINT_CHANGED, COMSIG_HUMAN_SUSTENANCE_HUD_CHANGED, COMSIG_HUMAN_HUD_STATUS_CHANGED), PROC_REF(queue_update))
 			RegisterSignal(user, COMSIG_HUMAN_HEALTH_UPDATED, PROC_REF(queue_health_update))
+			RegisterSignal(user, COMSIG_MOVABLE_MOVED, PROC_REF(owner_moved))
 			listening_for_updates = TRUE
 		// A HUD is always open. Only transmit changes in the visible controls.
-		var/list/data = ui_data(user)
+		// Storage is built and compared on its own, so a stamina tick doesn't resend the inventory.
+		var/list/update = list()
+		var/list/data = toolbar_data(user)
 		var/snapshot = json_encode(data)
-		if(snapshot != last_snapshot)
+		var/controls_changed = snapshot != last_snapshot
+		if(controls_changed)
 			last_snapshot = snapshot
 			last_status_snapshot = json_encode(data["statuses"])
 			last_blood_loss = data["bloodLoss"]
-			ui.send_update(data)
+			update = data
+		var/list/storage = hud.hud_shown ? storage_update(user) : null
+		if(storage)
+			update += storage
+		if(length(update))
+			ui.send_update(update)
+		if(controls_changed)
 			status_overlay?.refresh(user)
 		return
 	ui = SStgui.try_update_ui(user, src, ui)
@@ -180,6 +192,9 @@
 	last_snapshot = null
 	last_status_snapshot = null
 	last_blood_loss = null
+	last_storage_snapshot = null
+	last_storage_sprites = null
+	storage_dirty = TRUE
 	set_active(FALSE)
 
 /datum/human_toolbar/proc/set_active(enabled)
@@ -269,6 +284,13 @@
 	return parts
 
 /datum/human_toolbar/ui_data(mob/user)
+	. = toolbar_data(user)
+	var/list/storage = hud.hud_shown ? storage_update(user, force = TRUE) : null
+	if(storage)
+		. += storage
+
+/// Everything in the sidebar except the storage tree.
+/datum/human_toolbar/proc/toolbar_data(mob/user)
 	var/mob/living/carbon/human/H = user
 	set_active(mounted && hud.hud_shown)
 	var/list/buttons = list()
@@ -592,7 +614,11 @@
 /mob/living/carbon/human/proc/sidebar_storage_data()
 	var/list/targets = sidebar_storage_targets()
 	var/list/entries = list()
+	// With the storage tree on, containers are drawn there; only holsters and the chassis hatch need shortcuts.
+	var/tree = !!get_storage_sidebar()
 	for(var/obj/item/target as anything in targets)
+		if(tree && istype(target, /obj/item/storage))
+			continue
 		var/obj/item/display = target
 		if(istype(target, /obj/item/storage/internal))
 			var/obj/item/storage/internal/pocket = target
@@ -815,6 +841,8 @@
 		return
 	if(action == "cockpit")
 		return usr.piloted_mech()?.cockpit_action(usr, params)
+	if(action in list("toggleStorage", "pinStorage", "storeInStorage", "storageItem", "moveStorageItem", "popOutStorage", "popInStorage"))
+		return storage_act(action, params, usr)
 	if(action == "releasePull")
 		for(var/obj/item/grab/grip in usr.get_held_items())
 			if(grip.grabbed && REF(grip.grabbed) == params["ref"])

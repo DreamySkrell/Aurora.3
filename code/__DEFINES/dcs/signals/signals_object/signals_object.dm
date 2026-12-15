@@ -21,6 +21,13 @@
 ///from base of obj/item/pickup(): (mob/user)
 #define COMSIG_ITEM_PICKUP "item_pickup"
 
+// /obj/item/storage signals
+
+///from base of /obj/item/storage/proc/update_storage_ui(), after items are added or removed: ()
+#define COMSIG_STORAGE_CONTENTS_CHANGED "storage_contents_changed"
+///from base of /obj/item/storage/proc/close_all(), when the container closes for every viewer: ()
+#define COMSIG_STORAGE_CLOSED_ALL "storage_closed_all"
+
 ///from base of /obj/item/attack(): (mob/living, mob/living, params)
 #define COMSIG_ITEM_ATTACK "item_attack"
 ///from base of obj/item/attack_self(): (/mob)
