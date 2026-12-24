@@ -75,3 +75,104 @@
 	name = "\improper 2x2 Orion Express logo"
 	icon = 'icons/turf/decals/big/ox_2x2.dmi'
 	icon_state = "0,0"
+
+/// Hedgemaze Previews, all of them 3x3
+/obj/effect/floor_decal/big/hedgemaze_square_full
+	name = "full 3x3 square Hedgemaze logo"
+	icon = 'icons/turf/decals/big/hedgemaze_3x3_preview.dmi'
+	icon_state = "hedgemaze_square"
+
+	decal_path = "/obj/effect/floor_decal/hedgemaze_square"
+	decals = list(
+		"0,0", "1,0", "2,0",
+		"0,1", "1,1", "2,1",
+		"0,2", "1,2", "2,2"
+	)
+
+/obj/effect/floor_decal/big/hedgemaze_square_full/writing
+	name = "full 3x3 square Hedgemaze logo with writing"
+	icon_state = "hedgemaze_square_writing"
+	decal_path = "/obj/effect/floor_decal/hedgemaze_square/writing"
+
+/obj/effect/floor_decal/big/hedgemaze_round_full
+	name = "full 3x3 round Hedgemaze logo"
+	icon = 'icons/turf/decals/big/hedgemaze_3x3_preview.dmi'
+	icon_state = "hedgemaze_round"
+
+	decal_path = "/obj/effect/floor_decal/hedgemaze_round"
+	decals = list(
+		"0,0", "1,0", "2,0",
+		"0,1", "1,1", "2,1",
+		"0,2", "1,2", "2,2"
+	)
+
+/obj/effect/floor_decal/big/hedgemaze_round_full/writing
+	name = "full 3x3 round Hedgemaze logo with writing"
+	icon_state = "hedgemaze_round_writing"
+	decal_path = "/obj/effect/floor_decal/hedgemaze_round/writing"
+
+// Hedgemaze. The decal cache is keyed by name, so every variant needs its own
+/obj/effect/floor_decal/hedgemaze_square
+	name = "\improper 3x3 square Hedgemaze logo"
+	icon = 'icons/turf/decals/big/hedgemaze_square_3x3.dmi'
+	icon_state = "0,0"
+
+/obj/effect/floor_decal/hedgemaze_square/writing
+	name = "\improper 3x3 square Hedgemaze logo with writing"
+	icon = 'icons/turf/decals/big/hedgemaze_square_writing_3x3.dmi'
+
+/obj/effect/floor_decal/hedgemaze_round
+	name = "\improper 3x3 round Hedgemaze logo"
+	icon = 'icons/turf/decals/big/hedgemaze_round_3x3.dmi'
+	icon_state = "0,0"
+
+/obj/effect/floor_decal/hedgemaze_round/writing
+	name = "\improper 3x3 round Hedgemaze logo with writing"
+	icon = 'icons/turf/decals/big/hedgemaze_round_writing_3x3.dmi'
+
+/obj/effect/floor_decal/big/hedgemaze_square_small
+	name = "full 2x2 square Hedgemaze logo"
+	icon = 'icons/turf/decals/big/hedgemaze_2x2_preview.dmi'
+	icon_state = "hedgemaze_square"
+
+	decal_path = "/obj/effect/floor_decal/hedgemaze_square_small"
+	decals = list(
+		"0,0", "1,0",
+		"0,1", "1,1"
+	)
+
+/obj/effect/floor_decal/hedgemaze_square_small
+	name = "\improper 2x2 square Hedgemaze logo"
+	icon = 'icons/turf/decals/big/hedgemaze_square_2x2.dmi'
+	icon_state = "0,0"
+
+/obj/effect/floor_decal/big/hedgemaze_round_small
+	name = "full 2x2 round Hedgemaze logo"
+	icon = 'icons/turf/decals/big/hedgemaze_2x2_preview.dmi'
+	icon_state = "hedgemaze_round"
+
+	decal_path = "/obj/effect/floor_decal/hedgemaze_round_small"
+	decals = list(
+		"0,0", "1,0",
+		"0,1", "1,1"
+	)
+
+/obj/effect/floor_decal/hedgemaze_round_small
+	name = "\improper 2x2 round Hedgemaze logo"
+	icon = 'icons/turf/decals/big/hedgemaze_round_2x2.dmi'
+	icon_state = "0,0"
+
+/obj/effect/floor_decal/big/hedgemaze_writing
+	name = "full 2x1 Hedgemaze writing"
+	icon = 'icons/turf/decals/big/hedgemaze_writing_2x1_preview.dmi'
+	icon_state = "hedgemaze_writing"
+
+	decal_path = "/obj/effect/floor_decal/hedgemaze_writing"
+	decals = list(
+		"0,0", "1,0"
+	)
+
+/obj/effect/floor_decal/hedgemaze_writing
+	name = "\improper 2x1 Hedgemaze writing"
+	icon = 'icons/turf/decals/big/hedgemaze_writing_2x1.dmi'
+	icon_state = "0,0"
