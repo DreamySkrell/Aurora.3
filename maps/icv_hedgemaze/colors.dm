@@ -17,7 +17,9 @@
 	var/security_decal = COLOR_RED_GRAY
 	var/security_decal_alt = COLOR_DARK_ORANGE
 	var/security_door_fill = COLOR_RED_GRAY
+	var/security_door_fill_alt = COLOR_GRAY
 	var/security_door_stripe = COLOR_DARK_BLUE_GRAY
+	var/security_door_stripe_alt = COLOR_DARK_BLUE_GRAY
 
 	// service
 	var/service_decal = COLOR_GREEN_GRAY
@@ -45,3 +47,18 @@
 	var/atmospherics_decal = COLOR_BEIGE
 	var/atmospherics_door_fill = COLOR_BEIGE
 	var/atmospherics_door_stripe = COLOR_PALE_BLUE_GRAY
+
+	// general, for hallways, docks, and other common areas
+	var/general_decal = COLOR_GRAY
+
+	// hallway, doors only
+	var/hallway_door_fill = COLOR_GRAY20
+	var/hallway_door_stripe = COLOR_GRAY
+
+	// restroom, doors only
+	var/restroom_door_fill = COLOR_GRAY
+	var/restroom_door_stripe = COLOR_GRAY20
+
+	// maintenance, doors only
+	var/maintenance_door_fill = COLOR_GRAY20
+	var/maintenance_door_stripe = COLOR_BEIGE

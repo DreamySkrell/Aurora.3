@@ -1,6 +1,8 @@
 
 // ----------------------------------- floor decals
 
+ABSTRACT_TYPE(/obj/effect/floor_decal/corner/hedgemaze)
+
 /obj/effect/floor_decal/corner/hedgemaze/command
 	name = "command corner"
 	color = /datum/define/hedgemaze/colors::command_decal
@@ -145,7 +147,21 @@
 	icon_state = "preview_threethirds"
 	blend_state = "threethirds"
 
+/obj/effect/floor_decal/corner/hedgemaze/general
+	name = "general corner"
+	color = /datum/define/hedgemaze/colors::general_decal
+
+/obj/effect/floor_decal/corner/hedgemaze/general/diagonal
+	icon_state = "preview_diagonal"
+	blend_state = "diagonal"
+
+/obj/effect/floor_decal/corner/hedgemaze/general/full
+	icon_state = "preview_threethirds"
+	blend_state = "threethirds"
+
 // ----------------------------------- door paint, fill
+
+ABSTRACT_TYPE(/obj/effect/map_effect/marker/door_paint/fill/hedgemaze)
 
 /obj/effect/map_effect/marker/door_paint/fill/hedgemaze/command
 	color = /datum/define/hedgemaze/colors::command_door_fill
@@ -155,6 +171,9 @@
 
 /obj/effect/map_effect/marker/door_paint/fill/hedgemaze/security
 	color = /datum/define/hedgemaze/colors::security_door_fill
+
+/obj/effect/map_effect/marker/door_paint/fill/hedgemaze/security_alt
+	color = /datum/define/hedgemaze/colors::security_door_fill_alt
 
 /obj/effect/map_effect/marker/door_paint/fill/hedgemaze/service
 	color = /datum/define/hedgemaze/colors::service_door_fill
@@ -171,7 +190,18 @@
 /obj/effect/map_effect/marker/door_paint/fill/hedgemaze/atmospherics
 	color = /datum/define/hedgemaze/colors::atmospherics_door_fill
 
+/obj/effect/map_effect/marker/door_paint/fill/hedgemaze/hallway
+	color = /datum/define/hedgemaze/colors::hallway_door_fill
+
+/obj/effect/map_effect/marker/door_paint/fill/hedgemaze/restroom
+	color = /datum/define/hedgemaze/colors::restroom_door_fill
+
+/obj/effect/map_effect/marker/door_paint/fill/hedgemaze/maintenance
+	color = /datum/define/hedgemaze/colors::maintenance_door_fill
+
 // ----------------------------------- door paint, stripe
+
+ABSTRACT_TYPE(/obj/effect/map_effect/marker/door_paint/stripe/hedgemaze)
 
 /obj/effect/map_effect/marker/door_paint/stripe/hedgemaze/command
 	color = /datum/define/hedgemaze/colors::command_door_stripe
@@ -181,6 +211,9 @@
 
 /obj/effect/map_effect/marker/door_paint/stripe/hedgemaze/security
 	color = /datum/define/hedgemaze/colors::security_door_stripe
+
+/obj/effect/map_effect/marker/door_paint/stripe/hedgemaze/security_alt
+	color = /datum/define/hedgemaze/colors::security_door_stripe_alt
 
 /obj/effect/map_effect/marker/door_paint/stripe/hedgemaze/service
 	color = /datum/define/hedgemaze/colors::service_door_stripe
@@ -196,3 +229,12 @@
 
 /obj/effect/map_effect/marker/door_paint/stripe/hedgemaze/atmospherics
 	color = /datum/define/hedgemaze/colors::atmospherics_door_stripe
+
+/obj/effect/map_effect/marker/door_paint/stripe/hedgemaze/hallway
+	color = /datum/define/hedgemaze/colors::hallway_door_stripe
+
+/obj/effect/map_effect/marker/door_paint/stripe/hedgemaze/restroom
+	color = /datum/define/hedgemaze/colors::restroom_door_stripe
+
+/obj/effect/map_effect/marker/door_paint/stripe/hedgemaze/maintenance
+	color = /datum/define/hedgemaze/colors::maintenance_door_stripe
