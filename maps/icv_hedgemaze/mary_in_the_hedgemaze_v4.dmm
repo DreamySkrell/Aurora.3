@@ -263,6 +263,11 @@
 	color = "#706153"
 	},
 /area/space)
+"aK" = (
+/obj/effect/floor_decal/corner/hedgemaze/general/diagonal,
+/obj/effect/map_effect/marker/room/service/kitchen,
+/turf/simulated/floor/tiled/white,
+/area/space)
 "aN" = (
 /obj/effect/floor_decal/corner/hedgemaze/command{
 	dir = 4
@@ -1295,7 +1300,7 @@
 /obj/effect/floor_decal/industrial/outline_segment/red{
 	dir = 5
 	},
-/obj/structure/machinery/papershredder,
+/obj/structure/machinery/libraryscanner,
 /turf/simulated/floor/tiled,
 /area/space)
 "dP" = (
@@ -5421,6 +5426,10 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/space)
+"qb" = (
+/obj/effect/map_effect/marker/room/service/chapel,
+/turf/simulated/floor/lino,
+/area/space)
 "qc" = (
 /obj/structure/lattice/catwalk/indoor/planks/deep,
 /obj/structure/railing/fence{
@@ -5444,6 +5453,17 @@
 	},
 /obj/effect/floor_decal/industrial/outline_segment/red{
 	dir = 9
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"qf" = (
+/obj/structure/table/stone/marble,
+/obj/item/reagent_containers/food/drinks/shaker{
+	pixel_y = 13
+	},
+/obj/item/reagent_containers/food/drinks/shaker{
+	pixel_x = 10;
+	pixel_y = 13
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
@@ -6949,6 +6969,7 @@
 /obj/effect/floor_decal/spline/fancy/wood/corner{
 	dir = 8
 	},
+/obj/effect/map_effect/marker/room/service/cafe,
 /turf/simulated/floor/wood/walnut,
 /area/space)
 "uK" = (
@@ -6956,10 +6977,6 @@
 	dir = 10
 	},
 /turf/simulated/floor/wood/walnut,
-/area/space)
-"uM" = (
-/obj/structure/closet/secure_closet/cabinet/beer/horizon,
-/turf/simulated/floor/tiled/dark,
 /area/space)
 "uN" = (
 /obj/effect/floor_decal/corner/hedgemaze/operations{
@@ -7974,6 +7991,10 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/space)
+"yb" = (
+/obj/effect/map_effect/marker/room/service/library,
+/turf/simulated/floor/wood/mahogany,
+/area/space)
 "yc" = (
 /obj/structure/machinery/r_n_d/server/advanced/core,
 /turf/simulated/floor/bluegrid/server,
@@ -8890,6 +8911,14 @@
 	color = "#706153"
 	},
 /area/space)
+"AS" = (
+/obj/effect/floor_decal/corner/hedgemaze/general/diagonal,
+/obj/structure/sink/kitchen{
+	name = "autopsy sink";
+	pixel_y = 23
+	},
+/turf/simulated/floor/tiled/white,
+/area/space)
 "AT" = (
 /obj/effect/floor_decal/corner/teal{
 	dir = 4
@@ -9143,6 +9172,13 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"BC" = (
+/obj/effect/floor_decal/corner/hedgemaze/command{
+	dir = 5
+	},
+/obj/effect/map_effect/marker/room/service/cafe,
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "BF" = (
 /obj/effect/floor_decal/corner/hedgemaze/security_alt,
 /obj/effect/floor_decal/industrial/outline_door/red{
@@ -9170,7 +9206,7 @@
 /obj/effect/floor_decal/corner/hedgemaze/medical/diagonal,
 /obj/structure/sink/kitchen{
 	name = "autopsy sink";
-	pixel_y = 17
+	pixel_y = 23
 	},
 /turf/simulated/floor/tiled/white,
 /area/space)
@@ -9830,6 +9866,10 @@
 	id = "Robocompo";
 	reversed = 1
 	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"DC" = (
+/obj/effect/map_effect/marker/room/service/kitchen_freezer,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "DD" = (
@@ -10762,6 +10802,16 @@
 	dir = 5
 	},
 /obj/structure/bed/stool/bar/padded/teal,
+/turf/simulated/floor/wood/walnut,
+/area/space)
+"Gw" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 5
+	},
+/obj/structure/sink/kitchen{
+	name = "autopsy sink";
+	pixel_y = 23
+	},
 /turf/simulated/floor/wood/walnut,
 /area/space)
 "Gx" = (
@@ -12384,6 +12434,10 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"Ly" = (
+/obj/effect/map_effect/marker/room/service/bar,
+/turf/simulated/floor/wood,
 /area/space)
 "Lz" = (
 /obj/structure/railing/mapped{
@@ -14793,8 +14847,12 @@
 	dir = 8
 	},
 /obj/item/versebook/tribunal{
-	pixel_x = 2;
-	pixel_y = 2
+	pixel_x = -4;
+	pixel_y = 8
+	},
+/obj/item/versebook/trinary{
+	pixel_x = 5;
+	pixel_y = -10
 	},
 /turf/simulated/floor/wood,
 /area/space)
@@ -16895,6 +16953,13 @@
 /obj/structure/lattice/catwalk/indoor/planks/deep,
 /obj/random/pottedplant,
 /turf/template_noop,
+/area/space)
+"Zd" = (
+/obj/structure/sink/kitchen{
+	name = "autopsy sink";
+	pixel_y = 23
+	},
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "Ze" = (
 /obj/effect/floor_decal/corner/hedgemaze/general{
@@ -99818,7 +99883,7 @@ VC
 oq
 XM
 mo
-hO
+yb
 ls
 TC
 la
@@ -102888,7 +102953,7 @@ MZ
 in
 Zk
 Zk
-Zk
+qb
 Zk
 Zk
 in
@@ -103655,7 +103720,7 @@ xk
 QE
 mN
 Di
-MZ
+Zy
 Zk
 Us
 Pf
@@ -154237,7 +154302,7 @@ VT
 Di
 gg
 po
-po
+FN
 gg
 IN
 IN
@@ -155523,7 +155588,7 @@ ZZ
 ZZ
 po
 CU
-ZZ
+jt
 gU
 fp
 Nz
@@ -155780,7 +155845,7 @@ FY
 FY
 TQ
 po
-po
+gg
 gU
 sy
 JZ
@@ -156036,8 +156101,8 @@ Di
 Di
 Rs
 Rd
-po
-FY
+FN
+RC
 gU
 Hr
 LD
@@ -156105,7 +156170,7 @@ vX
 vX
 vX
 vX
-vX
+IT
 Di
 Wp
 sn
@@ -156293,7 +156358,7 @@ DQ
 Di
 Rs
 Rd
-po
+SU
 nt
 Di
 Di
@@ -156366,7 +156431,7 @@ eX
 ih
 Wv
 gg
-gg
+DC
 sn
 Wl
 Di
@@ -156550,7 +156615,7 @@ DQ
 Di
 Rs
 Rd
-po
+CU
 wc
 Di
 vu
@@ -156873,7 +156938,7 @@ Ht
 Ci
 ip
 vX
-vX
+aK
 vX
 vX
 gK
@@ -157063,7 +157128,7 @@ dB
 OQ
 Di
 Rs
-po
+Go
 po
 Rs
 Di
@@ -157900,7 +157965,7 @@ YP
 Ht
 kh
 Di
-IT
+AS
 vX
 vX
 Pi
@@ -158587,7 +158652,7 @@ Di
 Pp
 Di
 Di
-rs
+Gw
 uI
 vw
 UL
@@ -158930,7 +158995,7 @@ RV
 ih
 Wv
 gg
-uM
+kX
 ff
 Wj
 DF
@@ -159442,7 +159507,7 @@ il
 rC
 Ms
 Di
-kX
+Zd
 Iw
 ML
 Io
@@ -159701,7 +159766,7 @@ vN
 ih
 Wv
 Iw
-ML
+Ly
 Io
 YN
 Di
@@ -160209,7 +160274,7 @@ tt
 tt
 Di
 Di
-gg
+Zd
 gg
 iP
 Di
@@ -160471,7 +160536,7 @@ gL
 un
 Di
 UH
-ip
+qf
 qK
 tM
 xA
@@ -161985,7 +162050,7 @@ wQ
 sQ
 DQ
 WV
-iY
+BC
 wQ
 xa
 aX
