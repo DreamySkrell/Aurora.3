@@ -234,6 +234,9 @@
 	if(occupant)
 		. += SPAN_NOTICE("<b>[occupant]</b> [occupant.get_pronoun("is")] inside \the [initial(name)].")
 
+/obj/structure/machinery/cryopod/blue
+	icon = 'icons/obj/machinery/cryopod_blue.dmi'
+
 /obj/structure/machinery/cryopod/robot
 	name = "robotic storage unit"
 	desc = "A storage unit for robots."

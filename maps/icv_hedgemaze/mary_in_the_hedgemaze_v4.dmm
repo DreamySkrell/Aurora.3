@@ -52,6 +52,14 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/space)
+"ag" = (
+/obj/structure/machinery/iv_drip,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/medical_alt,
+/turf/simulated/floor/tiled/freezer{
+	name = "cold storage tiles";
+	temperature = 278
+	},
+/area/space)
 "ai" = (
 /obj/structure/machinery/door/firedoor/noid,
 /obj/effect/floor_decal/industrial/hatch_door/red{
@@ -317,6 +325,21 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"aZ" = (
+/obj/structure/table/rack,
+/obj/item/storage/box/unique/freezer/organcooler{
+	pixel_x = -5;
+	pixel_y = 9
+	},
+/obj/item/storage/box/unique/freezer/organcooler{
+	pixel_y = 2
+	},
+/obj/effect/floor_decal/industrial/outline/hedgemaze/medical_alt,
+/turf/simulated/floor/tiled/freezer{
+	name = "cold storage tiles";
+	temperature = 278
+	},
+/area/space)
 "ba" = (
 /obj/effect/floor_decal/corner/hedgemaze/engineering{
 	dir = 5
@@ -368,6 +391,7 @@
 /area/space)
 "bf" = (
 /obj/structure/machinery/vending/wardrobe/horizon/cargo,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/operations,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "bh" = (
@@ -623,6 +647,13 @@
 	dir = 5
 	},
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"bZ" = (
+/obj/structure/table/reinforced{
+	req_access = list(33)
+	},
+/obj/structure/machinery/door/window/desk/eastright,
+/turf/simulated/floor/plating,
 /area/space)
 "ca" = (
 /obj/effect/floor_decal/corner/hedgemaze/service_alt,
@@ -921,6 +952,7 @@
 /area/space)
 "cY" = (
 /obj/structure/machinery/vending/wardrobe/horizon/chem,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/medical_alt,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "cZ" = (
@@ -1066,10 +1098,6 @@
 "du" = (
 /obj/effect/step_trigger/cargo_elevator,
 /turf/simulated/floor/plating/cargo_elevator,
-/area/space)
-"dv" = (
-/obj/structure/table/standard,
-/turf/simulated/floor/tiled/light,
 /area/space)
 "dw" = (
 /obj/structure/machinery/door/firedoor/noid,
@@ -1226,9 +1254,19 @@
 /turf/simulated/floor/tiled,
 /area/space)
 "dP" = (
-/obj/effect/floor_decal/industrial/outline/operations,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/operations,
 /obj/structure/closet/crate,
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"dQ" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline_door/red,
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 10
+	},
+/turf/simulated/floor/tiled/light,
 /area/space)
 "dR" = (
 /obj/structure/stairs/north,
@@ -1400,6 +1438,12 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"es" = (
+/obj/effect/floor_decal/corner/hedgemaze/command{
+	dir = 9
+	},
+/turf/simulated/floor/tiled/gunmetal,
+/area/space)
 "et" = (
 /obj/effect/floor_decal/corner/hedgemaze/service{
 	dir = 5
@@ -1462,6 +1506,16 @@
 	dir = 1
 	},
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"eJ" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 9
+	},
+/obj/random/pottedplant,
+/turf/simulated/floor/tiled/light,
 /area/space)
 "eK" = (
 /obj/effect/floor_decal/industrial/hatch/yellow,
@@ -1639,6 +1693,7 @@
 /turf/simulated/open,
 /area/space)
 "fh" = (
+/obj/effect/floor_decal/spline/fancy/wood,
 /obj/structure/table/wood/walnut,
 /turf/simulated/floor/wood,
 /area/space)
@@ -1755,6 +1810,10 @@
 "fu" = (
 /obj/structure/machinery/optable,
 /turf/simulated/floor/carpet/rubber,
+/area/space)
+"fv" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical_alt/diagonal,
+/turf/simulated/floor/tiled/white,
 /area/space)
 "fw" = (
 /obj/effect/map_effect/map_helper/map_doc_comment{
@@ -1880,6 +1939,15 @@
 /area/space)
 "fW" = (
 /obj/effect/floor_decal/spline/plain/corner/lime{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"fX" = (
+/obj/effect/floor_decal/industrial/arrow/grey{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline_corner/hedgemaze/medical_alt{
 	dir = 1
 	},
 /turf/simulated/floor/tiled/dark,
@@ -2025,6 +2093,13 @@
 /obj/structure/machinery/smartfridge/tradeshelf,
 /turf/simulated/floor/tiled,
 /area/space)
+"gC" = (
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
+	dir = 10
+	},
+/obj/random/pottedplant,
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "gG" = (
 /obj/effect/floor_decal/corner/hedgemaze/security{
 	dir = 10
@@ -2094,7 +2169,7 @@
 /turf/simulated/floor/reinforced,
 /area/space)
 "gT" = (
-/obj/effect/floor_decal/corner/hedgemaze/service{
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
 	dir = 6
 	},
 /obj/structure/table/wood/walnut,
@@ -2116,9 +2191,15 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"gW" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 4
+	},
+/turf/simulated/floor/wood/mahogany,
+/area/space)
 "gX" = (
-/obj/effect/floor_decal/industrial/outline/medical,
 /obj/structure/bed/roller,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/medical,
 /turf/simulated/floor/tiled/light,
 /area/space)
 "gY" = (
@@ -2156,7 +2237,7 @@
 /turf/simulated/floor/tiled/white,
 /area/space)
 "hd" = (
-/obj/effect/floor_decal/corner/hedgemaze/service/full{
+/obj/effect/floor_decal/corner/hedgemaze/service_alt/full{
 	dir = 1
 	},
 /obj/structure/table/wood/walnut,
@@ -2361,6 +2442,12 @@
 	},
 /turf/simulated/floor/carpet/rubber,
 /area/space)
+"hD" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 8
+	},
+/turf/simulated/floor/wood,
+/area/space)
 "hF" = (
 /obj/structure/table/standard,
 /obj/item/laser_pointer/red{
@@ -2388,6 +2475,15 @@
 /obj/effect/floor_decal/corner/hedgemaze/general,
 /turf/simulated/floor/tiled,
 /area/space)
+"hJ" = (
+/obj/structure/railing/mapped{
+	dir = 4
+	},
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
+	dir = 6
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "hM" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 8
@@ -2399,22 +2495,26 @@
 /turf/simulated/floor/reinforced/large/airless,
 /area/space)
 "hN" = (
-/obj/structure/machinery/door/firedoor/noid{
-	dir = 4
+/obj/effect/floor_decal/industrial/outline/grey,
+/obj/item/tank/anesthetic{
+	pixel_x = -2;
+	pixel_y = 6
 	},
-/obj/effect/floor_decal/industrial/hatch_door/red,
-/obj/effect/map_effect/marker/door_paint/fill/hedgemaze/command,
-/obj/effect/map_effect/marker/door_paint/stripe/hedgemaze/command,
-/obj/structure/machinery/door/airlock{
-	dir = 4
+/obj/item/tank/anesthetic{
+	pixel_x = 1
 	},
+/obj/item/tank/anesthetic{
+	pixel_x = 5;
+	pixel_y = -5
+	},
+/obj/structure/table/rack,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "hO" = (
 /turf/simulated/floor/wood/mahogany,
 /area/space)
 "hP" = (
-/obj/effect/floor_decal/industrial/outline/service,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/service,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "hR" = (
@@ -2434,6 +2534,10 @@
 	dir = 6
 	},
 /turf/simulated/floor/tiled,
+/area/space)
+"hT" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical/full,
+/turf/simulated/floor/tiled/light,
 /area/space)
 "hU" = (
 /obj/effect/floor_decal/big/hedgemaze_writing,
@@ -2653,7 +2757,7 @@
 /area/space)
 "iF" = (
 /obj/structure/closet/crate/tool/machinist,
-/obj/effect/floor_decal/industrial/outline/engineering,
+/obj/effect/floor_decal/industrial/outline/yellow,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "iG" = (
@@ -2743,6 +2847,13 @@
 	},
 /turf/simulated/floor/tiled,
 /area/space)
+"iV" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 9
+	},
+/obj/random/pottedplant,
+/turf/simulated/floor/wood/mahogany,
+/area/space)
 "iW" = (
 /obj/effect/floor_decal/industrial/outline_door/red,
 /obj/effect/floor_decal/industrial/outline_door/red{
@@ -2811,11 +2922,21 @@
 /obj/structure/cart/storage/engineeringcart/full,
 /turf/simulated/floor/tiled,
 /area/space)
+"jh" = (
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
+	dir = 9
+	},
+/turf/simulated/floor/tiled,
+/area/space)
 "ji" = (
 /obj/effect/floor_decal/corner/hedgemaze/security{
 	dir = 6
 	},
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"jj" = (
+/obj/effect/floor_decal/industrial/loading/grey,
+/turf/simulated/floor/tiled,
 /area/space)
 "jm" = (
 /obj/effect/map_effect/map_helper/map_doc_comment{
@@ -3004,6 +3125,7 @@
 /area/space)
 "jV" = (
 /obj/structure/machinery/vending/wardrobe/horizon/science,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/research,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "jW" = (
@@ -3012,6 +3134,16 @@
 	},
 /obj/effect/floor_decal/industrial/outline_segment/red,
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"jX" = (
+/obj/effect/floor_decal/industrial/outline_door/red,
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 10
+	},
+/turf/simulated/floor/tiled/light,
 /area/space)
 "ka" = (
 /obj/structure/machinery/vending/wardrobe/horizon/sec,
@@ -3148,7 +3280,7 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "kv" = (
-/obj/effect/floor_decal/corner/hedgemaze/service/full,
+/obj/effect/floor_decal/corner/hedgemaze/service_alt/full,
 /obj/random/pottedplant,
 /turf/simulated/floor/tiled,
 /area/space)
@@ -3382,6 +3514,7 @@
 /area/space)
 "ld" = (
 /obj/structure/machinery/vending/wardrobe/horizon/atmos,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/atmospherics,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "le" = (
@@ -3459,7 +3592,7 @@
 /turf/simulated/floor/carpet/red,
 /area/space)
 "lo" = (
-/obj/effect/floor_decal/industrial/outline/operations,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/operations,
 /turf/simulated/floor/tiled,
 /area/space)
 "lp" = (
@@ -3484,14 +3617,27 @@
 /obj/random/loot,
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"ls" = (
+/obj/effect/floor_decal/spline/fancy/wood,
+/turf/simulated/floor/wood/mahogany,
+/area/space)
 "lt" = (
 /obj/effect/floor_decal/spline/plain/orange,
 /obj/random/pottedplant,
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
+	dir = 5
+	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "lu" = (
-/obj/effect/floor_decal/industrial/outline/operations,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/operations,
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"lv" = (
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
+	dir = 10
+	},
+/turf/simulated/floor/tiled,
 /area/space)
 "lw" = (
 /obj/structure/machinery/door/firedoor/noid,
@@ -3540,6 +3686,12 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"lD" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/light,
+/area/space)
 "lE" = (
 /obj/effect/floor_decal/industrial/outline/grey,
 /turf/simulated/floor/tiled/dark,
@@ -3558,6 +3710,13 @@
 /obj/effect/floor_decal/corner/hedgemaze/general/diagonal,
 /obj/structure/closet/secure_closet/refrigerator/station/main,
 /turf/simulated/floor/tiled/white,
+/area/space)
+"lH" = (
+/obj/random/pottedplant,
+/obj/effect/floor_decal/corner/hedgemaze/service_alt/full{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "lI" = (
 /obj/structure/machinery/smartfridge/drinks,
@@ -3659,6 +3818,7 @@
 	pixel_y = 6;
 	pixel_x = -8
 	},
+/obj/effect/floor_decal/corner/hedgemaze/operations,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "mg" = (
@@ -3719,9 +3879,24 @@
 /obj/item/modular_computer/console/preset/command,
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"mo" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 1
+	},
+/turf/simulated/floor/wood/mahogany,
+/area/space)
 "mp" = (
 /obj/effect/floor_decal/spline/plain/corner/orange,
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"mq" = (
+/obj/effect/floor_decal/industrial/outline_door/red{
+	dir = 8
+	},
+/obj/effect/floor_decal/industrial/arrow/yellow{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
 /area/space)
 "mr" = (
 /obj/structure/bed/stool/chair/folding,
@@ -3860,6 +4035,13 @@
 	},
 /obj/structure/machinery/papershredder,
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"mT" = (
+/obj/item/circuitboard/unary_atmos/cooler{
+	pixel_x = 4;
+	pixel_y = 8
+	},
+/turf/simulated/floor/plating,
 /area/space)
 "mU" = (
 /obj/structure/tank_wall/air{
@@ -4518,11 +4700,23 @@
 /obj/effect/floor_decal/industrial/outline_segment/red{
 	dir = 9
 	},
+/obj/effect/floor_decal/corner/hedgemaze/service{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/space)
 "oM" = (
 /obj/effect/floor_decal/industrial/outline/grey,
 /obj/structure/machinery/space_heater,
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"oN" = (
+/obj/effect/floor_decal/industrial/arrow/grey{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline_corner/hedgemaze/research{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "oO" = (
@@ -4538,6 +4732,15 @@
 	dir = 1
 	},
 /turf/simulated/floor/wood/walnut,
+/area/space)
+"oQ" = (
+/obj/effect/floor_decal/industrial/outline_door/red{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/arrow/yellow{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "oR" = (
 /obj/structure/cryofeed,
@@ -4610,6 +4813,15 @@
 	},
 /obj/effect/floor_decal/industrial/outline_segment/red{
 	dir = 8
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"pd" = (
+/obj/effect/floor_decal/industrial/outline_door/red{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/arrow/yellow{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
@@ -4772,6 +4984,9 @@
 /obj/effect/floor_decal/industrial/arrow/grey{
 	dir = 8
 	},
+/obj/effect/floor_decal/industrial/outline_corner/grey{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/gunmetal,
 /area/space)
 "pC" = (
@@ -4803,6 +5018,12 @@
 	opacity = 0
 	},
 /turf/simulated/floor/reinforced/oxygen,
+/area/space)
+"pG" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical/full{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/light,
 /area/space)
 "pH" = (
 /obj/effect/floor_decal/industrial/outline/grey,
@@ -4899,6 +5120,12 @@
 	},
 /turf/simulated/floor/reinforced,
 /area/space)
+"pX" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 9
+	},
+/turf/simulated/floor/wood,
+/area/space)
 "pY" = (
 /obj/effect/floor_decal/spline/plain/yellow{
 	dir = 8
@@ -4957,6 +5184,11 @@
 	},
 /turf/simulated/floor/wood/walnut,
 /area/space)
+"ql" = (
+/obj/effect/floor_decal/industrial/arrow/grey,
+/obj/effect/floor_decal/industrial/outline_corner/hedgemaze/service,
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "qo" = (
 /obj/effect/floor_decal/corner/hedgemaze/security{
 	dir = 6
@@ -5009,7 +5241,7 @@
 /area/space)
 "qw" = (
 /obj/structure/closet/secure_closet/refrigerator/station/main,
-/obj/effect/floor_decal/industrial/outline/service,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/service,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "qx" = (
@@ -5103,6 +5335,16 @@
 	dir = 9
 	},
 /turf/simulated/floor/tiled,
+/area/space)
+"qR" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline_door/red,
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 10
+	},
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "qV" = (
 /obj/structure/tank_wall/phoron{
@@ -5299,7 +5541,7 @@
 /area/space)
 "rM" = (
 /obj/structure/bookcase/libraryspawn/fiction,
-/turf/simulated/floor/wood,
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "rN" = (
 /obj/effect/floor_decal/corner/hedgemaze/operations{
@@ -5605,6 +5847,21 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"sE" = (
+/obj/effect/floor_decal/industrial/outline_door/red{
+	dir = 8
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red,
+/obj/effect/floor_decal/corner/hedgemaze/service_alt,
+/turf/simulated/floor/tiled,
+/area/space)
+"sF" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical{
+	dir = 5
+	},
+/obj/structure/bed/stool/chair,
+/turf/simulated/floor/tiled/light,
+/area/space)
 "sI" = (
 /obj/effect/floor_decal/industrial/outline_door/red,
 /obj/effect/floor_decal/industrial/outline_segment/red{
@@ -5742,7 +5999,7 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "tg" = (
-/obj/effect/floor_decal/industrial/outline/service,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/service,
 /obj/structure/closet/crate/hydroponics/herbalism,
 /turf/simulated/floor/tiled/dark,
 /area/space)
@@ -5755,6 +6012,12 @@
 	},
 /obj/random/pottedplant,
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"ti" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/light,
 /area/space)
 "tk" = (
 /obj/structure/bed/stool/chair/office/light{
@@ -5824,7 +6087,7 @@
 /area/space)
 "ts" = (
 /obj/structure/closet/secure_closet/refrigerator/station/alt,
-/obj/effect/floor_decal/industrial/outline/service,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/service,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "tt" = (
@@ -5956,6 +6219,13 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"tM" = (
+/obj/effect/floor_decal/spline/plain/orange,
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "tN" = (
 /obj/structure/bed/stool/chair/wood{
 	dir = 4
@@ -6062,7 +6332,7 @@
 	dir = 4
 	},
 /obj/structure/machinery/photocopier,
-/obj/effect/floor_decal/corner/hedgemaze/service/full{
+/obj/effect/floor_decal/corner/hedgemaze/service_alt/full{
 	dir = 4
 	},
 /turf/simulated/floor/tiled,
@@ -6273,6 +6543,18 @@
 /obj/effect/floor_decal/spline/plain/lime,
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"uD" = (
+/obj/effect/floor_decal/industrial/outline_door/red{
+	dir = 8
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 9
+	},
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "uG" = (
 /obj/structure/bed/stool/chair{
 	dir = 4
@@ -6318,6 +6600,9 @@
 /turf/simulated/floor/tiled,
 /area/space)
 "uQ" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 10
+	},
 /obj/structure/bed/stool/chair/padded/red{
 	dir = 4
 	},
@@ -6810,7 +7095,7 @@
 /turf/simulated/floor/tiled/cargo/full,
 /area/space)
 "wz" = (
-/obj/effect/floor_decal/industrial/outline/research,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/research,
 /obj/structure/closet/crate/secure/aimodules,
 /turf/simulated/floor/tiled/dark,
 /area/space)
@@ -6836,6 +7121,7 @@
 /area/space)
 "wC" = (
 /obj/structure/machinery/vending/wardrobe/horizon/jani,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/service,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "wD" = (
@@ -6876,6 +7162,11 @@
 	},
 /turf/simulated/floor/tiled/ridged,
 /area/space)
+"wK" = (
+/obj/effect/floor_decal/industrial/arrow/grey,
+/obj/effect/floor_decal/industrial/outline_corner/hedgemaze/security,
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "wL" = (
 /obj/structure/machinery/computer/rdconsole/robotics/terminal,
 /turf/simulated/floor/carpet/rubber,
@@ -6890,6 +7181,15 @@
 	name = "cold storage tiles";
 	temperature = 278
 	},
+/area/space)
+"wN" = (
+/obj/effect/floor_decal/industrial/arrow/grey{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline_corner/hedgemaze/medical{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "wO" = (
 /obj/effect/floor_decal/corner/hedgemaze/general{
@@ -6929,7 +7229,7 @@
 /area/space)
 "wV" = (
 /obj/structure/machinery/portable_atmospherics/hydroponics,
-/obj/effect/floor_decal/industrial/outline/service,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/service,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "wW" = (
@@ -7024,6 +7324,12 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"xl" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 5
+	},
+/turf/simulated/floor/wood/mahogany,
+/area/space)
 "xm" = (
 /obj/effect/floor_decal/corner/hedgemaze/service{
 	dir = 10
@@ -7075,7 +7381,7 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "xu" = (
-/obj/effect/floor_decal/corner/hedgemaze/general{
+/obj/effect/floor_decal/corner/hedgemaze/command{
 	dir = 4
 	},
 /obj/effect/floor_decal/industrial/outline_segment/red{
@@ -7113,6 +7419,27 @@
 "xz" = (
 /obj/structure/bed/stool/chair/folding,
 /turf/simulated/floor/exoplanet/sidewalk/paved,
+/area/space)
+"xA" = (
+/obj/structure/machinery/smartfridge/secure/virology,
+/turf/simulated/floor/tiled/white,
+/area/space)
+"xD" = (
+/obj/structure/closet/crate/freezer,
+/obj/item/reagent_containers/blood/sbs,
+/obj/item/reagent_containers/blood/sbs,
+/obj/item/reagent_containers/blood/sbs,
+/obj/item/reagent_containers/blood/sbs,
+/obj/item/reagent_containers/blood/sbs,
+/obj/item/reagent_containers/blood/sbs,
+/obj/item/reagent_containers/blood/sbs,
+/obj/item/reagent_containers/blood/sbs,
+/obj/item/reagent_containers/blood/sbs,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/medical,
+/turf/simulated/floor/tiled/freezer{
+	name = "cold storage tiles";
+	temperature = 278
+	},
 /area/space)
 "xG" = (
 /obj/structure/tank_wall/phoron{
@@ -7158,6 +7485,7 @@
 /area/space)
 "xP" = (
 /obj/structure/machinery/vending/wardrobe/horizon/surgical,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/medical,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "xQ" = (
@@ -7179,7 +7507,7 @@
 /turf/simulated/floor/reinforced,
 /area/space)
 "xS" = (
-/obj/effect/floor_decal/industrial/outline/research,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/research,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "xT" = (
@@ -7324,6 +7652,10 @@
 	},
 /turf/simulated/floor/reinforced,
 /area/space)
+"yu" = (
+/obj/structure/machinery/cryopod/blue,
+/turf/simulated/floor/tiled/gunmetal,
+/area/space)
 "yv" = (
 /obj/structure/machinery/stargazer,
 /turf/simulated/floor/tiled/dark,
@@ -7409,6 +7741,12 @@
 /obj/effect/floor_decal/big/hedgemaze_round_full,
 /turf/simulated/floor/carpet/rubber,
 /area/space)
+"yO" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 8
+	},
+/turf/simulated/floor/wood/mahogany,
+/area/space)
 "yR" = (
 /obj/structure/table/stone/marble,
 /obj/item/reagent_containers/food/condiment/shaker/peppermill{
@@ -7441,6 +7779,15 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled,
+/area/space)
+"yV" = (
+/obj/effect/floor_decal/spline/plain/orange{
+	dir = 4
+	},
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "yY" = (
 /obj/effect/map_effect/window_spawner/full/shuttle{
@@ -7519,6 +7866,15 @@
 	},
 /turf/simulated/floor/tiled/light,
 /area/space)
+"zh" = (
+/obj/effect/floor_decal/industrial/arrow/grey{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline_corner/hedgemaze/atmospherics{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "zl" = (
 /obj/structure/table/steel,
 /turf/simulated/floor/tiled/dark,
@@ -7536,6 +7892,15 @@
 	text_pixel_size = 48
 	},
 /turf/template_noop,
+/area/space)
+"zq" = (
+/obj/effect/floor_decal/industrial/arrow/grey{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline_corner/hedgemaze/engineering{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "zt" = (
 /obj/structure/tank_wall/oxygen{
@@ -7745,7 +8110,7 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "zX" = (
-/obj/effect/floor_decal/corner/hedgemaze/general/full{
+/obj/effect/floor_decal/corner/hedgemaze/command/full{
 	dir = 1
 	},
 /turf/simulated/floor/tiled/gunmetal,
@@ -7960,20 +8325,10 @@
 /turf/simulated/floor/tiled/white,
 /area/space)
 "AG" = (
-/obj/effect/floor_decal/corner/hedgemaze/general,
 /obj/effect/floor_decal/industrial/outline_segment/red{
 	dir = 5
 	},
-/turf/simulated/floor/tiled/dark,
-/area/space)
-"AH" = (
-/obj/structure/machinery/door/firedoor/noid,
-/obj/effect/floor_decal/industrial/hatch_door/red{
-	dir = 1
-	},
-/obj/effect/map_effect/marker/door_paint/fill/hedgemaze/command,
-/obj/effect/map_effect/marker/door_paint/stripe/hedgemaze/command,
-/obj/structure/machinery/door/airlock,
+/obj/effect/floor_decal/corner/hedgemaze/general,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "AI" = (
@@ -7998,7 +8353,7 @@
 /turf/simulated/floor/redgrid,
 /area/space)
 "AL" = (
-/obj/effect/floor_decal/corner/hedgemaze/general{
+/obj/effect/floor_decal/corner/hedgemaze/command{
 	dir = 1
 	},
 /obj/effect/floor_decal/industrial/outline_door/red,
@@ -8117,7 +8472,7 @@
 /turf/simulated/floor/tiled,
 /area/space)
 "Bd" = (
-/obj/effect/floor_decal/corner/hedgemaze/general,
+/obj/effect/floor_decal/corner/hedgemaze/command,
 /obj/effect/floor_decal/industrial/outline_segment/red,
 /turf/simulated/floor/tiled/gunmetal,
 /area/space)
@@ -8355,6 +8710,9 @@
 /obj/effect/floor_decal/spline/plain/orange{
 	dir = 4
 	},
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "BT" = (
@@ -8432,7 +8790,7 @@
 	pixel_x = -1;
 	pixel_y = 6
 	},
-/obj/effect/floor_decal/industrial/outline/service,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/service,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "Cf" = (
@@ -8676,7 +9034,7 @@
 /turf/simulated/floor/tiled/white,
 /area/space)
 "CP" = (
-/obj/effect/floor_decal/corner/hedgemaze/general/full{
+/obj/effect/floor_decal/corner/hedgemaze/command/full{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/gunmetal,
@@ -8887,6 +9245,26 @@
 	},
 /turf/simulated/wall,
 /area/space)
+"Dv" = (
+/obj/structure/closet/crate/freezer,
+/obj/item/reagent_containers/blood/OPlus,
+/obj/item/reagent_containers/blood/OPlus,
+/obj/item/reagent_containers/blood/OPlus,
+/obj/item/reagent_containers/blood/OPlus,
+/obj/item/reagent_containers/blood/OPlus,
+/obj/item/reagent_containers/blood/OPlus,
+/obj/item/reagent_containers/blood/OPlus,
+/obj/item/reagent_containers/blood/OPlus,
+/turf/simulated/floor/tiled/freezer{
+	name = "cold storage tiles";
+	temperature = 278
+	},
+/area/space)
+"Dw" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical,
+/obj/effect/floor_decal/industrial/outline_segment/red,
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "Dy" = (
 /obj/effect/floor_decal/corner/orange/diagonal,
 /obj/effect/floor_decal/corner/orange/diagonal{
@@ -9054,7 +9432,7 @@
 /area/space)
 "Eh" = (
 /obj/structure/bookcase/libraryspawn/reference,
-/turf/simulated/floor/wood,
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "Ej" = (
 /obj/effect/floor_decal/corner/black{
@@ -9092,10 +9470,6 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled,
-/area/space)
-"Eo" = (
-/obj/structure/table/standard,
-/turf/simulated/floor/tiled/white,
 /area/space)
 "Ep" = (
 /obj/effect/floor_decal/corner/hedgemaze/service/diagonal,
@@ -9161,6 +9535,10 @@
 	pixel_x = -4;
 	pixel_y = -7
 	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"Ex" = (
+/obj/effect/floor_decal/industrial/outline_corner/hedgemaze/operations,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "Ez" = (
@@ -9825,6 +10203,11 @@
 	},
 /turf/simulated/floor/tiled/light,
 /area/space)
+"GH" = (
+/obj/effect/floor_decal/industrial/outline/grey,
+/obj/structure/table/rack,
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "GK" = (
 /turf/simulated/floor/wood/yew,
 /area/space)
@@ -9865,6 +10248,7 @@
 /area/space)
 "GS" = (
 /obj/structure/machinery/vending/wardrobe/horizon/chef,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/service,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "GT" = (
@@ -9908,6 +10292,15 @@
 	dir = 8
 	},
 /turf/simulated/floor/wood/mahogany,
+/area/space)
+"Hd" = (
+/obj/effect/floor_decal/industrial/arrow/grey{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline_corner/hedgemaze/operations{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "He" = (
 /obj/structure/tank_wall{
@@ -9985,7 +10378,7 @@
 /area/space)
 "Hq" = (
 /obj/structure/bookcase/libraryspawn/religion,
-/turf/simulated/floor/wood,
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "Hr" = (
 /obj/effect/floor_decal/industrial/outline_door/red{
@@ -10002,9 +10395,25 @@
 	},
 /turf/simulated/floor/tiled/ridged,
 /area/space)
+"Hs" = (
+/obj/structure/table/rack,
+/obj/item/storage/box/unique/freezer/organcooler{
+	pixel_x = -4;
+	pixel_y = 10
+	},
+/obj/item/storage/box/unique/monkeycubes{
+	pixel_x = 2;
+	pixel_y = 2
+	},
+/obj/effect/floor_decal/industrial/outline/hedgemaze/medical_alt,
+/turf/simulated/floor/tiled/freezer{
+	name = "cold storage tiles";
+	temperature = 278
+	},
+/area/space)
 "Ht" = (
 /obj/effect/floor_decal/corner/hedgemaze/service{
-	dir = 10
+	dir = 8
 	},
 /obj/effect/floor_decal/corner/hedgemaze/service_alt,
 /turf/simulated/floor/tiled,
@@ -10091,7 +10500,7 @@
 /area/space)
 "HG" = (
 /obj/structure/bookcase/libraryspawn/nonfiction,
-/turf/simulated/floor/wood,
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "HH" = (
 /obj/effect/floor_decal/industrial/outline/red,
@@ -10154,6 +10563,7 @@
 /area/space)
 "HQ" = (
 /obj/structure/machinery/vending/wardrobe/horizon/medi,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/medical,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "HR" = (
@@ -10189,11 +10599,12 @@
 /obj/item/clothing/suit/hazmat/anomaly,
 /obj/item/clothing/head/hazmat/anomaly,
 /obj/item/clothing/glasses/safety/goggles/science,
-/obj/effect/floor_decal/industrial/outline/research,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/research,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "Ia" = (
 /obj/structure/machinery/vending/wardrobe/horizon/engi,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/engineering,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "Ic" = (
@@ -10203,7 +10614,8 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "Id" = (
-/obj/structure/machinery/vending/wardrobe/generic,
+/obj/structure/closet/secure_closet/personal,
+/obj/effect/floor_decal/industrial/outline/grey,
 /turf/simulated/floor/tiled/gunmetal,
 /area/space)
 "Ie" = (
@@ -10250,7 +10662,7 @@
 /turf/simulated/floor/reinforced/airless,
 /area/space)
 "Ik" = (
-/obj/effect/floor_decal/industrial/outline/service,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/service,
 /obj/structure/closet/crate/hydroponics/beekeeping,
 /turf/simulated/floor/tiled/dark,
 /area/space)
@@ -10684,6 +11096,16 @@
 	},
 /turf/simulated/floor/tiled,
 /area/space)
+"Jw" = (
+/obj/effect/floor_decal/industrial/outline/hedgemaze/medical,
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"Jx" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical{
+	dir = 5
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "JC" = (
 /obj/effect/floor_decal/corner/teal{
 	dir = 1
@@ -10744,6 +11166,15 @@
 /obj/structure/table/rack,
 /obj/random/loot,
 /turf/simulated/floor/tiled,
+/area/space)
+"JS" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/light,
 /area/space)
 "JT" = (
 /obj/effect/floor_decal/corner/hedgemaze/command{
@@ -10870,6 +11301,22 @@
 /area/space)
 "Ko" = (
 /turf/simulated/floor/exoplanet/konyang/wilting,
+/area/space)
+"Kv" = (
+/obj/structure/closet/crate/freezer,
+/obj/item/reagent_containers/blood/OPlus,
+/obj/item/reagent_containers/blood/OPlus,
+/obj/item/reagent_containers/blood/OPlus,
+/obj/item/reagent_containers/blood/OPlus,
+/obj/item/reagent_containers/blood/OPlus,
+/obj/item/reagent_containers/blood/OPlus,
+/obj/item/reagent_containers/blood/OPlus,
+/obj/item/reagent_containers/blood/OPlus,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/medical,
+/turf/simulated/floor/tiled/freezer{
+	name = "cold storage tiles";
+	temperature = 278
+	},
 /area/space)
 "Kw" = (
 /obj/effect/floor_decal/corner/hedgemaze/service_alt{
@@ -11298,6 +11745,10 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"LZ" = (
+/obj/structure/machinery/smartfridge/secure/medbay/horizon,
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "Mb" = (
 /turf/simulated/floor/marble/dark,
 /area/space)
@@ -11364,6 +11815,18 @@
 /obj/effect/floor_decal/industrial/outline_door/red,
 /obj/effect/floor_decal/industrial/outline_segment/red{
 	dir = 10
+	},
+/turf/simulated/floor/tiled,
+/area/space)
+"Mo" = (
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
+	dir = 8
+	},
+/obj/effect/floor_decal/industrial/outline_door/red{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 8
 	},
 /turf/simulated/floor/tiled,
 /area/space)
@@ -11458,6 +11921,7 @@
 /area/space)
 "Mz" = (
 /obj/structure/machinery/vending/wardrobe/horizon/chap,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/service_alt,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "MA" = (
@@ -11953,6 +12417,35 @@
 	},
 /turf/simulated/floor/tiled,
 /area/space)
+"Oa" = (
+/obj/effect/floor_decal/industrial/outline_corner/hedgemaze/operations{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"Ob" = (
+/obj/effect/floor_decal/industrial/outline_segment/red,
+/obj/effect/floor_decal/corner/hedgemaze/medical{
+	dir = 4
+	},
+/obj/effect/floor_decal/corner/hedgemaze/general,
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"Oc" = (
+/obj/structure/machinery/vending/wardrobe/horizon/sec,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/security,
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"Od" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 1
+	},
+/obj/structure/bed/stool/chair,
+/turf/simulated/floor/tiled/light,
+/area/space)
 "Oe" = (
 /obj/structure/table/steel,
 /obj/structure/window/reinforced{
@@ -12002,6 +12495,13 @@
 	dir = 1
 	},
 /obj/structure/machinery/door/airlock/highsecurity,
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"Ou" = (
+/obj/effect/floor_decal/spline/plain/orange,
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
+	dir = 5
+	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "Oy" = (
@@ -12057,7 +12557,7 @@
 /turf/simulated/floor/tiled/white,
 /area/space)
 "OK" = (
-/obj/effect/floor_decal/corner/hedgemaze/service{
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
 	dir = 6
 	},
 /obj/structure/machinery/bookbinder,
@@ -12074,6 +12574,12 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"ON" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 10
+	},
+/turf/simulated/floor/wood/mahogany,
 /area/space)
 "OO" = (
 /obj/effect/floor_decal/corner/hedgemaze/medical/full{
@@ -12111,7 +12617,7 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "OT" = (
-/obj/effect/floor_decal/corner/hedgemaze/service{
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
 	dir = 4
 	},
 /obj/effect/floor_decal/industrial/outline_segment/red{
@@ -12214,6 +12720,13 @@
 	},
 /obj/effect/floor_decal/corner/hedgemaze/operations,
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"Ph" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical/full{
+	dir = 1
+	},
+/obj/structure/bed/stool/chair,
+/turf/simulated/floor/tiled/light,
 /area/space)
 "Pi" = (
 /obj/structure/machinery/smartfridge/secure,
@@ -12345,6 +12858,16 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"PJ" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical,
+/obj/effect/floor_decal/industrial/outline_door/red{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 5
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "PK" = (
 /obj/structure/machinery/power/fusion_core{
 	anchored = 1;
@@ -12382,8 +12905,14 @@
 	},
 /turf/simulated/floor/carpet/art,
 /area/space)
+"PP" = (
+/obj/effect/floor_decal/corner/hedgemaze/command{
+	dir = 6
+	},
+/turf/simulated/floor/tiled/gunmetal,
+/area/space)
 "PQ" = (
-/obj/effect/floor_decal/corner/hedgemaze/general{
+/obj/effect/floor_decal/corner/hedgemaze/command{
 	dir = 8
 	},
 /obj/effect/floor_decal/industrial/outline_door/red{
@@ -12551,6 +13080,7 @@
 /turf/simulated/floor/tiled,
 /area/space)
 "Qt" = (
+/obj/effect/floor_decal/spline/fancy/wood,
 /obj/structure/bed/stool/chair/padded/red{
 	dir = 8
 	},
@@ -12894,8 +13424,14 @@
 /area/space)
 "Rj" = (
 /obj/structure/closet/crate/elec,
-/obj/effect/floor_decal/industrial/outline/engineering,
+/obj/effect/floor_decal/industrial/outline/yellow,
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"Rk" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 1
+	},
+/turf/simulated/floor/wood,
 /area/space)
 "Rl" = (
 /obj/structure/machinery/bodyscanner{
@@ -12918,6 +13454,10 @@
 "Rn" = (
 /obj/structure/table/wood,
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"Ro" = (
+/obj/effect/floor_decal/industrial/outline/grey,
+/turf/simulated/floor/tiled,
 /area/space)
 "Rp" = (
 /obj/effect/floor_decal/corner/hedgemaze/medical{
@@ -13028,6 +13568,12 @@
 	dir = 1
 	},
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"RT" = (
+/obj/effect/floor_decal/spline/fancy/wood{
+	dir = 6
+	},
+/turf/simulated/floor/wood/mahogany,
 /area/space)
 "RU" = (
 /obj/structure/table/rack/cafe_table,
@@ -13396,12 +13942,32 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"Tc" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical{
+	dir = 4
+	},
+/obj/effect/floor_decal/corner/hedgemaze/general,
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "Td" = (
 /obj/structure/table/standard,
 /obj/effect/floor_decal/corner/hedgemaze/medical/full{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/white,
+/area/space)
+"Te" = (
+/obj/effect/floor_decal/industrial/outline_door/red{
+	dir = 8
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 9
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red,
+/turf/simulated/floor/tiled/freezer{
+	name = "cold storage tiles";
+	temperature = 278
+	},
 /area/space)
 "Tf" = (
 /obj/structure/bed/stool/chair/office/light,
@@ -13427,6 +13993,13 @@
 	},
 /obj/structure/stairs_railing{
 	pixel_y = -12
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"Ti" = (
+/obj/effect/floor_decal/spline/plain/orange,
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
+	dir = 1
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
@@ -13628,16 +14201,6 @@
 	},
 /turf/template_noop,
 /area/space)
-"TN" = (
-/obj/effect/floor_decal/corner/hedgemaze/medical{
-	dir = 5
-	},
-/obj/effect/floor_decal/corner/hedgemaze/medical,
-/obj/effect/floor_decal/corner/hedgemaze/medical{
-	dir = 9
-	},
-/turf/simulated/floor/tiled/white,
-/area/space)
 "TO" = (
 /obj/random/pottedplant,
 /obj/effect/floor_decal/corner/hedgemaze/security/diagonal,
@@ -13834,9 +14397,6 @@
 	dir = 4
 	},
 /obj/structure/window/reinforced,
-/obj/effect/floor_decal/corner/hedgemaze/medical{
-	dir = 1
-	},
 /turf/simulated/floor/tiled/white,
 /area/space)
 "UB" = (
@@ -13959,6 +14519,15 @@
 /area/space)
 "Vg" = (
 /obj/effect/floor_decal/corner/hedgemaze/security/full,
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"Vh" = (
+/obj/effect/floor_decal/spline/plain/orange{
+	dir = 4
+	},
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
+	dir = 9
+	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "Vk" = (
@@ -14170,16 +14739,39 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/space)
+"VO" = (
+/obj/effect/floor_decal/industrial/outline_door/red{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 6
+	},
+/turf/simulated/floor/tiled/freezer{
+	name = "cold storage tiles";
+	temperature = 278
+	},
+/area/space)
 "VP" = (
 /obj/structure/table/rack/cafe_table,
 /turf/simulated/floor/carpet/darkblue,
+/area/space)
+"VQ" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical,
+/obj/effect/floor_decal/industrial/outline_segment/red,
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 5
+	},
+/turf/simulated/floor/tiled/light,
 /area/space)
 "VR" = (
 /obj/effect/floor_decal/industrial/outline_segment/red{
 	dir = 9
 	},
 /obj/effect/floor_decal/corner/hedgemaze/service{
-	dir = 10
+	dir = 4
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
@@ -14198,6 +14790,11 @@
 "VV" = (
 /obj/random/pottedplant,
 /turf/simulated/floor/wood/mahogany,
+/area/space)
+"VY" = (
+/obj/effect/floor_decal/industrial/arrow/grey,
+/obj/effect/floor_decal/industrial/outline_corner/hedgemaze/service_alt,
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "VZ" = (
 /obj/structure/table/rack{
@@ -14595,6 +15192,7 @@
 /area/space)
 "WU" = (
 /obj/structure/machinery/vending/wardrobe/horizon/bar,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/service,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "WV" = (
@@ -14626,7 +15224,7 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "WZ" = (
-/obj/effect/floor_decal/industrial/outline/operations,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/operations,
 /obj/structure/closet/crate/loot,
 /turf/simulated/floor/tiled/dark,
 /area/space)
@@ -14640,6 +15238,15 @@
 "Xb" = (
 /obj/structure/machinery/r_n_d/fabricator/circuit_imprinter,
 /turf/simulated/floor/carpet/rubber,
+/area/space)
+"Xc" = (
+/obj/structure/railing/mapped{
+	dir = 4
+	},
+/obj/effect/floor_decal/corner/hedgemaze/service_alt/full{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "Xd" = (
 /obj/effect/floor_decal/corner/hedgemaze/security{
@@ -14694,6 +15301,13 @@
 	dir = 10
 	},
 /obj/structure/whiteboard/portable,
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"Xj" = (
+/obj/random/pottedplant,
+/obj/effect/floor_decal/corner/hedgemaze/service_alt/full{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "Xk" = (
@@ -14998,6 +15612,7 @@
 /area/space)
 "Yl" = (
 /obj/structure/machinery/vending/wardrobe/horizon/hydro,
+/obj/effect/floor_decal/industrial/outline/hedgemaze/service_alt,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "Ym" = (
@@ -15162,6 +15777,15 @@
 "YO" = (
 /obj/effect/floor_decal/industrial/hatch/red,
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"YP" = (
+/obj/effect/floor_decal/corner/hedgemaze/service_alt{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/hedgemaze/service{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
 /area/space)
 "YQ" = (
 /obj/effect/floor_decal/corner/hedgemaze/general,
@@ -15367,6 +15991,15 @@
 	pixel_y = 16
 	},
 /turf/simulated/floor/wood/walnut,
+/area/space)
+"ZQ" = (
+/obj/effect/floor_decal/industrial/outline_door/red{
+	dir = 8
+	},
+/obj/effect/floor_decal/industrial/arrow/yellow{
+	dir = 8
+	},
+/turf/simulated/floor/tiled,
 /area/space)
 "ZR" = (
 /obj/effect/floor_decal/corner/hedgemaze/operations{
@@ -39457,10 +40090,10 @@ nl
 VH
 VH
 nl
-zO
-zO
-zO
-zO
+IN
+IN
+IN
+IN
 zO
 zO
 zO
@@ -39693,8 +40326,8 @@ zO
 zO
 zO
 zO
-zO
-zO
+IN
+IN
 IN
 ty
 ty
@@ -39706,17 +40339,17 @@ ty
 ty
 ty
 IN
-zO
-zO
-zO
-zO
+IN
+IN
+IN
+IN
 IN
 iQ
 iQ
 IN
 IN
-IN
-IN
+Rs
+Rs
 IN
 IN
 IN
@@ -39950,8 +40583,6 @@ zO
 zO
 zO
 zO
-zO
-zO
 IN
 ty
 ty
@@ -39962,12 +40593,14 @@ ty
 ty
 ty
 ty
-IN
-zO
-zO
-zO
-zO
-IN
+ty
+ty
+Di
+Rs
+Rs
+Rs
+Di
+Rs
 fk
 fl
 CM
@@ -40207,24 +40840,24 @@ zO
 zO
 zO
 zO
-zO
-zO
 IN
 ty
 ty
 ty
+ty
+ty
 Di
 Di
 Di
 Di
 Di
 ty
-IN
-zO
-zO
-zO
-zO
-IN
+De
+Rs
+Rs
+Rs
+Di
+Rs
 uN
 PZ
 CM
@@ -40461,27 +41094,27 @@ zO
 zO
 zO
 zO
-zO
-zO
-zO
-zO
-zO
 IN
-ty
-ty
-ty
+IN
+IN
+IN
+Pp
+Di
+Di
+Pp
+Di
 Di
 HX
 cN
 VI
 Di
 ty
-IN
-IN
-IN
-IN
-IN
-IN
+Di
+Rs
+Rs
+Rs
+Di
+Rs
 uN
 PZ
 gg
@@ -40718,25 +41351,25 @@ zO
 zO
 zO
 zO
-zO
-zO
-zO
-zO
-zO
 IN
 ty
 ty
 ty
+ty
+Di
+Rs
+Rs
+Rs
 Di
 HX
 gg
 Ve
 Di
 ty
-ty
-ty
-ty
-ty
+Di
+Rs
+Rs
+Rs
 De
 ao
 qx
@@ -40976,14 +41609,14 @@ zO
 zO
 zO
 IN
-IN
-IN
-IN
-IN
-IN
 ty
 ty
 ty
+ty
+Di
+Rs
+Rs
+Rs
 Di
 HX
 gg
@@ -41237,10 +41870,10 @@ ty
 ty
 ty
 ty
-ty
-ty
-ty
-ty
+Di
+Rs
+Rs
+Rs
 Di
 HX
 TX
@@ -41443,10 +42076,10 @@ xJ
 xJ
 DA
 DA
-zO
-zO
-zO
-zO
+IN
+IN
+IN
+IN
 DA
 DA
 xJ
@@ -41699,12 +42332,12 @@ xJ
 xJ
 xJ
 DA
-zO
-zO
-zO
-zO
-zO
-zO
+ty
+ty
+ty
+ty
+ty
+ty
 DA
 xJ
 xJ
@@ -41726,14 +42359,14 @@ ty
 ty
 IN
 zO
-zO
-zO
-zO
-zO
-zO
-zO
-zO
-zO
+IN
+IN
+IN
+IN
+IN
+IN
+IN
+IN
 IN
 ty
 ty
@@ -41956,12 +42589,12 @@ xJ
 xJ
 DA
 DA
-IN
-IN
-IN
-IN
-IN
-IN
+ty
+ty
+ty
+ty
+ty
+ty
 DA
 DA
 xJ
@@ -41984,14 +42617,14 @@ ty
 IN
 IN
 IN
-IN
-IN
-IN
-IN
-IN
-IN
-IN
-IN
+ty
+ty
+ty
+ty
+ty
+ty
+ty
+ty
 ty
 ty
 ty
@@ -42470,11 +43103,11 @@ DA
 DA
 ty
 ty
-ty
-ty
-ty
-ty
-ty
+Di
+Di
+Di
+Pp
+Di
 ty
 ty
 ty
@@ -42497,15 +43130,15 @@ ty
 ty
 ty
 ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
+Di
+Di
+Di
+Di
+Pp
+Di
+Di
+Di
+Di
 ty
 ty
 ty
@@ -42727,11 +43360,11 @@ DA
 ty
 ty
 ty
-ty
-ty
-ty
-ty
-ty
+Di
+je
+Rs
+Rs
+Di
 ty
 ty
 ty
@@ -42755,13 +43388,13 @@ ty
 ty
 ty
 Di
-Di
-Di
-Di
-Pp
-Di
-Di
-Di
+nt
+gg
+gg
+hv
+gg
+gg
+wc
 Di
 ty
 ty
@@ -42984,11 +43617,11 @@ ty
 ty
 ty
 ty
-ty
-ty
-ty
-ty
-ty
+Di
+je
+Rs
+Rs
+Di
 ty
 ty
 ty
@@ -43013,11 +43646,11 @@ ty
 ty
 Di
 ld
-TE
+zh
 gg
-hv
 gg
-pA
+gg
+ql
 WU
 Di
 ty
@@ -43241,11 +43874,11 @@ ty
 ty
 ty
 ty
-ty
-ty
-ty
-ty
-ty
+Di
+je
+mT
+Rs
+Di
 ty
 ty
 ty
@@ -43270,11 +43903,11 @@ ty
 ty
 Di
 Ia
-TE
+zq
 gg
 gg
 gg
-pA
+VY
 Mz
 Di
 ty
@@ -43527,11 +44160,11 @@ ty
 ty
 Di
 bf
-TE
+Hd
 gg
 gg
 gg
-pA
+ql
 GS
 Di
 ty
@@ -43784,11 +44417,11 @@ ty
 ty
 Di
 cY
-TE
+fX
 Ic
 Nu
 XX
-pA
+VY
 Yl
 Di
 ty
@@ -44041,11 +44674,11 @@ ty
 ty
 Di
 xP
-TE
+wN
 gi
 gg
 gP
-pA
+ql
 wC
 Di
 ty
@@ -44298,12 +44931,12 @@ ty
 ty
 Di
 HQ
-TE
+wN
 gi
 gg
 gP
-pA
-ka
+wK
+Oc
 Di
 ty
 ty
@@ -44555,12 +45188,12 @@ Pp
 Di
 Di
 jV
-TE
+oN
 gi
 gg
 gP
-pA
-ka
+wK
+Oc
 Di
 ty
 ty
@@ -45647,7 +46280,7 @@ zA
 SN
 NB
 Di
-lE
+lu
 gg
 gg
 lE
@@ -45907,8 +46540,8 @@ Di
 lE
 gg
 gg
-lE
-lE
+Oa
+Ex
 gg
 gg
 gg
@@ -46161,7 +46794,7 @@ Di
 zS
 zS
 Di
-lE
+lu
 gg
 gg
 lE
@@ -46421,8 +47054,8 @@ Di
 lE
 gg
 gg
-lE
-lE
+Oa
+Ex
 gg
 gg
 gg
@@ -46675,7 +47308,7 @@ Di
 SN
 NB
 Di
-lE
+lu
 gg
 gg
 lE
@@ -47342,11 +47975,11 @@ ty
 ty
 De
 PQ
-IC
-IC
-IC
-IC
-IC
+es
+es
+es
+es
+es
 AL
 kR
 og
@@ -47856,11 +48489,11 @@ ty
 ty
 Vt
 zX
-kT
-kT
-kT
-kT
-kT
+PP
+PP
+PP
+PP
+PP
 CP
 Vt
 IN
@@ -48626,13 +49259,13 @@ zO
 zO
 IN
 Vt
-FG
-FG
-FG
+yu
+yu
+yu
 rt
-FG
-FG
-FG
+yu
+yu
+yu
 Vt
 IN
 zO
@@ -90596,10 +91229,10 @@ zO
 zO
 zO
 zO
-zO
-zO
-zO
-zO
+IN
+IN
+IN
+IN
 zO
 zO
 zO
@@ -90607,18 +91240,18 @@ zO
 IN
 IN
 IN
-IN
-IN
-IN
-IN
-IN
-Qe
-Qe
-Qe
 IN
 IN
 IN
 VH
+IN
+Qe
+Qe
+Qe
+IN
+IN
+IN
+IN
 IN
 Qe
 Qe
@@ -90854,8 +91487,8 @@ zO
 IN
 IN
 IN
-IN
-IN
+ty
+ty
 IN
 IN
 IN
@@ -90865,17 +91498,17 @@ IN
 ty
 ty
 ty
-ty
-ty
-ty
+Di
+VH
+VH
 IN
 IN
 IN
 IN
 IN
 CM
-Di
-VH
+ty
+ty
 IN
 Qe
 Qe
@@ -91122,6 +91755,24 @@ IN
 ty
 ty
 ty
+Di
+Di
+VH
+Di
+ty
+ty
+ty
+Di
+ty
+ty
+ty
+IN
+IN
+IN
+IN
+IN
+IN
+IN
 ty
 ty
 ty
@@ -91132,26 +91783,8 @@ ty
 ty
 ty
 Di
-VH
-IN
-IN
-IN
-IN
-IN
-IN
-IN
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
+Rs
+Rs
 IN
 IN
 IN
@@ -91379,6 +92012,22 @@ ty
 ty
 ty
 ty
+De
+ty
+ty
+ty
+ty
+ty
+ty
+De
+ty
+ty
+ty
+ty
+ty
+ty
+ty
+De
 ty
 ty
 ty
@@ -91390,28 +92039,12 @@ ty
 ty
 ty
 ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-ty
-Di
-ty
-ty
-ty
-ty
-ty
-ty
+De
+Rs
+Rs
+Rs
+Rs
+Rs
 Di
 Ix
 Ix
@@ -91636,13 +92269,7 @@ Di
 Di
 Di
 Di
-ty
-ty
-ty
-ty
-ty
-ty
-ty
+Di
 ty
 ty
 ty
@@ -91656,6 +92283,12 @@ Di
 Di
 Di
 Di
+Di
+Di
+Di
+Di
+Di
+Di
 ty
 ty
 Di
@@ -91665,10 +92298,10 @@ Di
 Di
 Di
 Di
-ty
-ty
-ty
-ty
+Rs
+Rs
+Rs
+Rs
 Di
 Ix
 gg
@@ -91901,11 +92534,11 @@ ty
 ty
 ty
 ty
-ty
-ty
-ty
-ty
-ty
+De
+Rs
+Rs
+Rs
+Rs
 Di
 IB
 gg
@@ -91922,10 +92555,10 @@ gg
 gg
 gg
 Di
-ty
-ty
-ty
-ty
+Rs
+Rs
+Rs
+Rs
 Di
 Zm
 OU
@@ -92159,10 +92792,10 @@ Di
 Di
 Di
 Di
-ty
-ty
-ty
-ty
+Rs
+Rs
+Rs
+Rs
 Di
 IB
 gg
@@ -92170,8 +92803,8 @@ gg
 gg
 EB
 Di
-ty
-ty
+Di
+Pp
 Di
 gg
 gg
@@ -92405,7 +93038,7 @@ fN
 Di
 GF
 mf
-gg
+oV
 Di
 ty
 ty
@@ -92662,7 +93295,7 @@ fu
 Di
 Yd
 UD
-gg
+uN
 Di
 Di
 Di
@@ -92673,10 +93306,10 @@ yp
 KU
 KU
 Di
-Rs
-Rs
-Rs
-Rs
+xD
+Dv
+Te
+ag
 Di
 IB
 Ic
@@ -92708,9 +93341,9 @@ Vt
 aR
 gQ
 Tw
+oQ
 ME
-ME
-ME
+pd
 ku
 Js
 Ix
@@ -92919,7 +93552,7 @@ kJ
 Di
 wD
 UD
-gg
+uN
 Gf
 oB
 Di
@@ -92930,10 +93563,10 @@ WV
 Yb
 WV
 Di
-Rs
-Rs
-Rs
-Rs
+Kv
+sn
+sn
+ag
 Di
 gg
 kA
@@ -93176,7 +93809,7 @@ Di
 Di
 HL
 UD
-gg
+uN
 gg
 QG
 De
@@ -93189,14 +93822,14 @@ ky
 Di
 Di
 Di
-Rs
-Rs
+sn
+aZ
 Di
-ZL
-ME
+gg
+TX
 AG
-nC
-fL
+Tc
+Ob
 Di
 ty
 ty
@@ -93211,10 +93844,10 @@ Di
 CM
 hG
 QR
-po
-po
-po
-po
+Ro
+jj
+Ro
+jj
 em
 gU
 dH
@@ -93222,9 +93855,9 @@ po
 po
 po
 ju
+ZQ
 SD
-SD
-SD
+mq
 gG
 po
 po
@@ -93432,8 +94065,8 @@ QE
 os
 gg
 gg
-gg
-gg
+gp
+qx
 gg
 Xh
 Di
@@ -93446,8 +94079,8 @@ WJ
 hh
 FE
 Di
-Rs
-Rs
+VO
+Hs
 Di
 Di
 Pp
@@ -93679,8 +94312,8 @@ IN
 IN
 IN
 IN
-ty
-ty
+Pp
+Di
 ty
 Di
 Rj
@@ -94441,7 +95074,7 @@ IN
 IN
 IN
 ty
-ty
+De
 ty
 ty
 Di
@@ -94475,7 +95108,7 @@ hp
 mX
 MQ
 Gp
-tH
+lD
 ky
 gg
 gg
@@ -94714,7 +95347,7 @@ jt
 ye
 vt
 aP
-gg
+DQ
 WV
 wL
 NO
@@ -94722,9 +95355,9 @@ uN
 gg
 en
 Di
-ty
+Pp
 Di
-GP
+xA
 hp
 GP
 hp
@@ -94930,8 +95563,8 @@ zO
 IN
 IN
 IN
-ty
-ty
+Di
+Di
 ty
 ty
 ty
@@ -95188,7 +95821,7 @@ IN
 CM
 ty
 ty
-ty
+Di
 ty
 ty
 ty
@@ -95205,7 +95838,7 @@ ty
 ty
 ty
 ty
-ty
+De
 ty
 ty
 ty
@@ -95445,7 +96078,7 @@ ty
 ty
 ty
 ty
-ty
+De
 ty
 ty
 ty
@@ -95462,7 +96095,7 @@ ty
 ty
 ty
 ty
-ty
+Di
 ty
 ty
 ty
@@ -95715,8 +96348,8 @@ IN
 zO
 zO
 IN
-ty
-ty
+Pp
+Di
 Di
 Di
 Di
@@ -95772,7 +96405,7 @@ hO
 hO
 hO
 Di
-ty
+Pp
 Di
 GQ
 rJ
@@ -96029,7 +96662,7 @@ hO
 tk
 Zn
 Di
-Pp
+ty
 Di
 Di
 Di
@@ -96300,7 +96933,7 @@ ty
 ty
 ty
 ty
-ty
+De
 ty
 ty
 ty
@@ -97071,8 +97704,8 @@ Di
 Ba
 Qo
 fK
-gg
-gg
+JG
+QG
 Cf
 ij
 wf
@@ -97259,7 +97892,7 @@ ty
 ty
 ty
 ty
-ty
+De
 ty
 ty
 ty
@@ -97322,14 +97955,14 @@ gg
 gg
 Di
 rM
-ML
-ML
+pX
+hD
 uQ
 Xf
 IA
 TD
-gg
-gg
+MZ
+nZ
 Di
 ij
 Gu
@@ -97579,14 +98212,14 @@ gg
 gg
 Di
 HG
-ML
+Rk
 ML
 fh
-VV
-hO
-hO
-gg
-zA
+iV
+yO
+ON
+MZ
+gC
 Di
 Di
 Di
@@ -97836,14 +98469,14 @@ BT
 ko
 Di
 Eh
-ML
+Rk
 ML
 Qt
+mo
 hO
-hO
-hO
+ls
 gg
-gg
+Mt
 Sd
 Di
 ty
@@ -98093,12 +98726,12 @@ po
 Xe
 Di
 Hq
-ML
-ML
-ML
+VC
+oq
+XM
+mo
 hO
-hO
-hO
+ls
 TC
 la
 Di
@@ -98349,13 +98982,13 @@ rd
 po
 cy
 lw
-En
-BT
-BT
+Mo
+jh
+jh
 kv
+mo
 hO
-hO
-hO
+ls
 PO
 wx
 Di
@@ -98609,10 +99242,10 @@ WV
 OT
 fM
 po
-kE
-hO
-hO
-hO
+lv
+xl
+gW
+RT
 kb
 AZ
 Di
@@ -102134,8 +102767,8 @@ Up
 Up
 Up
 Di
-ty
-ty
+Pp
+Di
 IN
 zO
 zO
@@ -105803,7 +106436,7 @@ Ko
 Mi
 Ko
 tt
-eq
+MO
 gg
 jy
 DQ
@@ -148703,7 +149336,7 @@ nK
 nK
 nK
 nK
-nK
+Lj
 YW
 NX
 GP
@@ -148957,8 +149590,8 @@ KU
 KU
 KU
 KU
-KU
-KU
+pG
+hT
 DQ
 DQ
 KU
@@ -149209,13 +149842,13 @@ KU
 CO
 jK
 KU
-KU
-KU
-KU
-KU
-KU
-KU
-KU
+Di
+Di
+Di
+Di
+Di
+Od
+RW
 DQ
 DQ
 KU
@@ -149455,8 +150088,8 @@ Rs
 Rs
 IN
 IN
-Qe
-Qe
+IN
+IN
 IN
 IN
 Di
@@ -149467,12 +150100,12 @@ Yb
 Yb
 Di
 Di
-KU
-KU
-KU
-Di
-KU
-KU
+gg
+Nx
+qR
+NX
+Vu
+RW
 DQ
 DQ
 Di
@@ -149711,12 +150344,12 @@ Rs
 oV
 gg
 Di
-IN
-IN
-IN
-IN
-KU
-TN
+Rs
+Rs
+DQ
+Di
+gg
+kZ
 UW
 Hh
 CO
@@ -149724,20 +150357,20 @@ GP
 jK
 IQ
 Di
-KU
-KU
-KU
+gg
+Jx
+Dw
 Di
-KU
-KU
+eJ
+RW
 DQ
 DQ
 Di
 lE
-gg
-gg
-gg
-lE
+Jw
+Jw
+Jw
+GH
 Di
 ty
 ty
@@ -149972,23 +150605,23 @@ CM
 CM
 CM
 Di
-KU
+gg
 CO
 hp
 uA
 CO
 GP
 jK
-IQ
+Cc
 Di
-KU
-KU
-KU
+Gp
+vV
+ja
 Di
-KU
-KU
-KU
-KU
+sF
+ti
+tH
+dQ
 HP
 gg
 gg
@@ -150229,23 +150862,23 @@ CM
 CM
 CM
 Di
-KU
+gg
 CO
 hp
 uA
 CO
 GP
 jK
-IQ
+jX
+NX
+PJ
+Bx
+NM
 Di
-KU
-KU
-KU
-Di
-KU
-KU
-KU
-KU
+Ph
+JS
+Ru
+VQ
 Di
 nT
 nT
@@ -150486,7 +151119,7 @@ gg
 Rd
 SU
 Di
-KU
+gg
 CO
 PF
 uA
@@ -150495,14 +151128,14 @@ GP
 jK
 IQ
 Di
-KU
-KU
-KU
+gg
+gg
+gg
 Di
 WV
-WV
+bZ
 Yb
-WV
+LZ
 Di
 Di
 nT
@@ -150743,7 +151376,7 @@ xW
 Go
 SU
 Di
-KU
+yr
 MT
 nK
 UA
@@ -151000,9 +151633,9 @@ to
 FY
 AM
 Di
-dv
-Eo
-Eo
+yr
+yr
+yr
 Di
 Yb
 Yb
@@ -151014,15 +151647,15 @@ CM
 CM
 Di
 Vl
-GP
-GP
-GP
+fv
+fv
+fv
 EM
 Di
 OS
 gg
 gg
-lE
+hN
 Di
 ty
 ty
@@ -151271,9 +151904,9 @@ CM
 CM
 WV
 Vl
-GP
-GP
-GP
+fv
+fv
+fv
 EM
 HP
 gg
@@ -153606,7 +154239,7 @@ WV
 zm
 zm
 oL
-Yr
+sE
 kh
 fI
 cU
@@ -153862,7 +154495,7 @@ kE
 WV
 yr
 yr
-po
+YP
 Ht
 Ci
 ip
@@ -154119,7 +154752,7 @@ kE
 WV
 gO
 gO
-po
+YP
 Ht
 Ci
 ip
@@ -154376,7 +155009,7 @@ kE
 WV
 lz
 po
-po
+YP
 Ht
 Ci
 ip
@@ -154633,7 +155266,7 @@ kE
 WV
 zm
 zm
-po
+YP
 Ht
 Ci
 ip
@@ -154890,7 +155523,7 @@ kE
 WV
 Ct
 yr
-po
+YP
 Ht
 Ci
 ip
@@ -155147,7 +155780,7 @@ Xe
 WV
 gO
 gO
-po
+YP
 Ht
 Ci
 ip
@@ -155661,7 +156294,7 @@ DY
 WV
 zm
 zm
-po
+YP
 Ht
 Ci
 ip
@@ -155918,7 +156551,7 @@ kE
 WV
 QX
 yr
-po
+YP
 Ht
 Ci
 yR
@@ -156175,8 +156808,8 @@ kE
 WV
 gO
 gO
-po
-po
+YP
+Ht
 kh
 Di
 IT
@@ -156432,7 +157065,7 @@ oT
 Di
 lz
 po
-po
+YP
 po
 vN
 ih
@@ -156689,7 +157322,7 @@ iQ
 Di
 zm
 zm
-po
+YP
 Ht
 sh
 Di
@@ -156946,7 +157579,7 @@ mW
 Di
 yr
 yr
-po
+YP
 Ht
 ND
 Di
@@ -157203,7 +157836,7 @@ kE
 Di
 gO
 gO
-po
+YP
 po
 RV
 ih
@@ -157224,7 +157857,7 @@ SD
 zc
 aY
 sp
-Di
+WV
 Ar
 KM
 aY
@@ -157738,7 +158371,7 @@ gg
 uW
 OZ
 jW
-Di
+WV
 Vn
 ug
 OZ
@@ -158243,7 +158876,7 @@ lI
 Di
 tt
 tt
-zb
+uD
 QZ
 xU
 IH
@@ -158496,10 +159129,10 @@ ht
 gg
 gg
 mp
-BS
-BS
-BS
-BS
+yV
+Vh
+Vh
+Vh
 BS
 dn
 vM
@@ -158752,7 +159385,7 @@ Di
 ip
 jd
 qK
-Xx
+tM
 hO
 hO
 hO
@@ -159028,8 +159661,8 @@ tt
 Di
 WV
 WV
-hN
-Di
+wA
+WV
 Di
 zA
 gg
@@ -159266,7 +159899,7 @@ ij
 ij
 gg
 tt
-Xx
+Ou
 hO
 hO
 hO
@@ -159523,7 +160156,7 @@ ij
 ij
 tt
 tt
-Xx
+Ou
 yE
 tA
 tA
@@ -159779,8 +160412,8 @@ Km
 ij
 ij
 tt
-zA
-Xx
+Xj
+Ti
 ck
 ck
 ck
@@ -159803,7 +160436,7 @@ OZ
 OZ
 OZ
 fj
-AH
+dw
 TA
 NB
 Rs
@@ -160550,7 +161183,7 @@ df
 df
 Cb
 tt
-gg
+MZ
 gg
 Xx
 bC
@@ -160805,10 +161438,10 @@ tt
 DQ
 DQ
 DQ
-et
+AA
 tt
-zA
-gg
+lH
+dp
 Xx
 Gy
 hn
@@ -161065,7 +161698,7 @@ yY
 yY
 tt
 tt
-gg
+MZ
 Fa
 zO
 zO
@@ -161322,8 +161955,8 @@ zO
 zO
 zO
 yY
-yi
-yi
+Xc
+hJ
 zO
 zO
 zO

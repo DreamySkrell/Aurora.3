@@ -8,15 +8,15 @@
 	var/command_door_stripe = COLOR_GOLD
 
 	// medical
-	var/medical_decal = COLOR_BLUE_GRAY
+	var/medical_decal = COLOR_SEAFOAM
 	var/medical_decal_alt = COLOR_DARK_ORANGE
-	var/medical_door_fill = COLOR_PALE_BLUE_GRAY
-	var/medical_door_stripe = COLOR_DARK_BLUE_GRAY
+	var/medical_door_fill = COLOR_SEAFOAM
+	var/medical_door_stripe = COLOR_DARK_ORANGE
 
 	// security
-	var/security_decal = COLOR_RED_GRAY
+	var/security_decal = COLOR_REDBOX
 	var/security_decal_alt = COLOR_DARK_ORANGE
-	var/security_door_fill = COLOR_RED_GRAY
+	var/security_door_fill = COLOR_REDBOX
 	var/security_door_fill_alt = COLOR_GRAY
 	var/security_door_stripe = COLOR_DARK_BLUE_GRAY
 	var/security_door_stripe_alt = COLOR_DARK_BLUE_GRAY
