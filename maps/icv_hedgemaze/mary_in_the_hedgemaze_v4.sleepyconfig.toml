@@ -6,6 +6,7 @@ version = 1
 # section for none. variant: hidden or visible.
 [pipes]
 variant = "hidden"
+families = ["supply", "scrubbers"]
 
 # What rooms get if their marker requires it and they don't have enough of it.
 [rooms]
@@ -27,3 +28,10 @@ color = "green"
 
 [maintenance]
 turfs = ["/turf/unsimulated/marker/gray"]
+
+[airlocks]
+markers = [
+    "/obj/effect/map_effect/marker/airlock/external",
+    "/obj/effect/map_effect/marker/airlock/docking",
+    "/obj/effect/map_effect/marker/airlock/shuttle",
+]
