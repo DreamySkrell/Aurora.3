@@ -659,6 +659,7 @@
 /obj/effect/floor_decal/industrial/outline_segment/red{
 	dir = 1
 	},
+/obj/structure/machinery/power/apc/north,
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/stairwell)
 "abK" = (
@@ -6193,6 +6194,16 @@
 	},
 /turf/simulated/floor/plating,
 /area/space)
+"aqH" = (
+/obj/structure/machinery/power/apc/north,
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/turf/simulated/floor/plating,
+/area/hedgemaze/command/bridge/substation)
 "aqI" = (
 /obj/effect/map_effect/marker/room/medical/treatment,
 /turf/simulated/floor/tiled/white,
@@ -7877,6 +7888,7 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 9
 	},
+/obj/structure/machinery/power/apc/north,
 /turf/simulated/floor/redgrid,
 /area/hedgemaze/command/bridge/authentication_terminal)
 "avo" = (
@@ -12673,6 +12685,7 @@
 /obj/structure/machinery/atmospherics/pipe/zpipe/up/supply{
 	dir = 1
 	},
+/obj/structure/cable/green/up/knot,
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/stairwell)
 "aIs" = (
@@ -15202,6 +15215,15 @@
 /obj/structure/machinery/door/airlock/highsecurity{
 	dir = 4
 	},
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/substation)
 "aPz" = (
@@ -15232,7 +15254,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/dark,
-/area/space)
+/area/hedgemaze/command/bridge/stairwell)
 "aPF" = (
 /obj/effect/floor_decal/corner/hedgemaze/medical/diagonal,
 /obj/structure/bed/stool/chair/office/light,
@@ -16341,7 +16363,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/dark,
-/area/space)
+/area/hedgemaze/command/bridge/stairwell)
 "aSI" = (
 /obj/effect/floor_decal/corner/hedgemaze/service,
 /obj/effect/floor_decal/industrial/outline_segment/red,
@@ -19197,6 +19219,10 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/heads/rd)
+"bKE" = (
+/obj/structure/machinery/power/apc/north,
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/bridge/stairwell)
 "bNr" = (
 /obj/structure/machinery/door/firedoor/noid{
 	dir = 4
@@ -19568,6 +19594,14 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/heads/captain)
+"gSO" = (
+/obj/structure/machinery/power/smes/buildable/substation,
+/obj/structure/cable,
+/obj/structure/cable/green{
+	icon_state = "0-2"
+	},
+/turf/simulated/floor/plating,
+/area/hedgemaze/command/bridge/substation)
 "gTa" = (
 /obj/effect/floor_decal/industrial/outline/grey,
 /obj/structure/closet/crate,
@@ -19683,6 +19717,10 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"iBO" = (
+/obj/structure/machinery/power/apc/north,
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/bridge/crew_storage)
 "iOV" = (
 /obj/effect/floor_decal/corner/hedgemaze/command{
 	dir = 8
@@ -19727,10 +19765,26 @@
 	},
 /turf/simulated/floor/tiled,
 /area/space)
+"jlU" = (
+/obj/structure/lattice/catwalk/indoor/grate/dark,
+/turf/simulated/floor/plating,
+/area/hedgemaze/command/bridge/stairwell)
 "juq" = (
 /obj/effect/floor_decal/spline/fancy/wood,
 /turf/simulated/floor/wood/walnut,
 /area/hedgemaze/command/heads/rd)
+"jys" = (
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/hedgemaze/command/bridge/substation)
 "jAo" = (
 /obj/effect/floor_decal/industrial/outline_door/red,
 /turf/simulated/floor/tiled/dark,
@@ -19756,6 +19810,18 @@
 	},
 /turf/simulated/floor/tiled,
 /area/space)
+"jJL" = (
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
+/obj/structure/cable{
+	icon_state = "1-8"
+	},
+/turf/simulated/floor/plating,
+/area/hedgemaze/command/bridge/substation)
 "jPg" = (
 /obj/effect/floor_decal/spline/fancy/wood,
 /turf/simulated/floor/wood/walnut,
@@ -19881,10 +19947,23 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/heads/hos)
+"llY" = (
+/obj/structure/machinery/power/breakerbox/activated,
+/turf/simulated/floor/plating,
+/area/hedgemaze/command/bridge/substation)
 "lmj" = (
 /obj/effect/map_effect/window_spawner/full/reinforced/grille/firedoor,
 /turf/simulated/floor/plating,
 /area/hedgemaze/command/bridge/conference)
+"lpa" = (
+/obj/effect/floor_decal/corner/hedgemaze/command{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 10
+	},
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/bridge/stairwell)
 "lvK" = (
 /obj/effect/floor_decal/industrial/outline_door/red{
 	dir = 4
@@ -19971,12 +20050,6 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/supply_closet)
-"mjn" = (
-/obj/effect/floor_decal/corner/hedgemaze/command{
-	dir = 9
-	},
-/turf/simulated/floor/tiled/dark,
-/area/hedgemaze/command/bridge/stairwell)
 "mpV" = (
 /obj/effect/floor_decal/corner/hedgemaze/command,
 /obj/effect/floor_decal/industrial/outline_door/red{
@@ -20023,6 +20096,14 @@
 /obj/effect/map_effect/window_spawner/full/reinforced/grille/firedoor,
 /turf/simulated/floor/plating,
 /area/hedgemaze/command/heads/hos)
+"mUy" = (
+/obj/effect/floor_decal/corner/hedgemaze/command,
+/obj/effect/floor_decal/industrial/outline_door/red{
+	dir = 8
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red,
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/bridge/stairwell)
 "mWA" = (
 /obj/effect/floor_decal/corner/hedgemaze/command{
 	dir = 10
@@ -20093,6 +20174,12 @@
 /obj/structure/machinery/door/airlock/highsecurity,
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/authentication_terminal)
+"nWr" = (
+/obj/structure/cable/green{
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/plating,
+/area/hedgemaze/command/bridge/substation)
 "nYA" = (
 /obj/effect/floor_decal/corner/black/diagonal,
 /obj/structure/machinery/cryopod/blue,
@@ -20121,6 +20208,28 @@
 /obj/effect/floor_decal/spline/fancy/wood,
 /turf/simulated/floor/wood/walnut,
 /area/hedgemaze/command/heads/cmo)
+"oiu" = (
+/obj/structure/cable{
+	icon_state = "1-4"
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/turf/simulated/floor/plating,
+/area/space)
+"olk" = (
+/obj/structure/machinery/atmospherics/pipe/zpipe/down/supply{
+	dir = 1
+	},
+/obj/structure/machinery/atmospherics/pipe/zpipe/down/scrubbers{
+	dir = 1
+	},
+/obj/structure/cable/green/down/north,
+/turf/simulated/open,
+/area/hedgemaze/command/bridge/atrium)
 "orT" = (
 /obj/effect/floor_decal/corner/hedgemaze/command/full{
 	dir = 1
@@ -20145,6 +20254,11 @@
 /obj/effect/map_effect/marker/door_paint/stripe/hedgemaze/command,
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/heads/om)
+"oKh" = (
+/obj/structure/table/reinforced/steel,
+/obj/structure/machinery/power/apc/north,
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/bridge/cic)
 "oPr" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 9
@@ -20178,6 +20292,9 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/vault)
+"pao" = (
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/bridge/stairwell)
 "paI" = (
 /turf/simulated/floor/carpet/purple,
 /area/hedgemaze/command/heads/rd)
@@ -20197,6 +20314,12 @@
 "pIT" = (
 /turf/simulated/wall/r_wall,
 /area/hedgemaze/command/heads/rd)
+"pPx" = (
+/obj/effect/floor_decal/corner/hedgemaze/command{
+	dir = 5
+	},
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/bridge/stairwell)
 "pVW" = (
 /obj/structure/bed/stool/chair/office/dark{
 	dir = 4
@@ -20213,6 +20336,18 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/atrium)
+"qkN" = (
+/obj/structure/cable{
+	icon_state = "2-8"
+	},
+/obj/structure/machinery/atmospherics/binary/pump/supply/on{
+	dir = 4
+	},
+/obj/structure/machinery/atmospherics/binary/pump/scrubber/on{
+	dir = 8
+	},
+/turf/simulated/floor/plating,
+/area/hedgemaze/command/bridge/substation)
 "qkU" = (
 /obj/structure/machinery/door/firedoor/noid,
 /obj/effect/floor_decal/industrial/hatch_door/red{
@@ -20223,6 +20358,13 @@
 /obj/effect/map_effect/marker/door_paint/stripe/hedgemaze/command,
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/supply_closet)
+"qmE" = (
+/obj/structure/machinery/power/terminal{
+	dir = 8
+	},
+/obj/structure/cable,
+/turf/simulated/floor/plating,
+/area/hedgemaze/command/bridge/substation)
 "qnX" = (
 /obj/random/pottedplant,
 /turf/simulated/floor/tiled/dark,
@@ -20296,13 +20438,37 @@
 /obj/effect/map_effect/marker_helper/airlock/interior,
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"rdN" = (
+/obj/effect/floor_decal/corner/hedgemaze/command{
+	dir = 6
+	},
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/bridge/stairwell)
 "riL" = (
 /turf/simulated/wall/shuttle/space_ship,
 /area/hedgemaze/command/bridge/conference)
+"rmA" = (
+/obj/structure/machinery/door/firedoor/noid{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/hatch_door/red,
+/obj/structure/machinery/door/airlock/glass{
+	dir = 4
+	},
+/obj/effect/map_effect/marker/door_paint/fill/hedgemaze/command,
+/obj/effect/map_effect/marker/door_paint/stripe/hedgemaze/command,
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/bridge/stairwell)
 "rnd" = (
 /obj/structure/machinery/photocopier,
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/conference)
+"ron" = (
+/obj/effect/floor_decal/corner/hedgemaze/command/full{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/bridge/stairwell)
 "ruq" = (
 /obj/structure/machinery/photocopier,
 /turf/simulated/floor/tiled/dark,
@@ -20687,6 +20853,7 @@
 /obj/effect/floor_decal/industrial/outline_segment/red{
 	dir = 9
 	},
+/obj/structure/machinery/power/apc/north,
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/vault)
 "vNu" = (
@@ -20877,15 +21044,6 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/heads/xo)
-"xEX" = (
-/obj/structure/machinery/atmospherics/pipe/zpipe/down/supply{
-	dir = 1
-	},
-/obj/structure/machinery/atmospherics/pipe/zpipe/down/scrubbers{
-	dir = 1
-	},
-/turf/simulated/open,
-/area/hedgemaze/command/bridge/atrium)
 "xQj" = (
 /turf/simulated/wall/r_wall,
 /area/hedgemaze/command/heads/captain)
@@ -108705,7 +108863,7 @@ aty
 aty
 hFq
 hFq
-cKx
+oKh
 aJY
 ajD
 aum
@@ -110767,7 +110925,7 @@ suG
 aQC
 vNu
 iwN
-mjn
+iwN
 azw
 jVZ
 aVp
@@ -111268,7 +111426,7 @@ aDe
 aty
 aty
 aty
-aty
+oiu
 iVK
 iVK
 iVK
@@ -111279,7 +111437,7 @@ eMx
 eMx
 eMx
 eMx
-awA
+rmA
 xVO
 wOg
 xVO
@@ -111530,13 +111688,13 @@ iVK
 iVK
 iVK
 sKT
-agg
-agg
-agg
-agg
+pao
+pao
+pao
+pao
 aSH
-asV
-apU
+lpa
+mUy
 xVO
 gJs
 abt
@@ -111782,18 +111940,18 @@ aDi
 aDi
 aVH
 sKT
-mSV
-mSV
-mSV
-mSV
+jys
+llY
+gSO
+nWr
 sKT
-agg
-agg
-agg
-agg
-aiY
-agg
-awQ
+pao
+pao
+pao
+pao
+pPx
+pao
+oGX
 xVO
 bZp
 kxn
@@ -112039,20 +112197,20 @@ aDi
 aVH
 aVH
 sKT
-mSV
-mSV
-mSV
+qkN
+jJL
+qmE
 mSV
 upk
-agg
-agg
-agg
-agg
-aiY
-agg
-awQ
+pao
+pao
+pao
+pao
+pPx
+jlU
+oGX
 xVO
-hoG
+iBO
 hoG
 hoG
 hoG
@@ -112296,17 +112454,17 @@ aDi
 aVH
 aVH
 sKT
-mSV
+aqH
 mSV
 mSV
 mSV
 sKT
-agg
-agg
-agg
-agg
-auW
-aOZ
+bKE
+pao
+pao
+pao
+ron
+rdN
 aPE
 xVO
 swI
@@ -112558,13 +112716,13 @@ iPx
 iPx
 iPx
 sKT
-agg
-agg
-agg
-agg
-aVt
-aVt
-aVt
+pao
+pao
+pao
+pao
+dDQ
+dDQ
+dDQ
 xVO
 xVO
 xVO
@@ -112814,12 +112972,12 @@ azO
 azO
 azO
 aIN
-aVt
-aVt
-aVt
-aVt
-aVt
-aVt
+dDQ
+dDQ
+dDQ
+dDQ
+dDQ
+dDQ
 aIN
 aIN
 cFe
@@ -165251,7 +165409,7 @@ aLr
 lKP
 atY
 ceE
-xEX
+olk
 skz
 wzP
 aLT

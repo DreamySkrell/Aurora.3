@@ -24,7 +24,7 @@ markers = [
 fixtures = ["light", "air alarm", "fire alarm", "air vent", "air scrubber"]
 
 [wires]
-color = "green"
+color = "red"
 
 [maintenance]
 turfs = ["/turf/unsimulated/marker/gray"]
@@ -35,3 +35,8 @@ markers = [
     "/obj/effect/map_effect/marker/airlock/docking",
     "/obj/effect/map_effect/marker/airlock/shuttle",
 ]
+
+[[networks]]
+name = "command"
+areas = ["/area/hedgemaze/command"]
+color = "green"
