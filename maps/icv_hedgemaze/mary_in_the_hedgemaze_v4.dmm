@@ -19421,12 +19421,6 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/lounge)
-"dOE" = (
-/obj/structure/machinery/atmospherics/unary/vent_pump/on{
-	dir = 4
-	},
-/turf/simulated/floor/tiled/dark,
-/area/hedgemaze/command/heads/xo)
 "dOW" = (
 /obj/effect/floor_decal/spline/fancy/wood,
 /turf/simulated/floor/wood/mahogany,
@@ -19517,10 +19511,19 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/atrium)
+"fmF" = (
+/obj/structure/lattice/catwalk/indoor/grate/dark,
+/turf/simulated/floor/plating,
+/area/hedgemaze/command/bridge/vault)
 "fnf" = (
 /obj/structure/bed/stool/chair/padded/black,
 /turf/simulated/floor/carpet/brown,
 /area/hedgemaze/command/heads/ce)
+"fwK" = (
+/obj/structure/lattice/catwalk/indoor/grate/dark,
+/obj/structure/cable/green/straight/north_south,
+/turf/simulated/floor/plating,
+/area/hedgemaze/command/bridge/atrium)
 "fxL" = (
 /obj/effect/floor_decal/corner/hedgemaze/command{
 	dir = 10
@@ -20178,6 +20181,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-4"
 	},
+/obj/effect/map_effect/marker/network_source,
 /turf/simulated/floor/plating,
 /area/hedgemaze/command/bridge/substation)
 "nYA" = (
@@ -20228,6 +20232,12 @@
 	dir = 1
 	},
 /obj/structure/cable/green/down/north,
+/obj/structure/railing/mapped{
+	dir = 1
+	},
+/obj/structure/railing/mapped{
+	dir = 8
+	},
 /turf/simulated/open,
 /area/hedgemaze/command/bridge/atrium)
 "orT" = (
@@ -20741,6 +20751,10 @@
 /obj/effect/floor_decal/corner/hedgemaze/command/full,
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/vault)
+"uDl" = (
+/obj/structure/lattice/catwalk/indoor/grate/dark,
+/turf/simulated/floor/plating,
+/area/hedgemaze/command/bridge/atrium)
 "uFT" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 4
@@ -20871,9 +20885,7 @@
 /area/hedgemaze/command/bridge/atrium)
 "vQs" = (
 /obj/effect/map_effect/marker/room/command/head_office,
-/obj/structure/machinery/atmospherics/unary/vent_scrubber/on{
-	dir = 4
-	},
+/obj/structure/machinery/atmospherics/unary/vent_scrubber/on,
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/heads/xo)
 "vUc" = (
@@ -20993,9 +21005,7 @@
 /turf/simulated/floor/tiled,
 /area/hedgemaze/command/bridge/atrium)
 "wWF" = (
-/obj/effect/floor_decal/corner/hedgemaze/command{
-	dir = 6
-	},
+/obj/structure/machinery/atmospherics/unary/vent_pump/on,
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/heads/xo)
 "wWX" = (
@@ -110920,7 +110930,7 @@ atp
 nPl
 tRz
 rSn
-dPy
+fmF
 suG
 aQC
 vNu
@@ -112203,7 +112213,7 @@ qmE
 mSV
 upk
 pao
-pao
+jlU
 pao
 pao
 pPx
@@ -161549,7 +161559,7 @@ kZL
 kZL
 jDu
 arK
-dOE
+rxE
 uND
 meN
 ixZ
@@ -163361,7 +163371,7 @@ aeI
 wyJ
 qAe
 aLF
-aLF
+fwK
 aLF
 aeI
 wyJ
@@ -163597,11 +163607,11 @@ sRk
 atc
 cWY
 aeV
-acl
+uDl
 aOE
 cWY
 aeV
-acl
+uDl
 aJT
 fNR
 aVc
@@ -163610,14 +163620,14 @@ acl
 acl
 acl
 aSX
-wyJ
+uDl
 azz
 ctq
 aOs
-aLE
+uDl
 azz
 ctq
-ctq
+aLE
 ctq
 ctq
 ctq
@@ -163865,7 +163875,7 @@ wBl
 wyJ
 aqy
 wyJ
-wyJ
+uDl
 wyJ
 wyJ
 fxL
@@ -164122,7 +164132,7 @@ avR
 aOs
 aKj
 wyJ
-wyJ
+uDl
 wyJ
 wyJ
 fxL
@@ -165408,7 +165418,7 @@ vvX
 aLr
 lKP
 atY
-ceE
+uDl
 olk
 skz
 wzP
