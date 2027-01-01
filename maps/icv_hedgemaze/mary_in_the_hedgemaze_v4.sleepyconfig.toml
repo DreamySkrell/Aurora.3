@@ -1,0 +1,27 @@
+# What SleepyDMM generates from the .dmm of the same name into its .sleepyoutput.dmm,
+# which is the map to use in game. Edit the .dmm, never the output.
+version = 1
+
+# Pipes joining all vents, scrubbers and open pipe ends of each z-level. Remove the
+# section for none. variant: hidden or visible.
+[pipes]
+variant = "hidden"
+
+# What rooms get if their marker requires it and they don't have enough of it.
+[rooms]
+# Only rooms with a marker of these types, subtypes included.
+markers = [
+    "/obj/effect/map_effect/marker/room/command",
+    "/obj/effect/map_effect/marker/room/engineering",
+    "/obj/effect/map_effect/marker/room/general",
+    "/obj/effect/map_effect/marker/room/medical",
+    "/obj/effect/map_effect/marker/room/operations",
+    "/obj/effect/map_effect/marker/room/science",
+    "/obj/effect/map_effect/marker/room/security",
+    "/obj/effect/map_effect/marker/room/service",
+]
+fixtures = [
+    "light",
+    "air alarm",
+    "fire alarm",
+]
