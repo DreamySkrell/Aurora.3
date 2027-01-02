@@ -363,9 +363,7 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "aaR" = (
-/obj/structure/weapons_rack{
-	name = "Small Arms Rack"
-	},
+/obj/structure/weapons_rack,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "aaS" = (
@@ -634,7 +632,7 @@
 /area/space)
 "abB" = (
 /obj/structure/lattice/catwalk/indoor/planks/deep,
-/obj/structure/bed/stool/chair/wood{
+/obj/structure/bed/stool/chair/wood/walnut{
 	dir = 8
 	},
 /turf/template_noop,
@@ -771,7 +769,7 @@
 /area/hedgemaze/command/heads/xo)
 "abR" = (
 /obj/structure/lattice/catwalk/indoor/planks/deep,
-/obj/structure/bed/stool/chair/wood{
+/obj/structure/bed/stool/chair/wood/walnut{
 	dir = 4
 	},
 /turf/template_noop,
@@ -1131,7 +1129,7 @@
 /obj/effect/floor_decal/spline/fancy/wood/corner{
 	dir = 1
 	},
-/obj/structure/bed/stool/chair/padded/beige{
+/obj/structure/bed/stool/chair/padded/brown{
 	dir = 8
 	},
 /turf/simulated/floor/wood/yew,
@@ -2654,7 +2652,7 @@
 /area/space)
 "agN" = (
 /obj/structure/lattice/catwalk/indoor/planks/deep,
-/obj/structure/bed/stool/chair/wood{
+/obj/structure/bed/stool/chair/wood/walnut{
 	dir = 1
 	},
 /turf/template_noop,
@@ -2860,7 +2858,6 @@
 /obj/structure/railing/fence{
 	dir = 4
 	},
-/obj/structure/table/wood/walnut,
 /obj/item/chessboard{
 	pixel_y = 1;
 	pixel_x = -1
@@ -2869,6 +2866,7 @@
 	pixel_x = 8;
 	pixel_y = 12
 	},
+/obj/structure/table/wood,
 /turf/simulated/floor/wood/walnut,
 /area/space)
 "aho" = (
@@ -3129,7 +3127,9 @@
 /turf/simulated/floor/tiled,
 /area/space)
 "ahT" = (
-/obj/effect/floor_decal/corner/hedgemaze/medical/full,
+/obj/effect/floor_decal/corner/hedgemaze/medical{
+	dir = 10
+	},
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -3300,6 +3300,12 @@
 	dir = 5
 	},
 /obj/structure/bed/stool/padded/black{
+	dir = 4
+	},
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
 /turf/simulated/floor/carpet/rubber,
@@ -4136,7 +4142,7 @@
 "akM" = (
 /obj/structure/lattice/catwalk/indoor/planks/deep,
 /obj/structure/railing/fence,
-/obj/structure/bed/stool/chair/wood{
+/obj/structure/bed/stool/chair/wood/walnut{
 	dir = 8
 	},
 /turf/template_noop,
@@ -4777,7 +4783,7 @@
 /obj/effect/floor_decal/industrial/arrow/yellow{
 	dir = 4
 	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
 /turf/simulated/floor/tiled,
@@ -5383,12 +5389,6 @@
 /obj/effect/floor_decal/industrial/outline_segment/red{
 	dir = 6
 	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 5
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "anN" = (
@@ -5396,7 +5396,7 @@
 	dir = 10
 	},
 /obj/structure/table/rack,
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
 /turf/simulated/floor/carpet/rubber,
@@ -5696,6 +5696,9 @@
 /obj/effect/floor_decal/industrial/arrow/yellow{
 	dir = 8
 	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "aoy" = (
@@ -5868,7 +5871,10 @@
 /obj/structure/bed/stool/padded/black{
 	dir = 4
 	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
 /turf/simulated/floor/carpet/rubber,
@@ -5968,7 +5974,7 @@
 /obj/effect/floor_decal/industrial/arrow/yellow{
 	dir = 4
 	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/dark,
@@ -6231,10 +6237,11 @@
 /turf/simulated/floor/wood/walnut,
 /area/hedgemaze/command/heads/cmo)
 "apL" = (
-/obj/effect/floor_decal/corner/hedgemaze/medical/full{
-	dir = 8
+/obj/structure/machinery/atmospherics/pipe/manifold/hidden/supply,
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
 	},
-/turf/simulated/floor/tiled/light,
+/turf/simulated/floor/tiled,
 /area/space)
 "apM" = (
 /obj/effect/floor_decal/industrial/outline_segment/red{
@@ -6377,7 +6384,7 @@
 /obj/structure/railing/fence{
 	dir = 4
 	},
-/obj/structure/bed/stool/chair/wood,
+/obj/structure/bed/stool/chair/wood/walnut,
 /turf/template_noop,
 /area/space)
 "aqd" = (
@@ -6680,11 +6687,18 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "aqL" = (
-/obj/structure/machinery/atmospherics/pipe/manifold/hidden/supply,
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
+/obj/effect/map_effect/marker/airlock/docking,
+/obj/structure/machinery/atmospherics/unary/vent_pump/high_volume/aux{
+	dir = 1
 	},
-/turf/simulated/floor/tiled,
+/obj/structure/machinery/light/small/emergency{
+	dir = 8
+	},
+/obj/effect/floor_decal/industrial/outline_door/red,
+/obj/effect/floor_decal/industrial/outline_straight/red{
+	dir = 8
+	},
+/turf/simulated/floor/plating,
 /area/space)
 "aqM" = (
 /obj/effect/floor_decal/corner/hedgemaze/research{
@@ -6749,18 +6763,14 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "aqU" = (
-/obj/effect/map_effect/marker/airlock/docking,
-/obj/structure/machinery/atmospherics/unary/vent_pump/high_volume/aux{
-	dir = 1
+/obj/effect/floor_decal/corner/hedgemaze/medical{
+	dir = 10
 	},
-/obj/structure/machinery/light/small/emergency{
-	dir = 8
+/obj/structure/machinery/atmospherics/pipe/manifold/hidden/supply,
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
 	},
-/obj/effect/floor_decal/industrial/outline_door/red,
-/obj/effect/floor_decal/industrial/outline_straight/red{
-	dir = 8
-	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/light,
 /area/space)
 "aqV" = (
 /obj/structure/tank_wall/phoron{
@@ -6781,16 +6791,6 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/white,
-/area/space)
-"aqX" = (
-/obj/effect/floor_decal/corner/hedgemaze/medical{
-	dir = 10
-	},
-/obj/structure/machinery/atmospherics/pipe/manifold/hidden/supply,
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/turf/simulated/floor/tiled/light,
 /area/space)
 "aqY" = (
 /obj/structure/tank_wall{
@@ -7180,7 +7180,7 @@
 "asg" = (
 /obj/structure/lattice/catwalk/indoor/planks/deep,
 /obj/structure/railing/fence,
-/obj/structure/bed/stool/chair/wood{
+/obj/structure/bed/stool/chair/wood/walnut{
 	dir = 4
 	},
 /turf/template_noop,
@@ -7589,7 +7589,7 @@
 /area/space)
 "ati" = (
 /obj/effect/floor_decal/spline/fancy/wood,
-/obj/structure/bed/stool/chair/padded/beige{
+/obj/structure/bed/stool/chair/padded/brown{
 	dir = 4
 	},
 /turf/simulated/floor/wood/yew,
@@ -8338,7 +8338,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 10
 	},
-/obj/structure/bed/stool/chair/padded/red{
+/obj/structure/bed/stool/chair/padded/brown{
 	dir = 4
 	},
 /obj/structure/machinery/light{
@@ -8690,7 +8690,6 @@
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/atrium)
 "avS" = (
-/obj/effect/map_effect/marker/room/medical/morgue,
 /obj/structure/machinery/atmospherics/unary/vent_scrubber/on,
 /turf/simulated/floor/tiled/dark,
 /area/space)
@@ -8725,7 +8724,7 @@
 /obj/structure/railing/fence{
 	dir = 4
 	},
-/obj/structure/bed/stool/chair/wood{
+/obj/structure/bed/stool/chair/wood/walnut{
 	dir = 1
 	},
 /turf/template_noop,
@@ -9423,7 +9422,7 @@
 /area/space)
 "axU" = (
 /obj/structure/lattice/catwalk/indoor/planks/deep,
-/obj/structure/bed/stool/chair/wood,
+/obj/structure/bed/stool/chair/wood/walnut,
 /turf/template_noop,
 /area/space)
 "axV" = (
@@ -10273,12 +10272,12 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "aAp" = (
-/obj/effect/floor_decal/corner/hedgemaze/security/full{
-	dir = 4
-	},
 /obj/item/ammo_casing/c45/practice{
 	pixel_x = 7;
 	pixel_y = -1
+	},
+/obj/effect/floor_decal/corner/hedgemaze/security{
+	dir = 10
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
@@ -10307,7 +10306,7 @@
 /area/hedgemaze/command/heads/rd)
 "aAt" = (
 /obj/effect/map_effect/marker/room/security/armory,
-/obj/structure/machinery/atmospherics/unary/vent_pump/on{
+/obj/effect/floor_decal/industrial/outline_corner/red{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/dark,
@@ -10428,6 +10427,9 @@
 /obj/item/ammo_casing/c45/practice{
 	pixel_x = 11;
 	pixel_y = -3
+	},
+/obj/effect/floor_decal/corner/hedgemaze/security/full{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
@@ -10941,11 +10943,9 @@
 /obj/effect/floor_decal/spline/plain/yellow{
 	dir = 4
 	},
-/obj/structure/bed/stool/padded/black{
-	dir = 4
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
+/obj/structure/table/rack,
+/obj/structure/window/reinforced{
+	dir = 8
 	},
 /turf/simulated/floor/carpet/rubber,
 /area/space)
@@ -11791,15 +11791,9 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "aDX" = (
-/obj/effect/floor_decal/corner/hedgemaze/security{
-	dir = 10
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 5
-	},
-/obj/structure/cable/green/straight/east_west,
+/obj/structure/machinery/washing_machine,
 /turf/simulated/floor/tiled/dark,
-/area/hedgemaze/command/heads/hos)
+/area/space)
 "aDY" = (
 /obj/effect/floor_decal/corner/hedgemaze/service,
 /obj/effect/floor_decal/industrial/outline_segment/red,
@@ -11858,13 +11852,23 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "aEg" = (
-/obj/effect/floor_decal/spline/fancy/wood,
-/obj/structure/machinery/firealarm/south,
-/turf/simulated/floor/wood/walnut,
-/area/space)
+/obj/effect/floor_decal/corner/hedgemaze/security{
+	dir = 10
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
+	},
+/obj/structure/cable/green/straight/east_west,
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/heads/hos)
 "aEh" = (
 /obj/structure/bookcase/libraryspawn/reference,
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"aEi" = (
+/obj/effect/floor_decal/spline/fancy/wood,
+/obj/structure/machinery/firealarm/south,
+/turf/simulated/floor/wood/walnut,
 /area/space)
 "aEj" = (
 /obj/effect/floor_decal/corner/black{
@@ -12494,7 +12498,7 @@
 /area/space)
 "aFW" = (
 /obj/effect/floor_decal/spline/fancy/wood,
-/obj/structure/bed/stool/chair/padded/beige{
+/obj/structure/bed/stool/chair/padded/brown{
 	dir = 8
 	},
 /turf/simulated/floor/wood/yew,
@@ -12606,9 +12610,6 @@
 	dir = 8
 	},
 /obj/structure/table/rack,
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
 /turf/simulated/floor/carpet/rubber,
 /area/space)
 "aGi" = (
@@ -13284,6 +13285,9 @@
 	dir = 9
 	},
 /obj/structure/table/rack,
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
 /turf/simulated/floor/carpet/rubber,
 /area/space)
 "aHL" = (
@@ -15610,12 +15614,13 @@
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/atrium)
 "aNF" = (
-/obj/effect/floor_decal/corner/hedgemaze/operations{
-	dir = 9
-	},
 /obj/effect/floor_decal/industrial/outline_segment/red{
 	dir = 6
 	},
+/obj/effect/floor_decal/industrial/outline_door/red{
+	dir = 8
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red,
 /turf/simulated/floor/tiled,
 /area/space)
 "aNG" = (
@@ -16640,7 +16645,7 @@
 /area/space)
 "aQt" = (
 /obj/effect/floor_decal/spline/fancy/wood,
-/obj/structure/bed/stool/chair/padded/red{
+/obj/structure/bed/stool/chair/padded/brown{
 	dir = 8
 	},
 /turf/simulated/floor/wood,
@@ -18213,7 +18218,7 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "aUn" = (
-/obj/structure/bed/stool/chair/padded/beige{
+/obj/structure/bed/stool/chair/padded/brown{
 	dir = 4
 	},
 /turf/simulated/floor/wood/yew,
@@ -18558,16 +18563,10 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "aVj" = (
-/obj/effect/floor_decal/industrial/outline_door/red{
-	dir = 8
+/obj/structure/bed/stool/chair/padded/violet{
+	dir = 4
 	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 9
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 9
-	},
-/turf/simulated/floor/tiled/light,
+/turf/simulated/floor/carpet/purple,
 /area/space)
 "aVk" = (
 /obj/effect/floor_decal/spline/plain{
@@ -18631,12 +18630,15 @@
 /area/hedgemaze/command/bridge/washroom)
 "aVq" = (
 /obj/effect/floor_decal/industrial/outline_door/red{
-	dir = 4
+	dir = 8
 	},
-/obj/structure/machinery/atmospherics/unary/vent_pump/on{
-	dir = 4
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
 	},
-/turf/simulated/floor/tiled,
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/turf/simulated/floor/tiled/light,
 /area/space)
 "aVr" = (
 /obj/structure/tank_wall/carbon_dioxide{
@@ -18855,18 +18857,14 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "aVS" = (
-/obj/effect/floor_decal/corner/hedgemaze/command{
-	dir = 1
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
+/obj/effect/floor_decal/industrial/outline_door/red{
 	dir = 4
 	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+/obj/structure/machinery/atmospherics/unary/vent_pump/on{
 	dir = 4
 	},
-/obj/structure/cable/green/straight/east_west,
-/turf/simulated/floor/tiled/dark,
-/area/hedgemaze/command/bridge/atrium)
+/turf/simulated/floor/tiled,
+/area/space)
 "aVT" = (
 /obj/effect/floor_decal/industrial/outline{
 	color = "#404040"
@@ -18888,8 +18886,8 @@
 /turf/simulated/floor/wood/mahogany,
 /area/hedgemaze/command/heads/xo)
 "aVW" = (
-/obj/effect/floor_decal/corner/hedgemaze/operations{
-	dir = 8
+/obj/effect/floor_decal/corner/hedgemaze/command{
+	dir = 1
 	},
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -18897,8 +18895,9 @@
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/turf/simulated/floor/tiled,
-/area/space)
+/obj/structure/cable/green/straight/east_west,
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/bridge/atrium)
 "aVX" = (
 /obj/structure/table/wood/walnut,
 /obj/item/storage/box/fancy/food/pralinebox{
@@ -20230,12 +20229,16 @@
 /turf/simulated/floor/plating,
 /area/space)
 "aYY" = (
+/obj/effect/floor_decal/industrial/outline_corner/blue,
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"aYZ" = (
 /obj/structure/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 4
 	},
 /turf/simulated/floor/tiled,
 /area/space)
-"aYZ" = (
+"aZa" = (
 /obj/effect/floor_decal/industrial/outline/grey,
 /obj/structure/machinery/firealarm/north,
 /turf/simulated/floor/tiled/dark,
@@ -20272,6 +20275,18 @@
 	dir = 10
 	},
 /turf/simulated/floor/tiled/dark,
+/area/space)
+"aZf" = (
+/obj/effect/floor_decal/corner/hedgemaze/operations{
+	dir = 8
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/tiled,
 /area/space)
 "aZh" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -20518,6 +20533,9 @@
 	},
 /obj/effect/floor_decal/industrial/arrow/yellow{
 	dir = 8
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
 	},
 /turf/simulated/floor/tiled,
 /area/space)
@@ -20946,18 +20964,6 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
-"bJN" = (
-/obj/effect/floor_decal/corner/hedgemaze/medical{
-	dir = 10
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/turf/simulated/floor/tiled/light,
-/area/space)
 "bKE" = (
 /obj/structure/machinery/power/apc/north,
 /obj/structure/cable/green/knot/west,
@@ -21351,6 +21357,15 @@
 	},
 /turf/simulated/floor/tiled,
 /area/space)
+"cNm" = (
+/obj/effect/floor_decal/corner/hedgemaze/security{
+	dir = 5
+	},
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "cOt" = (
 /obj/effect/floor_decal/corner/hedgemaze/command{
 	dir = 4
@@ -21361,6 +21376,13 @@
 /obj/structure/cable/green/straight/north_south,
 /turf/simulated/floor/tiled,
 /area/hedgemaze/command/bridge/atrium)
+"cPK" = (
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/weapons_rack,
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "cQi" = (
 /obj/effect/floor_decal/corner/hedgemaze/security{
 	dir = 1
@@ -21967,6 +21989,20 @@
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"ekf" = (
+/obj/effect/floor_decal/corner/hedgemaze/command{
+	dir = 10
+	},
+/obj/structure/cable/green/straight/east_west,
+/obj/structure/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/bridge/conference)
+"ekQ" = (
+/obj/structure/table/wood/mahogany,
+/turf/simulated/floor/wood/ebony,
+/area/space)
 "ema" = (
 /obj/effect/floor_decal/corner/hedgemaze/service_alt{
 	dir = 1
@@ -22025,14 +22061,6 @@
 /obj/structure/cable/green/corner/south_west,
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/heads/om)
-"evD" = (
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
-	dir = 8
-	},
-/obj/structure/lattice/catwalk/indoor/grate/dark,
-/turf/simulated/floor/plating,
-/area/space)
 "exd" = (
 /obj/effect/floor_decal/corner/hedgemaze/general{
 	dir = 5
@@ -22347,6 +22375,10 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"eZf" = (
+/obj/structure/machinery/atmospherics/unary/vent_scrubber/on,
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/bridge/authentication_terminal)
 "fcC" = (
 /obj/structure/table/rack/retail_shelf{
 	name = "storage shelf"
@@ -22396,12 +22428,6 @@
 	dir = 10
 	},
 /obj/structure/machinery/firealarm/west,
-/turf/simulated/floor/tiled/dark,
-/area/space)
-"fgW" = (
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 9
-	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "fiO" = (
@@ -22770,6 +22796,13 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/atrium)
+"gah" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical{
+	dir = 4
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/tiled/white,
+/area/space)
 "gbo" = (
 /obj/effect/floor_decal/corner/hedgemaze/command{
 	dir = 9
@@ -22800,6 +22833,13 @@
 	},
 /turf/simulated/floor/tiled,
 /area/space)
+"geJ" = (
+/obj/structure/machinery/firealarm/south,
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/bridge/authentication_terminal)
 "gfh" = (
 /obj/effect/floor_decal/corner/hedgemaze/command/full{
 	dir = 1
@@ -23669,6 +23709,12 @@
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"iiY" = (
+/obj/structure/bed/stool/chair/padded/red{
+	dir = 4
+	},
+/turf/simulated/floor/wood/ebony,
+/area/space)
 "iju" = (
 /obj/structure/machinery/door/firedoor/noid{
 	dir = 4
@@ -23714,6 +23760,15 @@
 /obj/random/pottedplant,
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 10
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"ini" = (
+/obj/effect/floor_decal/corner/hedgemaze/security{
+	dir = 8
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
@@ -23925,9 +23980,6 @@
 /obj/structure/cable/green/straight/east_west,
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/atrium)
-"iPx" = (
-/turf/simulated/wall/shuttle/space_ship,
-/area/hedgemaze/command/bridge/substation)
 "iPA" = (
 /obj/effect/floor_decal/corner/hedgemaze/medical{
 	dir = 10
@@ -24167,6 +24219,12 @@
 	},
 /turf/unsimulated/marker/yellow,
 /area/space)
+"jEg" = (
+/obj/structure/bed/stool/chair/padded/red{
+	dir = 8
+	},
+/turf/simulated/floor/wood/ebony,
+/area/space)
 "jGm" = (
 /obj/effect/floor_decal/industrial/outline_door/red{
 	dir = 4
@@ -24197,6 +24255,15 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"jHz" = (
+/obj/effect/floor_decal/corner/hedgemaze/command{
+	dir = 6
+	},
+/obj/structure/cable/green/straight/north_south,
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/turf/simulated/floor/tiled/dark,
+/area/hedgemaze/command/bridge/atrium)
 "jJL" = (
 /obj/structure/cable{
 	icon_state = "1-2"
@@ -24364,6 +24431,18 @@
 /obj/structure/lattice/catwalk/indoor/grate/dark,
 /turf/simulated/floor/plating,
 /area/space)
+"kbD" = (
+/obj/structure/machinery/door/firedoor/noid,
+/obj/effect/floor_decal/industrial/hatch_door/red{
+	dir = 1
+	},
+/obj/structure/machinery/door/airlock/maintenance_hatch,
+/obj/effect/map_effect/marker/door_paint/fill/hedgemaze/maintenance,
+/obj/effect/map_effect/marker/door_paint/stripe/hedgemaze/maintenance,
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/turf/simulated/floor/plating,
+/area/space)
 "kca" = (
 /obj/effect/floor_decal/industrial/outline_door/red{
 	dir = 8
@@ -24412,6 +24491,13 @@
 /obj/structure/cable/green/straight/east_west,
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/heads/ce)
+"kjZ" = (
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/effect/floor_decal/industrial/outline_corner/blue,
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "kkY" = (
 /obj/effect/floor_decal/corner/black/diagonal,
 /obj/structure/machinery/atmospherics/unary/vent_scrubber/on{
@@ -25040,14 +25126,6 @@
 /obj/structure/cable/green/straight/north_south,
 /turf/simulated/floor/plating,
 /area/hedgemaze/command/heads/xo)
-"ltU" = (
-/obj/effect/floor_decal/corner/hedgemaze/security{
-	dir = 4
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/turf/simulated/floor/tiled/dark,
-/area/space)
 "luM" = (
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -25362,6 +25440,18 @@
 /obj/structure/machinery/atmospherics/unary/vent_scrubber/on,
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"lZv" = (
+/obj/structure/table/standard,
+/obj/structure/bedsheetbin{
+	pixel_y = 12;
+	pixel_x = 3
+	},
+/obj/structure/bedsheetbin{
+	pixel_x = 3;
+	pixel_y = -1
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "lZA" = (
 /obj/effect/map_effect/marker/airlock/docking,
 /obj/effect/map_effect/marker_helper/airlock/exterior,
@@ -25443,6 +25533,16 @@
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 9
+	},
+/turf/simulated/floor/tiled/white,
+/area/space)
+"mmr" = (
+/obj/effect/floor_decal/corner/hedgemaze/medical,
+/obj/structure/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 8
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
 	},
 /turf/simulated/floor/tiled/white,
 /area/space)
@@ -25543,15 +25643,6 @@
 "mye" = (
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 5
-	},
-/turf/simulated/floor/tiled/dark,
-/area/space)
-"myu" = (
-/obj/effect/floor_decal/corner/hedgemaze/security{
-	dir = 8
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
@@ -25869,13 +25960,6 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
-"ndX" = (
-/obj/structure/machinery/firealarm/south,
-/obj/structure/machinery/atmospherics/unary/vent_scrubber/on{
-	dir = 8
-	},
-/turf/simulated/floor/tiled/dark,
-/area/hedgemaze/command/bridge/authentication_terminal)
 "nej" = (
 /obj/effect/floor_decal/corner/hedgemaze/service_alt{
 	dir = 8
@@ -25928,16 +26012,6 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
-"nmb" = (
-/obj/effect/floor_decal/corner/hedgemaze/command{
-	dir = 10
-	},
-/obj/structure/cable/green/straight/east_west,
-/obj/structure/machinery/atmospherics/pipe/manifold/hidden/supply{
-	dir = 1
-	},
-/turf/simulated/floor/tiled/dark,
-/area/hedgemaze/command/bridge/conference)
 "nmx" = (
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 9
@@ -26123,15 +26197,6 @@
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled/dark,
 /area/space)
-"nOB" = (
-/obj/effect/floor_decal/corner/hedgemaze/command{
-	dir = 6
-	},
-/obj/structure/cable/green/straight/north_south,
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/turf/simulated/floor/tiled/dark,
-/area/hedgemaze/command/bridge/atrium)
 "nPl" = (
 /obj/structure/machinery/door/firedoor/noid,
 /obj/effect/floor_decal/industrial/hatch_door/red{
@@ -26297,6 +26362,16 @@
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"ogF" = (
+/obj/effect/floor_decal/industrial/outline_corner/red{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/generic{
+	pixel_x = 2;
+	pixel_y = -2
+	},
+/turf/simulated/floor/carpet/rubber,
+/area/space)
 "oiu" = (
 /obj/structure/cable{
 	icon_state = "1-4"
@@ -26329,6 +26404,16 @@
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled/white,
+/area/space)
+"oot" = (
+/obj/effect/floor_decal/corner/hedgemaze/security{
+	dir = 4
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 9
+	},
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "opP" = (
 /obj/structure/machinery/atmospherics/unary/vent_pump/on,
@@ -26968,6 +27053,13 @@
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "pZr" = (
+/obj/structure/table/standard,
+/obj/random/soap{
+	pixel_y = 6
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
+"pZs" = (
 /obj/structure/machinery/alarm/west,
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 6
@@ -27038,6 +27130,15 @@
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"qgY" = (
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/effect/floor_decal/industrial/outline_corner/blue{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "qhs" = (
 /obj/effect/floor_decal/corner/hedgemaze/command{
 	dir = 9
@@ -27053,13 +27154,6 @@
 	name = "cold storage tiles";
 	temperature = 278
 	},
-/area/space)
-"qip" = (
-/obj/effect/floor_decal/industrial/outline_segment/red{
-	dir = 6
-	},
-/obj/effect/floor_decal/industrial/outline_segment/red,
-/turf/simulated/floor/plating,
 /area/space)
 "qkd" = (
 /obj/effect/floor_decal/corner/hedgemaze/medical/full{
@@ -27340,6 +27434,15 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/white,
+/area/space)
+"qKw" = (
+/obj/effect/floor_decal/corner/hedgemaze/security{
+	dir = 1
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "qKJ" = (
 /obj/random/pottedplant,
@@ -27669,6 +27772,11 @@
 	dir = 5
 	},
 /turf/simulated/floor/tiled,
+/area/space)
+"rsM" = (
+/obj/effect/floor_decal/corner/hedgemaze/service_alt/full,
+/obj/random/pottedplant,
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "ruq" = (
 /obj/structure/machinery/photocopier,
@@ -28082,6 +28190,14 @@
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"szd" = (
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 9
+	},
+/obj/structure/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
+/obj/structure/lattice/catwalk/indoor/grate/dark,
+/turf/simulated/floor/plating,
+/area/space)
 "sAb" = (
 /obj/effect/floor_decal/corner/hedgemaze/medical{
 	dir = 9
@@ -28139,6 +28255,12 @@
 /obj/structure/cable/green/corner/north_west,
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/heads/hos)
+"sDv" = (
+/obj/structure/bed/stool/chair/padded/violet{
+	dir = 8
+	},
+/turf/simulated/floor/carpet/purple,
+/area/space)
 "sEu" = (
 /obj/structure/machinery/light{
 	dir = 8
@@ -28406,6 +28528,13 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled,
+/area/space)
+"tfM" = (
+/obj/effect/floor_decal/corner/hedgemaze/general{
+	dir = 9
+	},
+/obj/effect/map_effect/marker/room/medical/morgue,
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "thW" = (
 /obj/effect/floor_decal/industrial/outline_door/red{
@@ -28730,11 +28859,11 @@
 	},
 /turf/simulated/open,
 /area/hedgemaze/command/bridge/atrium)
-"udD" = (
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 9
+"ubJ" = (
+/obj/structure/table/rack,
+/obj/structure/window/reinforced{
+	dir = 8
 	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "uer" = (
@@ -28806,19 +28935,6 @@
 	},
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/turf/simulated/floor/tiled/dark,
-/area/space)
-"ujY" = (
-/obj/effect/floor_decal/industrial/outline_door/red{
-	dir = 4
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/turf/simulated/floor/tiled/dark,
-/area/space)
-"ukl" = (
-/obj/structure/machinery/atmospherics/unary/vent_scrubber/on,
 /turf/simulated/floor/tiled/dark,
 /area/space)
 "ukr" = (
@@ -29043,18 +29159,6 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/dark,
-/area/space)
-"uLG" = (
-/obj/effect/floor_decal/corner/hedgemaze/medical{
-	dir = 6
-	},
-/obj/structure/machinery/atmospherics/pipe/manifold/hidden/supply{
-	dir = 8
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 6
-	},
-/turf/simulated/floor/tiled/white,
 /area/space)
 "uMp" = (
 /obj/effect/floor_decal/industrial/outline_door/red{
@@ -29292,6 +29396,24 @@
 	dir = 8
 	},
 /turf/simulated/floor/plating,
+/area/space)
+"vfO" = (
+/obj/effect/floor_decal/industrial/outline_door/red{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline_segment/red{
+	dir = 6
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "vjh" = (
 /obj/effect/floor_decal/corner/hedgemaze/medical{
@@ -29651,6 +29773,15 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"wfy" = (
+/obj/effect/floor_decal/corner/hedgemaze/security{
+	dir = 10
+	},
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "wfI" = (
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -29839,6 +29970,10 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hedgemaze/command/bridge/atrium)
+"wsa" = (
+/obj/random/pottedplant,
+/turf/simulated/floor/wood/ebony,
+/area/space)
 "wsT" = (
 /obj/effect/floor_decal/industrial/outline_door/red,
 /obj/effect/floor_decal/industrial/outline_segment/red{
@@ -30276,6 +30411,12 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/space)
+"xuE" = (
+/obj/effect/floor_decal/industrial/outline_corner/blue{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/dark,
+/area/space)
 "xvL" = (
 /turf/simulated/wall/r_wall,
 /area/hedgemaze/command/heads/om)
@@ -30491,6 +30632,18 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/white,
+/area/space)
+"yfW" = (
+/obj/structure/table/glass,
+/obj/item/storage/box/bodybags{
+	pixel_x = 4;
+	pixel_y = 14
+	},
+/obj/item/storage/box/bodybags{
+	pixel_x = 4;
+	pixel_y = 6
+	},
+/turf/simulated/floor/tiled/dark,
 /area/space)
 "yfZ" = (
 /obj/structure/bed/stool/chair/office/light{
@@ -60478,7 +60631,7 @@ bdA
 bdA
 bdA
 bdA
-aqL
+apL
 aSx
 afJ
 afJ
@@ -61991,10 +62144,10 @@ aId
 aId
 aId
 aDi
-agg
-agg
-agg
-agg
+aDX
+aDX
+aDX
+aDX
 agg
 aCu
 art
@@ -62764,8 +62917,8 @@ aBd
 aVt
 ant
 awc
-agg
-agg
+lZv
+pZr
 agg
 agg
 awc
@@ -106030,14 +106183,14 @@ aIN
 aIN
 aIN
 aCM
-aRs
+eoa
 aRs
 aIN
-aQe
-aQe
-aQe
-aQe
-aQe
+aIN
+aIN
+aIN
+aIN
+aIN
 aIN
 aIN
 aIN
@@ -106282,24 +106435,24 @@ aDi
 aDi
 aVH
 aDi
-uJw
-aRs
-aRs
-aDi
-aDi
-qKP
-aRs
-aIN
-aIN
-aIN
-aIN
-aIN
-aIN
-aIN
-uJw
-aRs
-eoa
-aRs
+oVm
+ngC
+kBO
+qAh
+xUx
+cmm
+cmm
+ngC
+cmm
+cmm
+ngC
+kBO
+kbD
+fKD
+cmm
+cmm
+ngC
+ezg
 uJw
 aRs
 aRs
@@ -106537,26 +106690,26 @@ cmm
 nLM
 qAh
 fKD
-evD
-cmm
-cmm
 ngC
 cmm
-kBO
-qAh
-xUx
-cmm
-ngC
-cmm
-cmm
-eVd
-qAh
-wFo
-ngC
-cmm
-cmm
-ngC
-ezg
+szd
+uJw
+oFM
+aDi
+aDi
+aDi
+aDi
+aDi
+aDi
+aRs
+eoa
+oFM
+aDi
+nRZ
+uJw
+aRs
+aRs
+mYw
 aRs
 aRs
 aRs
@@ -106794,16 +106947,16 @@ aDi
 aDi
 aDi
 nRZ
+aRs
+aRs
 bCC
+uJw
+aRs
+jbD
+aDi
 aRs
 aRs
-uJw
-uJw
-qip
-aDi
-aDi
-aDi
-aDi
+aRs
 aDi
 aDi
 aDi
@@ -106836,9 +106989,9 @@ aVt
 aaR
 aDJ
 atK
-agg
-atK
 xKY
+atK
+jwQ
 atK
 aHU
 aIx
@@ -107051,9 +107204,9 @@ aDB
 aDi
 uJw
 aRs
-lPK
-aRs
-aRs
+npw
+gKx
+vwA
 aRs
 aRs
 gSQ
@@ -107093,9 +107246,9 @@ aVt
 aaR
 agQ
 aZm
-aWC
+qKw
 aAt
-myu
+ini
 aVg
 aJs
 aIx
@@ -107604,15 +107757,15 @@ agg
 agg
 aki
 aVt
-aaR
-agQ
-ahG
+cPK
+qgY
+cNm
 aiq
 aBW
 aoQ
-aQR
-aJs
-aIx
+wfy
+kjZ
+ubJ
 aVt
 aDi
 aRs
@@ -107836,7 +107989,7 @@ aah
 aDi
 aIB
 aNu
-aNu
+tfM
 vwv
 aEB
 aDi
@@ -107862,13 +108015,13 @@ ado
 aKX
 aVt
 aaR
-agQ
+xuE
 uBi
 aox
-ujY
+aME
 apd
 mZe
-aJs
+aYY
 aIx
 aVt
 aDi
@@ -108121,9 +108274,9 @@ aVt
 aVt
 aVt
 aVt
+oWo
 aWR
 vHq
-oWo
 aVt
 aVt
 aVt
@@ -108348,7 +108501,7 @@ aDi
 asn
 aaZ
 aDi
-aVG
+yfW
 klR
 aAG
 aTi
@@ -108379,7 +108532,7 @@ alz
 auG
 aju
 aZQ
-ggp
+aSD
 ams
 agG
 amq
@@ -108635,9 +108788,9 @@ aOU
 aOU
 aOU
 aWC
+bCC
 agg
 pmy
-bCC
 aOn
 aOU
 aOU
@@ -108847,7 +109000,7 @@ aFr
 aRC
 aRC
 aoV
-ukl
+avS
 bRa
 aDi
 bCC
@@ -108892,9 +109045,9 @@ kxp
 qVs
 ufS
 ufS
-ltU
-udD
-fgW
+oot
+xqn
+mNg
 agg
 agg
 agg
@@ -109159,7 +109312,7 @@ agg
 agg
 adk
 aWV
-aNT
+aCr
 aAp
 arv
 aUD
@@ -109416,13 +109569,13 @@ agg
 agg
 aTN
 aWV
-agg
+aji
 aAH
 aJw
 aag
 aFb
 aag
-aFb
+ogF
 aTc
 aVt
 aVt
@@ -110905,7 +111058,7 @@ aSD
 aCx
 agU
 axW
-aZZ
+atG
 aNF
 aDi
 aDi
@@ -111222,7 +111375,7 @@ aDi
 aRs
 aRs
 uJw
-uJw
+jbD
 aVt
 aXL
 aXL
@@ -111479,8 +111632,8 @@ aDi
 aRs
 aRs
 aRs
-aRs
-aVt
+rYv
+aDe
 aXL
 aXL
 aIN
@@ -111736,7 +111889,7 @@ uJw
 aRs
 aRs
 aRs
-uJw
+oFM
 aVt
 aXL
 aXL
@@ -111974,7 +112127,7 @@ aBN
 aDW
 aDi
 aij
-aeZ
+aVj
 aDi
 his
 aDi
@@ -112488,7 +112641,7 @@ aMZ
 hHZ
 aDi
 aij
-aGu
+sDv
 aDi
 kax
 aDi
@@ -113694,8 +113847,8 @@ aDi
 aDi
 aDi
 awc
-mYw
-agg
+qlz
+aTU
 agg
 agg
 agi
@@ -113783,7 +113936,7 @@ agP
 aDi
 aSN
 ami
-aDi
+aVt
 auc
 apo
 apo
@@ -114040,7 +114193,7 @@ abh
 aDi
 aSN
 aNB
-aDi
+aVt
 agi
 apo
 apo
@@ -114297,7 +114450,7 @@ aDi
 aDi
 aSN
 aNB
-aDi
+aVt
 agi
 apo
 apo
@@ -114554,7 +114707,7 @@ aII
 afJ
 adD
 ang
-aDi
+aVt
 acM
 apo
 apo
@@ -114818,7 +114971,7 @@ apo
 apo
 apo
 agP
-aWV
+aVt
 aXL
 aXL
 aXL
@@ -114978,7 +115131,7 @@ adK
 apo
 aVx
 aWV
-agg
+anM
 aDQ
 aDQ
 aRs
@@ -115009,7 +115162,7 @@ otR
 qBw
 wSl
 dOi
-aVj
+aVq
 awe
 aDi
 aRs
@@ -115032,7 +115185,7 @@ aJG
 axk
 aQE
 aEr
-aNS
+rsM
 aDi
 apm
 aKw
@@ -115692,7 +115845,7 @@ aRs
 aRs
 aDi
 agg
-pZr
+pZs
 nog
 gBj
 agg
@@ -116830,7 +116983,7 @@ aty
 aDi
 aDi
 aDi
-anS
+anI
 aDi
 aDi
 aMZ
@@ -117599,11 +117752,11 @@ uJw
 aRs
 uJw
 aDi
+wsa
+iiY
 aAa
 aAa
-aAa
-aAa
-aAa
+wsa
 aDi
 ain
 aZk
@@ -117856,8 +118009,8 @@ vVL
 vRK
 sSL
 aDi
-aAa
-aAa
+ekQ
+ekQ
 aAa
 aAa
 aAa
@@ -118113,8 +118266,8 @@ hFq
 aPp
 aDi
 aDi
-aAa
-aAa
+ekQ
+jEg
 aAa
 aAa
 aDi
@@ -118370,7 +118523,7 @@ hFq
 uhJ
 aty
 aDi
-aAa
+ekQ
 aAa
 aDi
 aDi
@@ -120666,8 +120819,8 @@ mYw
 iVK
 iVK
 kfw
-blg
-ndX
+eZf
+geJ
 iVK
 vEs
 rSn
@@ -120922,8 +121075,8 @@ aRs
 uXZ
 oiu
 iVK
-iVK
-iVK
+kfw
+blg
 iVK
 iVK
 eMx
@@ -121431,8 +121584,8 @@ aIN
 aRs
 eoa
 aDi
-aDi
-aVH
+aRs
+aRs
 sKT
 jys
 llY
@@ -121688,7 +121841,7 @@ aIN
 aRs
 aRs
 aDi
-aVH
+aDi
 aVH
 sKT
 qkN
@@ -122204,11 +122357,11 @@ aIN
 aIN
 aIN
 aVH
-iPx
-iPx
-iPx
-iPx
-iPx
+sKT
+sKT
+sKT
+sKT
+sKT
 sKT
 pao
 pao
@@ -122459,12 +122612,12 @@ azO
 azO
 azO
 azO
-azO
-azO
-azO
-azO
-azO
-azO
+aIN
+aVH
+aIN
+aIN
+aIN
+aIN
 aIN
 dDQ
 dDQ
@@ -163378,7 +163531,7 @@ wlf
 aui
 aDi
 uMA
-aVq
+aVS
 avP
 aDi
 lJZ
@@ -163856,8 +164009,8 @@ mIj
 ykn
 wPv
 wgs
-wPv
-uLG
+gah
+mmr
 ufq
 aLj
 aqn
@@ -164113,7 +164266,7 @@ aKU
 lcc
 opP
 uXC
-apL
+aRp
 ahT
 aDQ
 aDQ
@@ -164371,7 +164524,7 @@ aDi
 aDi
 aDi
 aOd
-bJN
+ahT
 aDQ
 aDQ
 aKU
@@ -164628,7 +164781,7 @@ aau
 aqT
 bLG
 bxj
-aqX
+aqU
 aDQ
 aDQ
 aDi
@@ -164885,11 +165038,11 @@ aJB
 aDv
 aDi
 aeJ
-bJN
+ahT
 aDQ
 aDQ
 aDi
-aYZ
+aZa
 aJz
 aJz
 aJz
@@ -169973,7 +170126,7 @@ apo
 aWm
 aWV
 aRd
-aVW
+aZf
 aNu
 aNu
 aXX
@@ -170315,7 +170468,7 @@ agK
 aDi
 aLB
 ssZ
-anM
+vfO
 aiy
 aAc
 aDi
@@ -170559,7 +170712,7 @@ aop
 pNo
 sfI
 aef
-aYY
+aYZ
 aUv
 aHt
 aCi
@@ -171805,7 +171958,7 @@ aln
 aaA
 hrm
 dvk
-aDX
+aEg
 qrZ
 asR
 uAv
@@ -172847,11 +173000,11 @@ aXI
 aha
 aZD
 aXR
-aVS
+aVW
 qAe
 aLF
 aLF
-aVS
+aVW
 eKH
 ixb
 nRy
@@ -173054,7 +173207,7 @@ aAz
 aGv
 abk
 abC
-aEg
+aEi
 aDi
 apO
 kGk
@@ -173106,7 +173259,7 @@ acl
 aSX
 unw
 lgi
-nOB
+jHz
 aOs
 uDl
 azz
@@ -176697,7 +176850,7 @@ aWF
 nZr
 jVz
 aBj
-nmb
+ekf
 auC
 agu
 alb
@@ -177462,8 +177615,8 @@ ajQ
 aMD
 svl
 svl
-azO
-azO
+avb
+avb
 svl
 xQj
 aQV
@@ -177535,7 +177688,7 @@ uZa
 ktR
 aIN
 lEz
-aqU
+aqL
 kne
 azO
 azO

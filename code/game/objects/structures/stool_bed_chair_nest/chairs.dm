@@ -10,6 +10,31 @@
 	obj_flags = OBJ_FLAG_ROTATABLE_ANCHORED
 	held_item = /obj/item/material/stool/chair
 
+	// Types that set either of these use `color` only as the map editor preview. It is cleared in game.
+	/// Material of the chair, whatever New() is given.
+	var/starting_material
+	/// Padding of coloured subtypes. Their `color` becomes its paint.
+	var/starting_padding
+
+/obj/structure/bed/stool/chair/New(newloc, new_material = MATERIAL_STEEL, new_padding_material, new_painted_colour)
+	if(starting_padding)
+		new_padding_material ||= starting_padding
+		var/singleton/material/padding = SSmaterials.get_material_by_id(new_padding_material)
+		// A colour matching the padding's own is not paint.
+		if(color && color != padding.icon_colour)
+			new_painted_colour ||= color
+	if(starting_material)
+		new_material = starting_material
+	if(starting_material || starting_padding)
+		color = null
+	..(newloc, new_material, new_padding_material, new_painted_colour)
+
+// Washing restores initial(color), which is only the preview.
+/obj/structure/bed/stool/chair/clean()
+	..()
+	if(starting_material || starting_padding)
+		color = null
+
 /obj/structure/bed/stool/chair/Initialize()
 	. = ..()
 	LAZYADD(can_buckle, /mob/living)
@@ -24,6 +49,8 @@
 	return ..()
 
 /obj/structure/bed/stool/chair/update_icon()
+	if((starting_material || starting_padding) && color == initial(color)) // The paint sprayer's paint removal restores it too.
+		color = null
 	..()	// This handles all chair-specific funky stuff, such as chair backrests, armrests, padding and buckles.
 
 	generate_overlay_cache(material, CACHE_TYPE_OVER, ABOVE_HUMAN_LAYER) // Generate overlay for backrest
@@ -65,41 +92,53 @@
 /obj/structure/bed/stool/chair/padded
 	icon_state = "chair_padding"
 
-/obj/structure/bed/stool/chair/padded/brown/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_LEATHER)
+/obj/structure/bed/stool/chair/padded/brown
+	starting_padding = MATERIAL_LEATHER
+	color = COLOR_LEATHER
 
-/obj/structure/bed/stool/chair/padded/black/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_DARK_GRAY)
+/obj/structure/bed/stool/chair/padded/black
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_DARK_GRAY
 
-/obj/structure/bed/stool/chair/padded/beige/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_BEIGE)
+/obj/structure/bed/stool/chair/padded/beige
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_BEIGE
 
-/obj/structure/bed/stool/chair/padded/red/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CARPET)
+/obj/structure/bed/stool/chair/padded/red
+	starting_padding = MATERIAL_CARPET
+	color = COLOR_RED
 
-/obj/structure/bed/stool/chair/padded/orange/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_ORANGE)
+/obj/structure/bed/stool/chair/padded/orange
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_ORANGE
 
-/obj/structure/bed/stool/chair/padded/yellow/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_YELLOW)
+/obj/structure/bed/stool/chair/padded/yellow
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_YELLOW
 
-/obj/structure/bed/stool/chair/padded/green/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_GREEN)
+/obj/structure/bed/stool/chair/padded/green
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_GREEN
 
-/obj/structure/bed/stool/chair/padded/lime/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_LIME)
+/obj/structure/bed/stool/chair/padded/lime
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_LIME
 
-/obj/structure/bed/stool/chair/padded/blue/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_BLUE)
+/obj/structure/bed/stool/chair/padded/blue
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_BLUE
 
-/obj/structure/bed/stool/chair/padded/teal/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_TEAL)
+/obj/structure/bed/stool/chair/padded/teal
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_TEAL
 
-/obj/structure/bed/stool/chair/padded/purple/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_PURPLE)
+/obj/structure/bed/stool/chair/padded/purple
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_PURPLE
 
-/obj/structure/bed/stool/chair/padded/violet/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_VIOLET)
+/obj/structure/bed/stool/chair/padded/violet
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_VIOLET
 
 /obj/structure/bed/stool/chair/office // For the love of god, don't use this.
 	name = "office chair"
@@ -192,9 +231,13 @@
 	build_amt = 3
 	held_item = /obj/item/material/stool/chair/wood
 	can_pad = FALSE
+	starting_material = MATERIAL_WOOD
+	color = WOOD_COLOR_GENERIC
 
-/obj/structure/bed/stool/chair/wood/New(var/newloc)
-	..(newloc, MATERIAL_WOOD)
+/obj/structure/bed/stool/chair/wood/walnut
+	starting_material = /singleton/material/wood/walnut
+	color = /singleton/material/wood/walnut::icon_colour
+	held_item = /obj/item/material/stool/chair/wood/walnut
 
 /obj/structure/bed/stool/chair/wood/wings
 	name = "winged chair"
@@ -376,6 +419,9 @@
 	if(!new_material)
 		new_material = MATERIAL_WOOD
 	..(newloc, new_material)
+
+/obj/item/material/stool/chair/wood/walnut
+	origin_type = /obj/structure/bed/stool/chair/wood/walnut
 
 /obj/item/material/stool/chair/wood/wings
 	name = "winged chair"

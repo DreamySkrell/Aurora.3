@@ -6,121 +6,157 @@
 	base_icon = "sofa_middle"
 	obj_flags = OBJ_FLAG_ROTATABLE
 
-/obj/structure/bed/stool/chair/sofa/brown/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_LEATHER)
+/obj/structure/bed/stool/chair/sofa/brown
+	starting_padding = MATERIAL_LEATHER
+	color = COLOR_LEATHER
 
-/obj/structure/bed/stool/chair/sofa/black/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_DARK_GRAY)
+/obj/structure/bed/stool/chair/sofa/black
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_DARK_GRAY
 
-/obj/structure/bed/stool/chair/sofa/beige/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_BEIGE)
+/obj/structure/bed/stool/chair/sofa/beige
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_BEIGE
 
-/obj/structure/bed/stool/chair/sofa/red/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CARPET)
+/obj/structure/bed/stool/chair/sofa/red
+	starting_padding = MATERIAL_CARPET
+	color = COLOR_RED
 
-/obj/structure/bed/stool/chair/sofa/orange/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_ORANGE)
+/obj/structure/bed/stool/chair/sofa/orange
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_ORANGE
 
-/obj/structure/bed/stool/chair/sofa/yellow/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_YELLOW)
+/obj/structure/bed/stool/chair/sofa/yellow
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_YELLOW
 
-/obj/structure/bed/stool/chair/sofa/green/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_GREEN)
+/obj/structure/bed/stool/chair/sofa/green
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_GREEN
 
-/obj/structure/bed/stool/chair/sofa/lime/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_LIME)
+/obj/structure/bed/stool/chair/sofa/lime
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_LIME
 
-/obj/structure/bed/stool/chair/sofa/blue/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_BLUE)
+/obj/structure/bed/stool/chair/sofa/blue
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_BLUE
 
-/obj/structure/bed/stool/chair/sofa/teal/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_TEAL)
+/obj/structure/bed/stool/chair/sofa/teal
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_TEAL
 
-/obj/structure/bed/stool/chair/sofa/purple/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_PURPLE)
+/obj/structure/bed/stool/chair/sofa/purple
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_PURPLE
 
-/obj/structure/bed/stool/chair/sofa/violet/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_VIOLET)
+/obj/structure/bed/stool/chair/sofa/violet
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_VIOLET
 
 /obj/structure/bed/stool/chair/sofa/left
 	icon_state = "sofa_end_left"
 	base_icon = "sofa_end_left"
 
-/obj/structure/bed/stool/chair/sofa/left/brown/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_LEATHER)
+/obj/structure/bed/stool/chair/sofa/left/brown
+	starting_padding = MATERIAL_LEATHER
+	color = COLOR_LEATHER
 
-/obj/structure/bed/stool/chair/sofa/left/black/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_DARK_GRAY)
+/obj/structure/bed/stool/chair/sofa/left/black
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_DARK_GRAY
 
-/obj/structure/bed/stool/chair/sofa/left/beige/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_BEIGE)
+/obj/structure/bed/stool/chair/sofa/left/beige
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_BEIGE
 
-/obj/structure/bed/stool/chair/sofa/left/red/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CARPET)
+/obj/structure/bed/stool/chair/sofa/left/red
+	starting_padding = MATERIAL_CARPET
+	color = COLOR_RED
 
-/obj/structure/bed/stool/chair/sofa/left/orange/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_ORANGE)
+/obj/structure/bed/stool/chair/sofa/left/orange
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_ORANGE
 
-/obj/structure/bed/stool/chair/sofa/left/yellow/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_YELLOW)
+/obj/structure/bed/stool/chair/sofa/left/yellow
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_YELLOW
 
-/obj/structure/bed/stool/chair/sofa/left/green/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_GREEN)
+/obj/structure/bed/stool/chair/sofa/left/green
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_GREEN
 
-/obj/structure/bed/stool/chair/sofa/left/lime/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_LIME)
+/obj/structure/bed/stool/chair/sofa/left/lime
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_LIME
 
-/obj/structure/bed/stool/chair/sofa/left/blue/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_BLUE)
+/obj/structure/bed/stool/chair/sofa/left/blue
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_BLUE
 
-/obj/structure/bed/stool/chair/sofa/left/teal/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_TEAL)
+/obj/structure/bed/stool/chair/sofa/left/teal
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_TEAL
 
-/obj/structure/bed/stool/chair/sofa/left/purple/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_PURPLE)
+/obj/structure/bed/stool/chair/sofa/left/purple
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_PURPLE
 
-/obj/structure/bed/stool/chair/sofa/left/violet/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_VIOLET)
+/obj/structure/bed/stool/chair/sofa/left/violet
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_VIOLET
 
 /obj/structure/bed/stool/chair/sofa/right
 	icon_state = "sofa_end_right"
 	base_icon = "sofa_end_right"
 
-/obj/structure/bed/stool/chair/sofa/right/brown/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_LEATHER)
+/obj/structure/bed/stool/chair/sofa/right/brown
+	starting_padding = MATERIAL_LEATHER
+	color = COLOR_LEATHER
 
-/obj/structure/bed/stool/chair/sofa/right/black/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_DARK_GRAY)
+/obj/structure/bed/stool/chair/sofa/right/black
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_DARK_GRAY
 
-/obj/structure/bed/stool/chair/sofa/right/beige/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_BEIGE)
+/obj/structure/bed/stool/chair/sofa/right/beige
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_BEIGE
 
-/obj/structure/bed/stool/chair/sofa/right/red/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CARPET)
+/obj/structure/bed/stool/chair/sofa/right/red
+	starting_padding = MATERIAL_CARPET
+	color = COLOR_RED
 
-/obj/structure/bed/stool/chair/sofa/right/orange/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_ORANGE)
+/obj/structure/bed/stool/chair/sofa/right/orange
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_ORANGE
 
-/obj/structure/bed/stool/chair/sofa/right/yellow/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_YELLOW)
+/obj/structure/bed/stool/chair/sofa/right/yellow
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_YELLOW
 
-/obj/structure/bed/stool/chair/sofa/right/green/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_GREEN)
+/obj/structure/bed/stool/chair/sofa/right/green
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_GREEN
 
-/obj/structure/bed/stool/chair/sofa/right/lime/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_LIME)
+/obj/structure/bed/stool/chair/sofa/right/lime
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_LIME
 
-/obj/structure/bed/stool/chair/sofa/right/blue/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_BLUE)
+/obj/structure/bed/stool/chair/sofa/right/blue
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_BLUE
 
-/obj/structure/bed/stool/chair/sofa/right/teal/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_TEAL)
+/obj/structure/bed/stool/chair/sofa/right/teal
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_TEAL
 
-/obj/structure/bed/stool/chair/sofa/right/purple/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_PURPLE)
+/obj/structure/bed/stool/chair/sofa/right/purple
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_PURPLE
 
-/obj/structure/bed/stool/chair/sofa/right/violet/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_VIOLET)
+/obj/structure/bed/stool/chair/sofa/right/violet
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_VIOLET
 
 
 /obj/structure/bed/stool/chair/sofa/corner
@@ -131,81 +167,105 @@
 	icon_state = "sofa_corner_in"
 	base_icon = "sofa_corner_in"
 
-/obj/structure/bed/stool/chair/sofa/corner/concave/brown/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_LEATHER)
+/obj/structure/bed/stool/chair/sofa/corner/concave/brown
+	starting_padding = MATERIAL_LEATHER
+	color = COLOR_LEATHER
 
-/obj/structure/bed/stool/chair/sofa/corner/concave/black/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_DARK_GRAY)
+/obj/structure/bed/stool/chair/sofa/corner/concave/black
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_DARK_GRAY
 
-/obj/structure/bed/stool/chair/sofa/corner/concave/beige/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_BEIGE)
+/obj/structure/bed/stool/chair/sofa/corner/concave/beige
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_BEIGE
 
-/obj/structure/bed/stool/chair/sofa/corner/concave/red/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CARPET)
+/obj/structure/bed/stool/chair/sofa/corner/concave/red
+	starting_padding = MATERIAL_CARPET
+	color = COLOR_RED
 
-/obj/structure/bed/stool/chair/sofa/corner/concave/orange/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_ORANGE)
+/obj/structure/bed/stool/chair/sofa/corner/concave/orange
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_ORANGE
 
-/obj/structure/bed/stool/chair/sofa/corner/concave/yellow/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_YELLOW)
+/obj/structure/bed/stool/chair/sofa/corner/concave/yellow
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_YELLOW
 
-/obj/structure/bed/stool/chair/sofa/corner/concave/green/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_GREEN)
+/obj/structure/bed/stool/chair/sofa/corner/concave/green
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_GREEN
 
-/obj/structure/bed/stool/chair/sofa/corner/concave/lime/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_LIME)
+/obj/structure/bed/stool/chair/sofa/corner/concave/lime
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_LIME
 
-/obj/structure/bed/stool/chair/sofa/corner/concave/blue/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_BLUE)
+/obj/structure/bed/stool/chair/sofa/corner/concave/blue
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_BLUE
 
-/obj/structure/bed/stool/chair/sofa/corner/concave/teal/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_TEAL)
+/obj/structure/bed/stool/chair/sofa/corner/concave/teal
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_TEAL
 
-/obj/structure/bed/stool/chair/sofa/corner/concave/purple/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_PURPLE)
+/obj/structure/bed/stool/chair/sofa/corner/concave/purple
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_PURPLE
 
-/obj/structure/bed/stool/chair/sofa/corner/concave/violet/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_VIOLET)
+/obj/structure/bed/stool/chair/sofa/corner/concave/violet
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_VIOLET
 
 /obj/structure/bed/stool/chair/sofa/corner/convex
 	icon_state = "sofa_corner_in"
 	base_icon = "sofa_corner_in"
 
-/obj/structure/bed/stool/chair/sofa/corner/convex/brown/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_LEATHER)
+/obj/structure/bed/stool/chair/sofa/corner/convex/brown
+	starting_padding = MATERIAL_LEATHER
+	color = COLOR_LEATHER
 
-/obj/structure/bed/stool/chair/sofa/corner/convex/black/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_DARK_GRAY)
+/obj/structure/bed/stool/chair/sofa/corner/convex/black
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_DARK_GRAY
 
-/obj/structure/bed/stool/chair/sofa/corner/convex/beige/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_BEIGE)
+/obj/structure/bed/stool/chair/sofa/corner/convex/beige
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_BEIGE
 
-/obj/structure/bed/stool/chair/sofa/corner/convex/red/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CARPET)
+/obj/structure/bed/stool/chair/sofa/corner/convex/red
+	starting_padding = MATERIAL_CARPET
+	color = COLOR_RED
 
-/obj/structure/bed/stool/chair/sofa/corner/convex/orange/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_ORANGE)
+/obj/structure/bed/stool/chair/sofa/corner/convex/orange
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_ORANGE
 
-/obj/structure/bed/stool/chair/sofa/corner/convex/yellow/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_YELLOW)
+/obj/structure/bed/stool/chair/sofa/corner/convex/yellow
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_YELLOW
 
-/obj/structure/bed/stool/chair/sofa/corner/convex/green/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_GREEN)
+/obj/structure/bed/stool/chair/sofa/corner/convex/green
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_GREEN
 
-/obj/structure/bed/stool/chair/sofa/corner/convex/lime/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_LIME)
+/obj/structure/bed/stool/chair/sofa/corner/convex/lime
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_LIME
 
-/obj/structure/bed/stool/chair/sofa/corner/convex/blue/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_BLUE)
+/obj/structure/bed/stool/chair/sofa/corner/convex/blue
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_BLUE
 
-/obj/structure/bed/stool/chair/sofa/corner/convex/teal/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_TEAL)
+/obj/structure/bed/stool/chair/sofa/corner/convex/teal
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_TEAL
 
-/obj/structure/bed/stool/chair/sofa/corner/convex/purple/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_PURPLE)
+/obj/structure/bed/stool/chair/sofa/corner/convex/purple
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_PURPLE
 
-/obj/structure/bed/stool/chair/sofa/corner/convex/violet/New(var/newloc)
-	..(newloc, MATERIAL_STEEL, MATERIAL_CLOTH, COLOR_VIOLET)
+/obj/structure/bed/stool/chair/sofa/corner/convex/violet
+	starting_padding = MATERIAL_CLOTH
+	color = COLOR_VIOLET
 
 /obj/structure/bed/stool/chair/sofa/bench
 	name = "bench"
